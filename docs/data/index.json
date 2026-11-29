@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T12:58:55Z",
- "count": 479,
+ "generated_at": "2026-11-29T13:23:48Z",
+ "count": 478,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -4551,7 +4551,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.181",
+   "version": "content-editor-v0.1.183",
    "categories": [
     "TOOL"
    ],
@@ -4560,18 +4560,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.181",
-    "tag": "content-editor-v0.1.181",
-    "name": "content-editor-v0.1.181",
+    "version": "content-editor-v0.1.183",
+    "tag": "content-editor-v0.1.183",
+    "name": "content-editor-v0.1.183",
     "prerelease": false,
-    "published_at": "2026-11-17T21:52:19Z",
+    "published_at": "2026-11-29T11:17:20Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.181/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.183/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-17T21:52:19Z",
+   "last_release": "2026-11-29T11:17:20Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -5230,7 +5230,7 @@
    "id": "gen2_gsc_pt_br_mod",
    "title": "gen2 gsc pt br mod",
    "author": "leomontenegro6",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "categories": [
     "TRANSLATION"
    ],
@@ -5239,18 +5239,18 @@
    ],
    "summary": "Tradução para português do Brasil dos jogos de Pokémon da 2ª geração, para o gen1recomp.",
    "latest": {
-    "version": "0.1.0",
-    "tag": "v0.1.0",
-    "name": "v0.1.0",
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "name": "v0.1.1",
     "prerelease": false,
-    "published_at": "2026-11-23T01:33:34Z",
+    "published_at": "2026-11-28T22:06:45Z",
     "zip": {
-     "name": "gen2_gsc_pt-br_mod-0.1.0.zip",
-     "url": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.0/gen2_gsc_pt-br_mod-0.1.0.zip"
+     "name": "gen2_gsc_pt-br_mod-0.1.1.zip",
+     "url": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod/releases/download/v0.1.1/gen2_gsc_pt-br_mod-0.1.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-23T01:33:34Z",
+   "last_release": "2026-11-28T22:06:45Z",
    "repo": "https://github.com/leomontenegro6/gen2_gsc_pt-br_mod",
    "github": "leomontenegro6/gen2_gsc_pt-br_mod"
   },
@@ -8518,14 +8518,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-11-25T01:26:14Z",
+    "published_at": "2026-11-29T08:25:48Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-25T01:26:14Z",
+   "last_release": "2026-11-29T08:25:48Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -9896,7 +9896,7 @@
    "id": "oceanblue",
    "title": "Pokemon Ocean Blue",
    "author": "tai827",
-   "version": "1.2",
+   "version": "1.5",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -9905,18 +9905,18 @@
    ],
    "summary": "Blue in Gen 3 early wip",
    "latest": {
-    "version": "1.2",
-    "tag": "1.2",
-    "name": "1.2",
+    "version": "1.5",
+    "tag": "1.5",
+    "name": "1.5",
     "prerelease": false,
-    "published_at": "2026-11-18T03:29:07Z",
+    "published_at": "2026-11-29T03:23:15Z",
     "zip": {
-     "name": "Ocean_Blue-20261117-222406-7.zip",
-     "url": "https://github.com/tai827/OceanBlue/releases/download/1.2/Ocean_Blue-20261117-222406-7.zip"
+     "name": "Ocean_Blue-20261128-221227-1.zip",
+     "url": "https://github.com/tai827/OceanBlue/releases/download/1.5/Ocean_Blue-20261128-221227-1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-18T03:29:07Z",
+   "last_release": "2026-11-29T03:23:15Z",
    "repo": "https://github.com/tai827/OceanBlue",
    "github": "tai827/OceanBlue"
   },
@@ -10880,7 +10880,7 @@
    "id": "project_highlander_gen3",
    "title": "Project Highlander Gen3",
    "author": "Waifu4Life",
-   "version": "1.96.0",
+   "version": "1.97.0",
    "categories": [
     "TOOL"
    ],
@@ -10889,18 +10889,18 @@
    ],
    "summary": "Project Highlander Gen3",
    "latest": {
-    "version": "1.96.0",
-    "tag": "1.96.0",
-    "name": "1.96.0",
+    "version": "1.97.0",
+    "tag": "1.97.0",
+    "name": "1.97.0",
     "prerelease": false,
-    "published_at": "2026-11-20T05:25:51Z",
+    "published_at": "2026-11-28T19:00:58Z",
     "zip": {
-     "name": "project_highlander_gen3-1.96.0.zip",
-     "url": "https://github.com/Waifu4Life/Project-Highlander-Gen3/releases/download/1.96.0/project_highlander_gen3-1.96.0.zip"
+     "name": "project_highlander_gen3-1.97.0.zip",
+     "url": "https://github.com/Waifu4Life/Project-Highlander-Gen3/releases/download/1.97.0/project_highlander_gen3-1.97.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-20T05:25:51Z",
+   "last_release": "2026-11-28T19:00:58Z",
    "repo": "https://github.com/Waifu4Life/Project-Highlander-Gen3",
    "github": "Waifu4Life/Project-Highlander-Gen3"
   },
@@ -13007,7 +13007,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "categories": [
     "BALANCE"
    ],
@@ -13016,18 +13016,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
     "prerelease": false,
-    "published_at": "2026-11-28T10:49:23Z",
+    "published_at": "2026-11-29T00:30:14Z",
     "zip": {
-     "name": "smbjr-v1.0.0-web.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.0/smbjr-v1.0.0-web.zip"
+     "name": "smbjr-v1.0.1-macos-universal.zip",
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.1/smbjr-v1.0.1-macos-universal.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-28T10:49:23Z",
+   "last_release": "2026-11-29T00:30:14Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
@@ -14557,38 +14557,6 @@
    "last_release": "2026-08-09T22:40:16Z",
    "repo": "https://github.com/Tophiero/Wild-DV-Display",
    "github": "Tophiero/Wild-DV-Display"
-  },
-  {
-   "folder": "wild1walker@wild_green",
-   "id": "wild_green",
-   "title": "Wild Green",
-   "author": "wild1walker",
-   "version": "1.27.0",
-   "categories": [
-    "ART"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "1.27.0",
-    "tag": "v1.27.0",
-    "name": "v1.27.0",
-    "prerelease": false,
-    "published_at": "2026-08-31T08:28:25Z",
-    "zip": {
-     "name": "wild_green-1.27.0.zip",
-     "url": "https://github.com/wild1walker/Gen1MakeItGreen/releases/download/v1.27.0/wild_green-1.27.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-31T08:28:25Z",
-   "games": [
-    "red"
-   ],
-   "repo": "https://github.com/wild1walker/Gen1MakeItGreen",
-   "github": "wild1walker/Gen1MakeItGreen"
   },
   {
    "folder": "Bentley734@wildfollowers",

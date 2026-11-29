@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-11-29T13:23:48Z",
+  "new": [
+   {
+    "id": "gh:gusdslara/gusdslara",
+    "name": "gusdslara"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:edgytoast/avp-ports-index",
+    "name": "avp ports index",
+    "from": "commit-2776ab6",
+    "to": "commit-f14f4c3"
+   },
+   {
+    "id": "gh:elvieblooms/emerald_lens",
+    "name": "Emerald Lens",
+    "from": "v1.3.0",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:elvieblooms/facets",
+    "name": "Facets",
+    "from": "v1.3.3",
+    "to": "v1.3.4"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.3.6",
+    "to": "v1.3.8"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-cdc7fcd",
+    "to": "commit-c112913"
+   },
+   {
+    "id": "gh:gummygamer/gen1recomp-switch2",
+    "name": "gen1recomp switch2",
+    "from": "commit-aee3942",
+    "to": "commit-9d0cd54"
+   },
+   {
+    "id": "gh:zeak6464/gen1recomp-content-editor",
+    "name": "Gen1Recomp-Content-Editor",
+    "from": "content-editor-v0.1.181",
+    "to": "content-editor-v0.1.183"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-2cffe9c",
+    "to": "commit-401a347"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-6c678a4",
+    "to": "commit-d20d410"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-5864255",
+    "to": "commit-d04e161"
+   },
+   {
+    "id": "gh:leomontenegro6/gen2_gsc_pt-br_mod",
+    "name": "gen2 gsc pt br mod",
+    "from": "v0.1.0",
+    "to": "v0.1.1"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-36274ca",
+    "to": "commit-8333517"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-5dab443",
+    "to": "commit-59be3a1"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-ccba63c",
+    "to": "commit-81b0464"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-11f3b6c",
+    "to": "commit-b392070"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-71ba87a",
+    "to": "commit-61dedfb"
+   },
+   {
+    "id": "gh:tai827/oceanblue",
+    "name": "Pokemon Ocean Blue",
+    "from": "1.2",
+    "to": "1.5"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-06b75c8",
+    "to": "commit-3552a65"
+   },
+   {
+    "id": "gh:waifu4life/project-highlander-gen3",
+    "name": "Project Highlander Gen3",
+    "from": "1.96.0",
+    "to": "1.97.0"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-9258168",
+    "to": "commit-b01cd10"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.0",
+    "to": "v1.0.1"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-4e034e1",
+    "to": "commit-02cd522"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:mleo2003/gen1recomp-gblink",
+    "name": "GB-Link Online Trades",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:badges3000/gen1recomp-german-patch-red",
+    "name": "gen1recomp-german-patch-red",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:cheemaotb/gen1recomp-trimui",
+    "name": "gen1recomp-trimui",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yousafc3/gen1recomp-trimui",
+    "name": "gen1recomp-trimui",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-gen3dualscreen",
+    "name": "Gen3DualScreen",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:windwrecker/gym-leader-for-a-week",
+    "name": "Gym Leader for a Week",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:windwrecker/mew-under-the-truck",
+    "name": "Mew Under the Truck",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sebarosu/luigi-in-gen1-recomp",
+    "name": "Playable Luigi",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:feliznavidad-d/team-exp-share",
+    "name": "Team EXP Share",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-11-28T12:58:55Z",
   "new": [],
   "updated": [
