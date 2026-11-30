@@ -1,5 +1,292 @@
 [
  {
+  "date": "2026-11-30T15:26:52Z",
+  "new": [
+   {
+    "id": "gh:johnson-cooper/gen1ps2",
+    "name": "GEN1PS2"
+   },
+   {
+    "id": "gh:smidja2/frlg-ranch-importer",
+    "name": "FRLG RANCH importer"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:lordsangreal/gen3_frlg_pt-br_mod",
+    "name": "[PT-BR] Versão Brasileira (FRLG)",
+    "from": "v0.1.7",
+    "to": "v0.1.8"
+   },
+   {
+    "id": "gh:edgytoast/avp-ports-index",
+    "name": "avp ports index",
+    "from": "commit-f14f4c3",
+    "to": "whats-new-2026-11-23"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-d9c03c1",
+    "to": "commit-f5d3f26"
+   },
+   {
+    "id": "gh:tooandorisu/cleanui-gen3",
+    "name": "Clean UI Gen 3",
+    "from": "0.21.0",
+    "to": "0.23.0"
+   },
+   {
+    "id": "gh:tooandorisu/cross-game-music",
+    "name": "Cross Game Music",
+    "from": "0.1.30",
+    "to": "0.1.33"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-c8e9b09",
+    "to": "commit-1bfab09"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "0.5.21",
+    "to": "0.6.0"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-c112913",
+    "to": "commit-849aebc"
+   },
+   {
+    "id": "gh:himionegranger/frlg-voxel-engine",
+    "name": "FRLG-Voxel-Engine",
+    "from": "commit-21ac0de",
+    "to": "commit-35d710d"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-401a347",
+    "to": "commit-3b3291f"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-d20d410",
+    "to": "commit-8247db7"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-d04e161",
+    "to": "commit-3c3096a"
+   },
+   {
+    "id": "gh:leomontenegro6/gen2_gsc_pt-br_mod",
+    "name": "gen2 gsc pt br mod",
+    "from": "v0.1.1",
+    "to": "v0.1.2"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-8333517",
+    "to": "commit-104e712"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-59be3a1",
+    "to": "commit-25c3a8c"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.61",
+    "to": "v0.8.62"
+   },
+   {
+    "id": "gh:gusdslara/gusdslara",
+    "name": "gusdslara",
+    "from": "commit-d576240",
+    "to": "commit-4944b54"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-81b0464",
+    "to": "commit-780feff"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-b392070",
+    "to": "commit-82d45af"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-61dedfb",
+    "to": "commit-6eac3a8"
+   },
+   {
+    "id": "gh:mochx07/pkmultiplayer",
+    "name": "PkMultiplayer",
+    "from": "v1.6.17",
+    "to": "v1.6.18"
+   },
+   {
+    "id": "gh:mochx-007/pkmultiplayer",
+    "name": "PkMultiplayer (Online Co-op)",
+    "from": "v1.6.17",
+    "to": "v1.6.18"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-3552a65",
+    "to": "commit-9226c8a"
+   },
+   {
+    "id": "gh:theeohn/praise-helix",
+    "name": "Praise Helix",
+    "from": "1.0",
+    "to": "1.11.0"
+   },
+   {
+    "id": "gh:waifu4life/project-highlander-gen1-2",
+    "name": "Project Highlander Gen1 2",
+    "from": "1.84.0",
+    "to": "1.87.1"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-b01cd10",
+    "to": "commit-dcb269b"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.6",
+    "to": "1.61.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gb:699406",
+    "name": "Bigger Bag + Wraparound Item Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:highdrexler/colosseum-overhaul-v1.0-for-gen1recomp-",
+    "name": "Colosseum Overhaul",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bartinthefield/gen1recomp-dutch-generator",
+    "name": "Dutch translation",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:erereck/gen1recomp-bag-wrap",
+    "name": "EriLab Bag Wrap",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:erereck/gen1recomp-bottomless-bag",
+    "name": "EriLab Bottomless Bag",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:mleo2003/gen1recomp-celio",
+    "name": "GB-Link Celio Trades",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-voxel-stereo-3d",
+    "name": "Gen1recomp-Voxel-Stereo-3D",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:shaycomfort6-lab/gen2recomp---online",
+    "name": "Gen2Online",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:sohamb117/gen4recomp",
+    "name": "gen4recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:xtreemmasheen3k2/gen1recomp-noclip",
+    "name": "NoClip",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wizzstar/pkmn-g123r-holdtoscroll-mod",
+    "name": "PKMN-G123R-HoldToScroll-Mod",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:sohamb117/pokeweb",
+    "name": "pokeweb",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:code-grub/pokegear-menu",
+    "name": "PokéGear Menu",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:setogabes/safari-capture-minigame",
+    "name": "safari-capture-minigame",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:ashjamb/silphnet",
+    "name": "SilphNet",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:aigleam/silver_spike_recomp",
+    "name": "silver_spike_recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:rogazrok/soaring-world",
+    "name": "Soaring World",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:melomp4/vitaport",
+    "name": "vitaport",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-11-29T13:23:48Z",
   "new": [
    {
