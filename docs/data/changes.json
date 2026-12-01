@@ -1,5 +1,302 @@
 [
  {
+  "date": "2026-12-01T22:38:19Z",
+  "new": [
+   {
+    "id": "gh:connor-miller/map_randomizer",
+    "name": "map randomizer"
+   },
+   {
+    "id": "gh:somekindawizard/frlg-move-anims",
+    "name": "frlg move anims"
+   },
+   {
+    "id": "gh:fumblers-r-us/gen3-decap",
+    "name": "Gen3 Decap"
+   },
+   {
+    "id": "gh:pashleyaus/gen-3-complete-editon-a-g1r-mod-",
+    "name": "Gen 3 Complete Editon a G1R mod "
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium"
+   },
+   {
+    "id": "gh:lvicente1995/pkhex-touch",
+    "name": "PKHeX Touch"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-f5d3f26",
+    "to": "commit-334f863"
+   },
+   {
+    "id": "gh:tooandorisu/cleanui-gen3",
+    "name": "Clean UI Gen 3",
+    "from": "0.23.0",
+    "to": "0.24.1"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-1bfab09",
+    "to": "commit-76e7005"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-849aebc",
+    "to": "commit-2d26146"
+   },
+   {
+    "id": "gh:smidja2/frlg-ranch-importer",
+    "name": "FRLG RANCH importer",
+    "from": "commit-4ff5676",
+    "to": "1.0"
+   },
+   {
+    "id": "gh:johnson-cooper/gen1ps2",
+    "name": "GEN1PS2",
+    "from": "commit-698c287",
+    "to": "v1.0"
+   },
+   {
+    "id": "gh:zeak6464/gen1recomp-content-editor",
+    "name": "Gen1Recomp-Content-Editor",
+    "from": "content-editor-v0.1.183",
+    "to": "content-editor-v0.1.184"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-3b3291f",
+    "to": "commit-89b3516"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-8247db7",
+    "to": "commit-c94fdb2"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-3c3096a",
+    "to": "commit-4d13e5b"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-104e712",
+    "to": "commit-273c144"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-25c3a8c",
+    "to": "commit-a2aa1a5"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-780feff",
+    "to": "commit-e14b908"
+   },
+   {
+    "id": "gh:fomophil/mpselector",
+    "name": "mpselector",
+    "from": "v1.2.2",
+    "to": "v1.3.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-82d45af",
+    "to": "commit-f77cc24"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-6eac3a8",
+    "to": "commit-e240dfc"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-9226c8a",
+    "to": "commit-453fb3b"
+   },
+   {
+    "id": "gh:tooandorisu/seasonal-world",
+    "name": "Seasonal World",
+    "from": "1.4.0-beta1",
+    "to": "1.4.0-beta2"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.1",
+    "to": "v1.0.3"
+   },
+   {
+    "id": "gh:poooooby/vivid-worlds-og",
+    "name": "vivid worlds og",
+    "from": "v1.1.2",
+    "to": "v1.1.3"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Wilds of Hoenn",
+    "from": "v2.1.2",
+    "to": "v2.1.3"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.28.0",
+    "to": "v0.30.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:masterwebx/gen1recomp-access-pc-anywhere",
+    "name": "Access PC Anywhere",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-battle-move-info",
+    "name": "Battle Move Info",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:code-grub/bills-pc-plus",
+    "name": "Bill's PC Plus",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-controller-rumble",
+    "name": "Controller Rumble",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:studioaecks/custom-music-randomizer",
+    "name": "Custom Music Randomizer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:oldtriplesix/dvcolors-2.1.0-pkmn-gen1-recomp-",
+    "name": "DV Colors",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:navjack/gen1recomp",
+    "name": "gen1recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:nobrainmonkey/gen1recomp_chn",
+    "name": "gen1recomp_chn",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:abdillahinur/gen2recomp",
+    "name": "Gen2Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-heal-anywhere",
+    "name": "Heal Anywhere",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jtfresh90/kantolife-gen2recomped",
+    "name": "Kanto Life for Gen2Recomped",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:studioaecks/kanto-realism",
+    "name": "Kanto Realism",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-multi-save-slots",
+    "name": "Multiple Save Slots",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-music-player",
+    "name": "Music Player",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:polymathiclabs/pokemon-gen1-voxel-vr",
+    "name": "pokemon-gen1-voxel-vr",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-violette",
+    "name": "Pokémon Version Violette",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dosukasol/prismatic",
+    "name": "prismatic",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:prioa/priston",
+    "name": "Priston",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-run-mode",
+    "name": "Run Mode",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:setogabes/seto-battle-ui",
+    "name": "seto-battle-ui",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:studioaecks/ultimate-arena-battles",
+    "name": "Ultimate Arena Battles",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:blazor67/unified-pc-move",
+    "name": "Unified PC Move",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-11-30T15:26:52Z",
   "new": [
    {

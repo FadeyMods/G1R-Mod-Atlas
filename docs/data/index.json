@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T15:26:52Z",
- "count": 478,
+ "generated_at": "2026-12-01T22:38:19Z",
+ "count": 483,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -1826,7 +1826,7 @@
    "id": "cleanui_gen3",
    "title": "Clean UI Gen 3",
    "author": "Tooandorisu",
-   "version": "0.23.0",
+   "version": "0.24.1",
    "categories": [
     "UI"
    ],
@@ -1835,18 +1835,18 @@
    ],
    "summary": "CleanUI for Gen3",
    "latest": {
-    "version": "0.23.0",
-    "tag": "0.23.0",
-    "name": "0.23.0",
+    "version": "0.24.1",
+    "tag": "0.24.1",
+    "name": "0.24.1",
     "prerelease": false,
-    "published_at": "2026-11-30T07:17:10Z",
+    "published_at": "2026-11-30T17:29:00Z",
     "zip": {
-     "name": "CleanUI-Gen3-v0_23_0.zip",
-     "url": "https://github.com/Tooandorisu/CleanUI-Gen3/releases/download/0.23.0/CleanUI-Gen3-v0_23_0.zip"
+     "name": "CleanUI-Gen3-v0_24_1.zip",
+     "url": "https://github.com/Tooandorisu/CleanUI-Gen3/releases/download/0.24.1/CleanUI-Gen3-v0_24_1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T07:17:10Z",
+   "last_release": "2026-11-30T17:29:00Z",
    "repo": "https://github.com/Tooandorisu/CleanUI-Gen3",
    "github": "Tooandorisu/CleanUI-Gen3"
   },
@@ -3703,6 +3703,64 @@
    "github": "Theeohn/Free-Roam"
   },
   {
+   "folder": "somekindawizard@frlg_move_anims",
+   "id": "frlg_move_anims",
+   "title": "frlg move anims",
+   "author": "somekindawizard",
+   "version": "0.5.0",
+   "categories": [
+    "CONTENT"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "gen1recomp FireRed/LeafGreen mod: real battle animations for post-Gen-3 moves (with 1025Dex), converted from pokeemerald-expansion",
+   "latest": {
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "name": "v0.5.0",
+    "prerelease": false,
+    "published_at": "2026-11-30T16:34:58Z",
+    "zip": {
+     "name": "frlg_move_anims-0.5.0.zip",
+     "url": "https://github.com/somekindawizard/frlg-move-anims/releases/download/v0.5.0/frlg_move_anims-0.5.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-11-30T16:34:58Z",
+   "repo": "https://github.com/somekindawizard/frlg-move-anims",
+   "github": "somekindawizard/frlg-move-anims"
+  },
+  {
+   "folder": "Smidja2@frlg_ranch_importer",
+   "id": "frlg_ranch_importer",
+   "title": "FRLG RANCH importer",
+   "author": "Smidja2",
+   "version": "1.0",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Ranch importer for FRLG - Gen1recomp",
+   "latest": {
+    "version": "1.0",
+    "tag": "1.0",
+    "name": "1.0",
+    "prerelease": false,
+    "published_at": "2026-12-01T22:01:59Z",
+    "zip": {
+     "name": "FRLG.Ranch.Importer.zip",
+     "url": "https://github.com/Smidja2/FRLG-RANCH-importer/releases/download/1.0/FRLG.Ranch.Importer.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-01T22:01:59Z",
+   "repo": "https://github.com/Smidja2/FRLG-RANCH-importer",
+   "github": "Smidja2/FRLG-RANCH-importer"
+  },
+  {
    "folder": "KuroKratos@full_dex",
    "id": "full_dex",
    "title": "Full Dex",
@@ -4006,6 +4064,35 @@
    "last_release": "2026-08-19T23:59:42Z",
    "repo": "https://github.com/Spencer-Ross/gen1recomp-gen2-types",
    "github": "Spencer-Ross/gen1recomp-gen2-types"
+  },
+  {
+   "folder": "PashleyAUS@gen_3_complete_editon_a_g1r_mod",
+   "id": "gen_3_complete_editon_a_g1r_mod",
+   "title": "Gen 3 Complete Editon a G1R mod ",
+   "author": "PashleyAUS",
+   "version": "0.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Brings Kanto and Hoenn together with a new real time day night cycle, dynamic seasons and weather system to the game.",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "name": "v0.1.0",
+    "prerelease": false,
+    "published_at": "2026-11-30T19:24:30Z",
+    "zip": {
+     "name": "Emerald_Complete_edition-20261201-050403-2.zip",
+     "url": "https://github.com/PashleyAUS/Gen-3-Complete-Editon-a-G1R-mod-/releases/download/v0.1.0/Emerald_Complete_edition-20261201-050403-2.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-11-30T19:24:30Z",
+   "repo": "https://github.com/PashleyAUS/Gen-3-Complete-Editon-a-G1R-mod-",
+   "github": "PashleyAUS/Gen-3-Complete-Editon-a-G1R-mod-"
   },
   {
    "folder": "poooooby@gen3-hd-sprites",
@@ -4430,6 +4517,35 @@
    "github": "notquiteog/gen1online-plus"
   },
   {
+   "folder": "johnson-cooper@gen1ps2",
+   "id": "gen1ps2",
+   "title": "GEN1PS2",
+   "author": "johnson-cooper",
+   "version": "1.0",
+   "categories": [
+    "TOTAL_CONVERSION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "port of gen1recomp to the ps2",
+   "latest": {
+    "version": "1.0",
+    "tag": "v1.0",
+    "name": "v1.0",
+    "prerelease": false,
+    "published_at": "2026-11-30T16:47:48Z",
+    "zip": {
+     "name": "GEN1PS2-release.zip",
+     "url": "https://github.com/johnson-cooper/GEN1PS2/releases/download/v1.0/GEN1PS2-release.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-11-30T16:47:48Z",
+   "repo": "https://github.com/johnson-cooper/GEN1PS2",
+   "github": "johnson-cooper/GEN1PS2"
+  },
+  {
    "folder": "KhabirTheGoat@gen1recomp_backup",
    "id": "gen1recomp_backup",
    "title": "gen1recomp backup",
@@ -4551,7 +4667,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.183",
+   "version": "content-editor-v0.1.184",
    "categories": [
     "TOOL"
    ],
@@ -4560,18 +4676,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.183",
-    "tag": "content-editor-v0.1.183",
-    "name": "content-editor-v0.1.183",
+    "version": "content-editor-v0.1.184",
+    "tag": "content-editor-v0.1.184",
+    "name": "content-editor-v0.1.184",
     "prerelease": false,
-    "published_at": "2026-11-29T11:17:20Z",
+    "published_at": "2026-11-30T22:45:53Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.183/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.184/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-29T11:17:20Z",
+   "last_release": "2026-11-30T22:45:53Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -7186,6 +7302,35 @@
    "github": "Vuelos/poke-gen1-love2d-map-editor-mod"
   },
   {
+   "folder": "Connor-Miller@map_randomizer",
+   "id": "map_randomizer",
+   "title": "map randomizer",
+   "author": "Connor-Miller",
+   "version": "0.2.1",
+   "categories": [
+    "TOTAL_CONVERSION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "gen1recomp mod: randomize where Gen 2 warps lead",
+   "latest": {
+    "version": "0.2.1",
+    "tag": "v0.2.1",
+    "name": "v0.2.1",
+    "prerelease": false,
+    "published_at": "2026-12-01T22:35:03Z",
+    "zip": {
+     "name": "map_randomizer-0.2.1.zip",
+     "url": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.1/map_randomizer-0.2.1.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-01T22:35:03Z",
+   "repo": "https://github.com/Connor-Miller/map_randomizer",
+   "github": "Connor-Miller/map_randomizer"
+  },
+  {
    "folder": "Vuelos@mapamap",
    "id": "mapamap",
    "title": "Mapamap",
@@ -8298,7 +8443,7 @@
    "id": "mpselector",
    "title": "mpselector",
    "author": "fomoPhil",
-   "version": "1.2.2",
+   "version": "1.3.0",
    "categories": [
     "TOOL"
    ],
@@ -8307,18 +8452,18 @@
    ],
    "summary": "One card, many firmwares. A microSD launcher for the Akai MPC Sample: turn the dial to pick which app or mod runs.",
    "latest": {
-    "version": "1.2.2",
-    "tag": "v1.2.2",
-    "name": "v1.2.2",
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "name": "v1.3.0",
     "prerelease": false,
-    "published_at": "2026-11-27T18:14:50Z",
+    "published_at": "2026-12-01T16:20:25Z",
     "zip": {
-     "name": "MP-Selector-1.2.2.zip",
-     "url": "https://github.com/fomoPhil/mpselector/releases/download/v1.2.2/MP-Selector-1.2.2.zip"
+     "name": "MP-Selector-1.3.0.zip",
+     "url": "https://github.com/fomoPhil/mpselector/releases/download/v1.3.0/MP-Selector-1.3.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-27T18:14:50Z",
+   "last_release": "2026-12-01T16:20:25Z",
    "repo": "https://github.com/fomoPhil/mpselector",
    "github": "fomoPhil/mpselector"
   },
@@ -11928,7 +12073,7 @@
    "id": "seasonal_world",
    "title": "Seasonal World",
    "author": "Tooandorisu",
-   "version": "1.4.0-beta1",
+   "version": "1.4.0-beta2",
    "categories": [
     "CONTENT"
    ],
@@ -11937,18 +12082,18 @@
    ],
    "summary": "Seasonal environments for Gen1Recomp. The first release brings Christmas snow, lights, and decorations to Kanto in Pokémon Red, Blue, and Yellow.",
    "latest": {
-    "version": "1.4.0-beta1",
-    "tag": "1.4.0-beta1",
-    "name": "1.4.0-beta1",
+    "version": "1.4.0-beta2",
+    "tag": "1.4.0-beta2",
+    "name": "1.4.0-beta2",
     "prerelease": false,
-    "published_at": "2026-11-27T11:34:36Z",
+    "published_at": "2026-11-30T21:48:46Z",
     "zip": {
-     "name": "seasonal_world-1.4.0-beta1.zip",
-     "url": "https://github.com/Tooandorisu/Seasonal-World/releases/download/1.4.0-beta1/seasonal_world-1.4.0-beta1.zip"
+     "name": "seasonal_world-1.4.0-beta.2.zip",
+     "url": "https://github.com/Tooandorisu/Seasonal-World/releases/download/1.4.0-beta2/seasonal_world-1.4.0-beta.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-27T11:34:36Z",
+   "last_release": "2026-11-30T21:48:46Z",
    "repo": "https://github.com/Tooandorisu/Seasonal-World",
    "github": "Tooandorisu/Seasonal-World"
   },
@@ -13007,7 +13152,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.1",
+   "version": "1.0.3",
    "categories": [
     "BALANCE"
    ],
@@ -13016,18 +13161,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.1",
-    "tag": "v1.0.1",
-    "name": "v1.0.1",
+    "version": "1.0.3",
+    "tag": "v1.0.3",
+    "name": "v1.0.3",
     "prerelease": false,
-    "published_at": "2026-11-29T00:30:14Z",
+    "published_at": "2026-12-01T03:54:24Z",
     "zip": {
-     "name": "smbjr-v1.0.1-macos-universal.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.1/smbjr-v1.0.1-macos-universal.zip"
+     "name": "smbjr-v1.0.3-web.zip",
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.3/smbjr-v1.0.3-web.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-29T00:30:14Z",
+   "last_release": "2026-12-01T03:54:24Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
@@ -14349,7 +14494,7 @@
    "id": "vivid_worlds_og",
    "title": "vivid worlds og",
    "author": "poooooby",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "categories": [
     "GAMEPLAY"
    ],
@@ -14358,18 +14503,18 @@
    ],
    "summary": "Vivid Worlds: OG - visible, reactive wild Pokemon and a partner that battles and forages, for Gen1Recomp's Red/Blue/Yellow and Gold/Silver/Crystal. A lightweight sister to Vivid Worlds (Wilds of Hoenn).",
    "latest": {
-    "version": "1.1.2",
-    "tag": "v1.1.2",
-    "name": "v1.1.2",
+    "version": "1.1.3",
+    "tag": "v1.1.3",
+    "name": "v1.1.3",
     "prerelease": false,
-    "published_at": "2026-11-23T20:03:28Z",
+    "published_at": "2026-12-01T16:51:51Z",
     "zip": {
-     "name": "vivid-worlds-og-v1.1.2.zip",
-     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.1.2/vivid-worlds-og-v1.1.2.zip"
+     "name": "vivid-worlds-og-v1.1.3.zip",
+     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.1.3/vivid-worlds-og-v1.1.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-23T20:03:28Z",
+   "last_release": "2026-12-01T16:51:51Z",
    "repo": "https://github.com/poooooby/vivid-worlds-og",
    "github": "poooooby/vivid-worlds-og"
   },
