@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T22:38:19Z",
+ "generated_at": "2026-12-03T03:48:55Z",
  "count": 483,
  "mods": [
   {
@@ -384,7 +384,7 @@
    "id": "gen3_frlg_pt-br_mod",
    "title": "[PT-BR] Versão Brasileira (FRLG)",
    "author": "LordSangreal",
-   "version": "0.1.8",
+   "version": "0.1.9",
    "categories": [
     "TRANSLATION"
    ],
@@ -393,18 +393,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "0.1.8",
-    "tag": "v0.1.8",
-    "name": "v0.1.8",
+    "version": "0.1.9",
+    "tag": "v0.1.9",
+    "name": "v0.1.9",
     "prerelease": false,
-    "published_at": "2026-11-29T21:47:45Z",
+    "published_at": "2026-12-02T15:07:49Z",
     "zip": {
-     "name": "gen3_frlg_pt-br_mod-0.1.8.zip",
-     "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.1.8/gen3_frlg_pt-br_mod-0.1.8.zip"
+     "name": "gen3_frlg_pt-br_mod-0.1.9.zip",
+     "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.1.9/gen3_frlg_pt-br_mod-0.1.9.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-29T21:47:45Z",
+   "last_release": "2026-12-02T15:07:49Z",
    "games": [
     "firered",
     "leafgreen"
@@ -2029,7 +2029,7 @@
    "id": "cross_game_music",
    "title": "Cross Game Music",
    "author": "Tooandorisu",
-   "version": "0.1.33",
+   "version": "0.1.35",
    "categories": [
     "AUDIO"
    ],
@@ -2038,18 +2038,18 @@
    ],
    "summary": "Choose complete soundtracks or individual tracks from Pokémon Gen 1–3, regardless of which game you play. A music mod for Gen1Recomp.",
    "latest": {
-    "version": "0.1.33",
-    "tag": "0.1.33",
-    "name": "0.1.33",
+    "version": "0.1.35",
+    "tag": "0.1.35",
+    "name": "0.1.35",
     "prerelease": false,
-    "published_at": "2026-11-30T00:33:54Z",
+    "published_at": "2026-12-02T15:14:07Z",
     "zip": {
-     "name": "Cross-Game-Music-0.1.33.zip",
-     "url": "https://github.com/Tooandorisu/Cross-Game-Music/releases/download/0.1.33/Cross-Game-Music-0.1.33.zip"
+     "name": "Cross-Game-Music-0.1.35.zip",
+     "url": "https://github.com/Tooandorisu/Cross-Game-Music/releases/download/0.1.35/Cross-Game-Music-0.1.35.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T00:33:54Z",
+   "last_release": "2026-12-02T15:14:07Z",
    "repo": "https://github.com/Tooandorisu/Cross-Game-Music",
    "github": "Tooandorisu/Cross-Game-Music"
   },
@@ -7306,7 +7306,7 @@
    "id": "map_randomizer",
    "title": "map randomizer",
    "author": "Connor-Miller",
-   "version": "0.2.1",
+   "version": "0.2.9",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -7315,18 +7315,18 @@
    ],
    "summary": "gen1recomp mod: randomize where Gen 2 warps lead",
    "latest": {
-    "version": "0.2.1",
-    "tag": "v0.2.1",
-    "name": "v0.2.1",
+    "version": "0.2.9",
+    "tag": "v0.2.9",
+    "name": "v0.2.9",
     "prerelease": false,
-    "published_at": "2026-12-01T22:35:03Z",
+    "published_at": "2026-12-03T00:36:06Z",
     "zip": {
-     "name": "map_randomizer-0.2.1.zip",
-     "url": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.1/map_randomizer-0.2.1.zip"
+     "name": "map_randomizer-0.2.9.zip",
+     "url": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.9/map_randomizer-0.2.9.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-01T22:35:03Z",
+   "last_release": "2026-12-03T00:36:06Z",
    "repo": "https://github.com/Connor-Miller/map_randomizer",
    "github": "Connor-Miller/map_randomizer"
   },
@@ -8663,14 +8663,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-11-29T17:41:57Z",
+    "published_at": "2026-12-03T01:11:59Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-29T17:41:57Z",
+   "last_release": "2026-12-03T01:11:59Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },

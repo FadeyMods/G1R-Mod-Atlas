@@ -1,5 +1,228 @@
 [
  {
+  "date": "2026-12-03T03:48:55Z",
+  "new": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:lordsangreal/gen3_frlg_pt-br_mod",
+    "name": "[PT-BR] Versão Brasileira (FRLG)",
+    "from": "v0.1.8",
+    "to": "v0.1.9"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-334f863",
+    "to": "commit-b6990a0"
+   },
+   {
+    "id": "gh:tooandorisu/cross-game-music",
+    "name": "Cross Game Music",
+    "from": "0.1.33",
+    "to": "0.1.35"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-2d26146",
+    "to": "commit-3ea8e75"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-89b3516",
+    "to": "commit-b5f85de"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-c94fdb2",
+    "to": "commit-5cc389b"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-4d13e5b",
+    "to": "commit-bc073f0"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-273c144",
+    "to": "commit-97e37b8"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-a2aa1a5",
+    "to": "commit-b6e662d"
+   },
+   {
+    "id": "gh:connor-miller/map_randomizer",
+    "name": "map randomizer",
+    "from": "v0.2.1",
+    "to": "v0.2.9"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-e14b908",
+    "to": "commit-7ae8d0b"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-f77cc24",
+    "to": "commit-9bd0af1"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-e240dfc",
+    "to": "commit-51203a1"
+   },
+   {
+    "id": "gh:lvicente1995/pkhex-touch",
+    "name": "PKHeX Touch",
+    "from": "commit-f744709",
+    "to": "commit-7858785"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-453fb3b",
+    "to": "commit-40b1475"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.30.0",
+    "to": "v0.30.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:wowabox/all_pokemon_catchable_151_mod",
+    "name": "All Pokemon Catchable 151 Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:poooooby/cleaner-mod-options",
+    "name": "Cleaner Mod Options",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:jottenmiller/gen3-decap",
+    "name": "Decapitalize Names",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gb:699242",
+    "name": "FM Music Conversion",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-followers-ex",
+    "name": "Followers EX",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hernan0078/gbromdiff",
+    "name": "gbromdiff",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:thewafflesmasher/gen1recomp---keyhud-mod-for-dramatic-shape-voxel-mod",
+    "name": "Gen1Recomp---KeyHUD-Mod-for-Dramatic-Shape-Voxel-Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sloevhaug/gen1recomppsp",
+    "name": "gen1recompPSP",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:fumblers-r-us/gen3-decap",
+    "name": "Gen3 Decap",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:lordsangreal/gen3-ptbr-firered-leafgreen-index",
+    "name": "gen3-ptbr-firered-leafgreen-index",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-hunt-mode",
+    "name": "HUNT Mode",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:vuelos/poke-gen1-love2d-map-editor-mod",
+    "name": "Map Editor",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:magalvao/custom-pokeballs",
+    "name": "New Pokeballs",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hubgit8/gen1recomp-phase-step",
+    "name": "Phase Step",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:czajo/gen1recomp-polish",
+    "name": "POKéMON Edycja Czerwona PL",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bielsojo/red-ptbr-gen1recomp",
+    "name": "red-ptbr-gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:brazilking/sgb-gbc-borders",
+    "name": "SGB-GBC-borders",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:masterwebx/gen1recomp-shiny-pokemon",
+    "name": "Shiny Pokemon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:darkwarepx/trainer-skins",
+    "name": "Trainer Skins",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01T22:38:19Z",
   "new": [
    {
