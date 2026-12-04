@@ -1,5 +1,276 @@
 [
  {
+  "date": "2026-12-04T05:13:32Z",
+  "new": [
+   {
+    "id": "gh:somekindawizard/rse-day-night",
+    "name": "rse day night"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-3ea8e75",
+    "to": "commit-dec5a88"
+   },
+   {
+    "id": "gh:zeak6464/gen1recomp-content-editor",
+    "name": "Gen1Recomp-Content-Editor",
+    "from": "content-editor-v0.1.184",
+    "to": "content-editor-v0.1.185"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-b5f85de",
+    "to": "commit-c2d031d"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-5cc389b",
+    "to": "commit-bbaa9d3"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-bc073f0",
+    "to": "commit-ea3ec4f"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-97e37b8",
+    "to": "commit-1fa8fb3"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-b6e662d",
+    "to": "commit-87b4b4f"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-7ae8d0b",
+    "to": "commit-2054d74"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-9bd0af1",
+    "to": "commit-21d414d"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-51203a1",
+    "to": "commit-63302c7"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-40b1475",
+    "to": "commit-3ead29f"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.3",
+    "to": "v1.0.4"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.20.3",
+    "to": "v1.21.0"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.30.1",
+    "to": "v0.31.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:guilhermesa/g1r-mods",
+    "name": "Alckie's Mod Pack",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yukitty/gen1mod_oak_brief",
+    "name": "Brief Oak",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zingamau-dev/catch_em_all_gen2",
+    "name": "Catch 'em All Gen 2",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:shanemcgovernie/critical_capture",
+    "name": "Critical Capture",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jottenmiller/gen3-decap",
+    "name": "Decapitalize Names",
+    "from": "deleted",
+    "to": "active"
+   },
+   {
+    "id": "gh:tailscreatesstuff32/encounter_tweaks_gen1_recomp",
+    "name": "Encounter Tweaks",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kurokratos/exp_bar",
+    "name": "Exp Bar",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jt-marte/gen1online",
+    "name": "Gen1Online+",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:studioaecks/gen1recomp-mod-engine",
+    "name": "gen1recomp-mod-engine",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:fumblers-r-us/gen3-decap",
+    "name": "Gen3 Decap",
+    "from": "deleted",
+    "to": "active"
+   },
+   {
+    "id": "gh:bryanthaboi/jp-green-poketto-monsuta-midori",
+    "name": "JP GREEN - Poketto Monsutā Midori",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:magatsu64/gen1recompmegaevolution",
+    "name": "Kanto Mega Evolutions",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:mresnick67/gen1recomp-buttonmash",
+    "name": "Mash Catch",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:piftee/gen1recomp-modern-bag-ui",
+    "name": "Modern Bag UI",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:piftee/gen1recomp-modern-ui-suite",
+    "name": "Modern UI Suite",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:shanemcgovernie/mods_hotkeys",
+    "name": "Mods Hotkeys",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:robertyur/npc_color_gen1_recomp",
+    "name": "NPC Independent Colors",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:geezjonny/gen1-farm",
+    "name": "Pokemon Farm",
+    "from": "inactive",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:neburb/pokemonrgb-ds-location-banner",
+    "name": "pokemonrgb-ds-location-banner",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:geezjonny/gen1-props",
+    "name": "Prop Placement",
+    "from": "inactive",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-voxel-run-bridge",
+    "name": "Scott's Tweaks",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:tailscreatesstuff32/starter_change_gen1_recomp",
+    "name": "Starter Change",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nexhas28/throw_ball_hotkey",
+    "name": "Throw Ball Hotkey",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanemcgovernie/throw_ball_hotkey",
+    "name": "Throw Pokeball Hotkey",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:roxas2712/uni-language-ascendant",
+    "name": "uni-language-ascendant",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:tonedawg1/gen1recomp-unique-fly-surf-sprites",
+    "name": "Unique Fly/Surf Sprites",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:geezjonny/gen1-crafting",
+    "name": "Voxel Crafting",
+    "from": "inactive",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:geezjonny/gen1-hotbar",
+    "name": "Voxel Hotbar",
+    "from": "inactive",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:tailscreatesstuff32/red-with-yellow-palette-gen1-recomp",
+    "name": "Yellow Palette",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03T03:48:55Z",
   "new": [
    {

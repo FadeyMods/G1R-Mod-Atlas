@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T03:48:55Z",
- "count": 483,
+ "generated_at": "2026-12-04T05:13:32Z",
+ "count": 485,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -2395,6 +2395,37 @@
    "github": "ty-mcdk/custom-video-intro"
   },
   {
+   "folder": "JOttenmiller@decap_names",
+   "id": "decap_names",
+   "title": "Decapitalize Names",
+   "author": "JOttenmiller",
+   "version": "0.5.2",
+   "categories": [
+    "GAMEPLAY",
+    "UI",
+    "OTHER"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Decapitalize Gen 3 games!",
+   "latest": {
+    "version": "0.5.2",
+    "tag": "0.5.2",
+    "name": "0.5.2",
+    "prerelease": false,
+    "published_at": "2026-11-26T05:00:21Z",
+    "zip": {
+     "name": "decap-0.5.2.zip",
+     "url": "https://github.com/Fumblers-R-Us/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-11-26T05:00:21Z",
+   "repo": "https://github.com/Fumblers-R-Us/Gen3-Decap",
+   "github": "Fumblers-R-Us/Gen3-Decap"
+  },
+  {
    "folder": "gamecorner-033@DebugMenu",
    "id": "DebugMenu",
    "title": "Developer Debug Menu",
@@ -4667,7 +4698,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.184",
+   "version": "content-editor-v0.1.185",
    "categories": [
     "TOOL"
    ],
@@ -4676,18 +4707,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.184",
-    "tag": "content-editor-v0.1.184",
-    "name": "content-editor-v0.1.184",
+    "version": "content-editor-v0.1.185",
+    "tag": "content-editor-v0.1.185",
+    "name": "content-editor-v0.1.185",
     "prerelease": false,
-    "published_at": "2026-11-30T22:45:53Z",
+    "published_at": "2026-12-04T01:41:03Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.184/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.185/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T22:45:53Z",
+   "last_release": "2026-12-04T01:41:03Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -8663,14 +8694,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-03T01:11:59Z",
+    "published_at": "2026-12-03T14:14:01Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-03T01:11:59Z",
+   "last_release": "2026-12-03T14:14:01Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -11820,6 +11851,35 @@
    "github": "Elrcx/gen1recomp-mod-heal-rotate"
   },
   {
+   "folder": "somekindawizard@rse_day_night",
+   "id": "rse_day_night",
+   "title": "rse day night",
+   "author": "somekindawizard",
+   "version": "1.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Day & Night for gen1recomp: time-of-day tint and night lights for Pokemon Emerald, Ruby and Sapphire",
+   "latest": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
+    "prerelease": false,
+    "published_at": "2026-12-04T01:07:35Z",
+    "zip": {
+     "name": "day_night-1.1.0.zip",
+     "url": "https://github.com/somekindawizard/rse-day-night/releases/download/v1.1.0/day_night-1.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-04T01:07:35Z",
+   "repo": "https://github.com/somekindawizard/rse-day-night",
+   "github": "somekindawizard/rse-day-night"
+  },
+  {
    "folder": "shadowjackyl@s_j_s_aio_gen_2",
    "id": "s_j_s_aio_gen_2",
    "title": "S-J-s-AIO-Gen-2",
@@ -13152,7 +13212,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "categories": [
     "BALANCE"
    ],
@@ -13161,18 +13221,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.3",
-    "tag": "v1.0.3",
-    "name": "v1.0.3",
+    "version": "1.0.4",
+    "tag": "v1.0.4",
+    "name": "v1.0.4",
     "prerelease": false,
-    "published_at": "2026-12-01T03:54:24Z",
+    "published_at": "2026-12-03T15:49:59Z",
     "zip": {
-     "name": "smbjr-v1.0.3-web.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.3/smbjr-v1.0.3-web.zip"
+     "name": "smbjr-v1.0.4-web.zip",
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.4/smbjr-v1.0.4-web.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-01T03:54:24Z",
+   "last_release": "2026-12-03T15:49:59Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
