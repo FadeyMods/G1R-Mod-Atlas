@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:13:32Z",
- "count": 485,
+ "generated_at": "2026-12-05T13:20:32Z",
+ "count": 486,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -2395,37 +2395,6 @@
    "github": "ty-mcdk/custom-video-intro"
   },
   {
-   "folder": "JOttenmiller@decap_names",
-   "id": "decap_names",
-   "title": "Decapitalize Names",
-   "author": "JOttenmiller",
-   "version": "0.5.2",
-   "categories": [
-    "GAMEPLAY",
-    "UI",
-    "OTHER"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Decapitalize Gen 3 games!",
-   "latest": {
-    "version": "0.5.2",
-    "tag": "0.5.2",
-    "name": "0.5.2",
-    "prerelease": false,
-    "published_at": "2026-11-26T05:00:21Z",
-    "zip": {
-     "name": "decap-0.5.2.zip",
-     "url": "https://github.com/Fumblers-R-Us/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T05:00:21Z",
-   "repo": "https://github.com/Fumblers-R-Us/Gen3-Decap",
-   "github": "Fumblers-R-Us/Gen3-Decap"
-  },
-  {
    "folder": "gamecorner-033@DebugMenu",
    "id": "DebugMenu",
    "title": "Developer Debug Menu",
@@ -4552,7 +4521,7 @@
    "id": "gen1ps2",
    "title": "GEN1PS2",
    "author": "johnson-cooper",
-   "version": "1.0",
+   "version": "1.2",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -4561,18 +4530,18 @@
    ],
    "summary": "port of gen1recomp to the ps2",
    "latest": {
-    "version": "1.0",
-    "tag": "v1.0",
-    "name": "v1.0",
+    "version": "1.2",
+    "tag": "v1.2",
+    "name": "v1.2",
     "prerelease": false,
-    "published_at": "2026-11-30T16:47:48Z",
+    "published_at": "2026-12-05T03:29:42Z",
     "zip": {
      "name": "GEN1PS2-release.zip",
-     "url": "https://github.com/johnson-cooper/GEN1PS2/releases/download/v1.0/GEN1PS2-release.zip"
+     "url": "https://github.com/johnson-cooper/GEN1PS2/releases/download/v1.2/GEN1PS2-release.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T16:47:48Z",
+   "last_release": "2026-12-05T03:29:42Z",
    "repo": "https://github.com/johnson-cooper/GEN1PS2",
    "github": "johnson-cooper/GEN1PS2"
   },
@@ -4605,6 +4574,35 @@
    "last_release": "2026-08-12T17:43:48Z",
    "repo": "https://github.com/KhabirTheGoat/gen1recomp-backup",
    "github": "KhabirTheGoat/gen1recomp-backup"
+  },
+  {
+   "folder": "inevitableworry@gen1recomp_mod_database",
+   "id": "gen1recomp_mod_database",
+   "title": "Gen1recomp Mod Database",
+   "author": "inevitableworry",
+   "version": "previous-versions",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "previous-versions",
+    "tag": "previous-versions",
+    "name": "previous-versions",
+    "prerelease": false,
+    "published_at": "2026-12-04T06:21:32Z",
+    "zip": {
+     "name": "gen1recomp--v0.4.8--gen1recomp-0.4.8-macos.zip",
+     "url": "https://github.com/inevitableworry/Gen1recomp-Mod-Database/releases/download/previous-versions/gen1recomp--v0.4.8--gen1recomp-0.4.8-macos.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-04T06:21:32Z",
+   "repo": "https://github.com/inevitableworry/Gen1recomp-Mod-Database",
+   "github": "inevitableworry/Gen1recomp-Mod-Database"
   },
   {
    "folder": "cchrkk@gen1recomp_move_damage_info",
@@ -10743,6 +10741,35 @@
    "last_release": "2026-08-10T04:27:06Z",
    "repo": "https://github.com/thorkdev/gen1recomp-pokerus",
    "github": "thorkdev/gen1recomp-pokerus"
+  },
+  {
+   "folder": "portemon-nitro@portemon",
+   "id": "portemon",
+   "title": "portemon",
+   "author": "portemon-nitro",
+   "version": "0.1.0",
+   "categories": [
+    "TOTAL_CONVERSION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Getting HeartGold/SoulSilver out of the DS",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "name": "v0.1.0",
+    "prerelease": false,
+    "published_at": "2026-12-04T21:17:49Z",
+    "zip": {
+     "name": "portemon-nitro-0.1.0-windows-x86_64.zip",
+     "url": "https://github.com/portemon-nitro/portemon/releases/download/v0.1.0/portemon-nitro-0.1.0-windows-x86_64.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-04T21:17:49Z",
+   "repo": "https://github.com/portemon-nitro/portemon",
+   "github": "portemon-nitro/portemon"
   },
   {
    "folder": "guuhferiani@ptbr_crystal",

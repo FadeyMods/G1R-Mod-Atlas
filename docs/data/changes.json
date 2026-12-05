@@ -1,5 +1,252 @@
 [
  {
+  "date": "2026-12-05T13:20:32Z",
+  "new": [
+   {
+    "id": "gh:inevitableworry/gen1recomp-mod-database",
+    "name": "Gen1recomp Mod Database"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-b27bb92",
+    "to": "commit-bfb63a3"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-b6990a0",
+    "to": "commit-e12418b"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.3.8",
+    "to": "v1.4.0"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-dec5a88",
+    "to": "commit-6f1a931"
+   },
+   {
+    "id": "gh:leomontenegro6/game-dialog-previewer",
+    "name": "game dialog previewer",
+    "from": "v0.0.1",
+    "to": "v0.0.2"
+   },
+   {
+    "id": "gh:johnson-cooper/gen1ps2",
+    "name": "GEN1PS2",
+    "from": "v1.0",
+    "to": "v1.2"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-c2d031d",
+    "to": "commit-79bce3a"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-ea3ec4f",
+    "to": "commit-e37efe5"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-1fa8fb3",
+    "to": "commit-b009096"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-87b4b4f",
+    "to": "commit-ccf5e72"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-a7ca6d4",
+    "to": "commit-0873ba0"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-2054d74",
+    "to": "commit-8d21217"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-21d414d",
+    "to": "commit-e8d1101"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-63302c7",
+    "to": "commit-65d5bfc"
+   },
+   {
+    "id": "gh:lvicente1995/pkhex-touch",
+    "name": "PKHeX Touch",
+    "from": "commit-7858785",
+    "to": "commit-c0dd66e"
+   },
+   {
+    "id": "gh:portemon-nitro/portemon",
+    "name": "portemon",
+    "from": "commit-3ead29f",
+    "to": "v0.1.0"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-dcb269b",
+    "to": "commit-0a228e0"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.31.2",
+    "to": "v0.32.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:artyrambles/dramaless_shape",
+    "name": "Dramaless Shape",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:tectorifter/dynamax-pokemon-league",
+    "name": "dynamax-pokemon-league",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tectorifter/dynamax_4_recomp",
+    "name": "Dynamax_4_Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sebarosu/gen-1-recomp-spanish",
+    "name": "Edición Roja",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:deftones565/gen1recomp-mod-enhanced-music",
+    "name": "Enhanced Music",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sebarosu/fakemon",
+    "name": "FakeMon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:waifu4life/g1r-frontend",
+    "name": "G1R-Frontend",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen1arena",
+    "name": "Gen1Arena",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:1-camp0-1/gen1recomp-voiceactingmod",
+    "name": "Gen1Recomp - Voice Acting Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildqol",
+    "name": "Gen1WildQOL",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildui",
+    "name": "Gen1WildUI",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:magalvao/itemfinder-plus",
+    "name": "ItFindrPlus",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:linkthepalesystem64/linkthepales-mods-for-red-recomp",
+    "name": "linkthepales-mods-for-red-recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zetto22/move_learn_plus",
+    "name": "Move Learn Plus",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:armstrongthomas/nacho-kanto",
+    "name": "nacho-kanto",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:felipe2tecnologia/poke",
+    "name": "poke",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:deftones565/gen1recomp-mod-roaming-events",
+    "name": "Roaming Event Pokemon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:allanrmartins/gen1recomp-switch-advisor",
+    "name": "Switch Advisor",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanemcgovernie/useful-move-info",
+    "name": "Useful Move Info",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildcrystal",
+    "name": "Wild Crystal",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildgreen",
+    "name": "Wild Green",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04T05:13:32Z",
   "new": [
    {
