@@ -1,5 +1,264 @@
 [
  {
+  "date": "2026-12-06T13:29:20Z",
+  "new": [
+   {
+    "id": "gh:sataaa/pokemonstadiumrecomp",
+    "name": "PokemonStadiumRecomp"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-bfb63a3",
+    "to": "commit-df28501"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.0",
+    "to": "v1.4.2"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "0.6.0",
+    "to": "1.0.0"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-6f1a931",
+    "to": "commit-f048f1c"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.0",
+    "to": "v0.18.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-0d037c2",
+    "to": "commit-c0af850"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-79bce3a",
+    "to": "commit-df72915"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-bbaa9d3",
+    "to": "commit-98961f1"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-e37efe5",
+    "to": "commit-1f376a2"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-b009096",
+    "to": "commit-fac04c1"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-ccf5e72",
+    "to": "commit-a0e1b33"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-0873ba0",
+    "to": "commit-164a67f"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-8d21217",
+    "to": "commit-25ebd21"
+   },
+   {
+    "id": "gh:rogazrok/modern-field-moves",
+    "name": "Modern Field Moves",
+    "from": "v1.3.0",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:fomophil/mpselector",
+    "name": "mpselector",
+    "from": "v1.3.0",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-e8d1101",
+    "to": "commit-cd56fa0"
+   },
+   {
+    "id": "gh:maulikmehta/obsidian-book-pipeline",
+    "name": "obsidian book pipeline",
+    "from": "commit-28cfa4b",
+    "to": "commit-505951e"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-65d5bfc",
+    "to": "commit-d708eb1"
+   },
+   {
+    "id": "gh:colimbuli/theos",
+    "name": "TheOS",
+    "from": "commit-ddd56e1",
+    "to": "commit-bdbf4ca"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.21.0",
+    "to": "v1.22.3"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.32.0",
+    "to": "v0.32.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:kamon137/betterback",
+    "name": "Better Player Backsprite",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dileppy/careercard",
+    "name": "Career Card",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-damage-numbers",
+    "name": "Damage Numbers",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kakhonn/g1r-easy-language-packs",
+    "name": "Easy Language Packs",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:svaldesoliva/gen1recomp-gen4-platinum-sprites",
+    "name": "Gen 4 Platinum Sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nikokatsu575/gen1recomp",
+    "name": "Gen1Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:neburb/legends",
+    "name": "legends",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:chari69/mewmod",
+    "name": "Mew Glitch Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:rogazrok/modern-field-moves",
+    "name": "Modern Field Moves",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-player-sprite-flip",
+    "name": "Player Sprite Flip",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:rolottr/pokevoxel-audio-hd",
+    "name": "Pokevoxel Audio HD",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:deftones565/gen1recomp-mod-quality-of-life",
+    "name": "Quality of Life",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ddagent/gen1recomp-quick-save",
+    "name": "Quick Save",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ciddmandude/pokemonrecomprandomizer",
+    "name": "Randomizer",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:samuelpietra/secret_base_extras",
+    "name": "Secret Base Extras",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:samuelpietra/secret_base_warp",
+    "name": "Secret Base Warp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:burningnite/shin-red-recomp-mods",
+    "name": "shin-red-recomp-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dburton95/toast-notifications",
+    "name": "Toast Notifications",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanemcgovernie/useful_dex",
+    "name": "Useful Dex",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:samuelpietra/weakness_chart",
+    "name": "Weakness Chart",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-05T13:20:32Z",
   "new": [
    {
