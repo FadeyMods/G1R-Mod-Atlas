@@ -1,5 +1,300 @@
 [
  {
+  "date": "2026-12-07T15:20:30Z",
+  "new": [
+   {
+    "id": "gh:dyldog/mpc-boot-thingy",
+    "name": "mpc boot thingy"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:edgytoast/avp-ports-index",
+    "name": "avp ports index",
+    "from": "whats-new-2026-11-23",
+    "to": "whats-new-2026-11-30"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.0.0",
+    "to": "1.1.4"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-f048f1c",
+    "to": "commit-8697797"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-c0af850",
+    "to": "commit-e5ef7e8"
+   },
+   {
+    "id": "gh:zeak6464/gen1recomp-content-editor",
+    "name": "Gen1Recomp-Content-Editor",
+    "from": "content-editor-v0.1.185",
+    "to": "content-editor-v0.1.186"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-df72915",
+    "to": "commit-73ca159"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-98961f1",
+    "to": "commit-3f4c148"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-1f376a2",
+    "to": "commit-06e4f24"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-fac04c1",
+    "to": "commit-2b5a4fc"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-a0e1b33",
+    "to": "commit-96cd0b8"
+   },
+   {
+    "id": "gh:gusdslara/gusdslara",
+    "name": "gusdslara",
+    "from": "commit-4944b54",
+    "to": "commit-a26584c"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-164a67f",
+    "to": "commit-c3fa220"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-25ebd21",
+    "to": "commit-7c5ffc9"
+   },
+   {
+    "id": "gh:rogazrok/modern-field-moves",
+    "name": "Modern Field Moves",
+    "from": "v1.3.1",
+    "to": "v1.3.2"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-cd56fa0",
+    "to": "commit-3958230"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-d708eb1",
+    "to": "commit-b4935ad"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-0a228e0",
+    "to": "commit-1e1d425"
+   },
+   {
+    "id": "gh:colimbuli/theos",
+    "name": "TheOS",
+    "from": "commit-bdbf4ca",
+    "to": "commit-306c53a"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-02cd522",
+    "to": "commit-78bad3e"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:nexhas28/active_system_pokemon",
+    "name": "Active System Pokemon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-auto-battle",
+    "name": "Auto Battle",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-bag-sort",
+    "name": "Bag Sort",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-bike-anywhere",
+    "name": "Bike Anywhere",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gamecorner-033/gen1debug",
+    "name": "Developer Debug Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:linkfy/dramaticshapevoxelmodbackup",
+    "name": "DramaticShapeVoxelModBackup",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yopox/gen1recomp-exp-multiplier",
+    "name": "Exp Multiplier",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/gen1-cheat-menu",
+    "name": "Gen1-Cheat-Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:syybott/gen1better",
+    "name": "Gen1Better",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:syybott/gen1bettermenus",
+    "name": "Gen1BetterMenus",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/gsball",
+    "name": "GS Ball",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:1-camp0-1/kanto-dynamic-weather",
+    "name": "Kanto Dynamic Weather",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-minimap",
+    "name": "Minimap",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:denveous/mmo",
+    "name": "mmo",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:iagolast/mmo",
+    "name": "mmo",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:2wenty2wo/mpc-boot-thingy",
+    "name": "mpc boot thingy",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:thorkdev/gen1recomp-mystery-gift",
+    "name": "Mystery Gift",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wizzstar/pkmn-g1r-gender-mod",
+    "name": "PKMN-G1R-Gender-Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/poison-notify",
+    "name": "Poison Notify",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sparkey333/pokemon-gen1-recomp-bryan-thaboi",
+    "name": "Pokemon Gen1 Recomp Bryan Thaboi",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/pokemove-colorfix",
+    "name": "Pokemove Colorfix",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/raichu-unlock",
+    "name": "Raichu Unlock (Yellow)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:maldonadobenjamin2009/sonicadvance1-recomp",
+    "name": "sonicadvance1 recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gilles93/species-rebalance",
+    "name": "Species Rebalance",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:git-mrjoufflu/pokemon-gen1-recomp-mod-frqc",
+    "name": "Traduction Québécoise",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:davidschuchert/gen1-voxel-dex",
+    "name": "Voxel 3D Pokedex",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:byronandrade/gen1recomp-vs-pager",
+    "name": "VS Pager - Trainer Rematches",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:myfriendpkmn/whos-that-trainer",
+    "name": "Who's That Trainer?",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-06T13:29:20Z",
   "new": [
    {

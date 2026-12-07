@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T13:29:20Z",
+ "generated_at": "2026-12-07T15:20:30Z",
  "count": 486,
  "mods": [
   {
@@ -3678,7 +3678,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.0.0",
+   "version": "1.1.4",
    "categories": [
     "CONTENT"
    ],
@@ -3687,18 +3687,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.0.0",
-    "tag": "1.0.0",
-    "name": "1.0.0",
+    "version": "1.1.4",
+    "tag": "1.1.4",
+    "name": "1.1.4",
     "prerelease": false,
-    "published_at": "2026-12-06T09:32:22Z",
+    "published_at": "2026-12-07T11:55:05Z",
     "zip": {
-     "name": "Free-Roam-1.0.0.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.0.0/Free-Roam-1.0.0.zip"
+     "name": "Free-Roam-1.1.4.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.1.4/Free-Roam-1.1.4.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-06T09:32:22Z",
+   "last_release": "2026-12-07T11:55:05Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4696,7 +4696,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.185",
+   "version": "content-editor-v0.1.186",
    "categories": [
     "TOOL"
    ],
@@ -4705,18 +4705,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.185",
-    "tag": "content-editor-v0.1.185",
-    "name": "content-editor-v0.1.185",
+    "version": "content-editor-v0.1.186",
+    "tag": "content-editor-v0.1.186",
+    "name": "content-editor-v0.1.186",
     "prerelease": false,
-    "published_at": "2026-12-04T01:41:03Z",
+    "published_at": "2026-12-06T18:28:25Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.185/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.186/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-04T01:41:03Z",
+   "last_release": "2026-12-06T18:28:25Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -8692,14 +8692,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-03T14:14:01Z",
+    "published_at": "2026-12-06T17:05:27Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-03T14:14:01Z",
+   "last_release": "2026-12-06T17:05:27Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
