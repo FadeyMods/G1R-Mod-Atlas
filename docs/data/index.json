@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T15:20:30Z",
- "count": 486,
+ "generated_at": "2026-12-08T15:29:35Z",
+ "count": 487,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -3678,7 +3678,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.1.4",
+   "version": "1.1.6",
    "categories": [
     "CONTENT"
    ],
@@ -3687,18 +3687,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.1.4",
-    "tag": "1.1.4",
-    "name": "1.1.4",
+    "version": "1.1.6",
+    "tag": "1.1.6",
+    "name": "1.1.6",
     "prerelease": false,
-    "published_at": "2026-12-07T11:55:05Z",
+    "published_at": "2026-12-08T06:17:31Z",
     "zip": {
-     "name": "Free-Roam-1.1.4.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.1.4/Free-Roam-1.1.4.zip"
+     "name": "Free-Roam-1.1.6.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.1.6/Free-Roam-1.1.6.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-07T11:55:05Z",
+   "last_release": "2026-12-08T06:17:31Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -5608,6 +5608,35 @@
    ],
    "repo": "https://github.com/Jo5-K/GiveNationaldex---Gen1recomp-mod",
    "github": "Jo5-K/GiveNationaldex---Gen1recomp-mod"
+  },
+  {
+   "folder": "gpicart@gleaming_crystal",
+   "id": "gleaming_crystal",
+   "title": "gleaming crystal",
+   "author": "gpicart",
+   "version": "1.0.2",
+   "categories": [
+    "TRANSLATION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.2",
+    "tag": "v1.0.2",
+    "name": "v1.0.2",
+    "prerelease": false,
+    "published_at": "2026-12-08T10:14:56Z",
+    "zip": {
+     "name": "cart-gleaming_crystal.zip",
+     "url": "https://github.com/gpicart/gleaming-crystal/releases/download/v1.0.2/cart-gleaming_crystal.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-08T10:14:56Z",
+   "repo": "https://github.com/gpicart/gleaming-crystal",
+   "github": "gpicart/gleaming-crystal"
   },
   {
    "folder": "gmarcmods@gmarcs_gen2_spanish_mod",
@@ -9586,7 +9615,7 @@
    "id": "pkmultiplayer",
    "title": "PkMultiplayer",
    "author": "Mochx07",
-   "version": "1.6.18",
+   "version": "2.0.0",
    "categories": [
     "CONTENT"
    ],
@@ -9595,18 +9624,18 @@
    ],
    "summary": "Online co-op mod for Gen2Recomped: play Pokémon Gold/Silver/Crystal and Red/Blue/Yellow with a friend — walk together, chat, emotes, shared story and 2v2 co-op double battles. Peer-to-peer over LAN/ZeroTier, no server. · Co-op online: jueguen la aventura juntos.",
    "latest": {
-    "version": "1.6.18",
-    "tag": "v1.6.18",
-    "name": "v1.6.18",
+    "version": "2.0.0",
+    "tag": "v2.0.0",
+    "name": "v2.0.0",
     "prerelease": false,
-    "published_at": "2026-11-30T03:18:47Z",
+    "published_at": "2026-12-08T02:54:29Z",
     "zip": {
-     "name": "PkMultiplayer-1.6.18.zip",
-     "url": "https://github.com/Mochx07/PkMultiplayer/releases/download/v1.6.18/PkMultiplayer-1.6.18.zip"
+     "name": "PkMultiplayer-2.0.0.zip",
+     "url": "https://github.com/Mochx07/PkMultiplayer/releases/download/v2.0.0/PkMultiplayer-2.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T03:18:47Z",
+   "last_release": "2026-12-08T02:54:29Z",
    "repo": "https://github.com/Mochx07/PkMultiplayer",
    "github": "Mochx07/PkMultiplayer"
   },

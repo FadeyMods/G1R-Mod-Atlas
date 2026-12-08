@@ -1,5 +1,271 @@
 [
  {
+  "date": "2026-12-08T15:29:35Z",
+  "new": [],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-df28501",
+    "to": "commit-ab1635c"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.1.4",
+    "to": "1.1.6"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-8697797",
+    "to": "commit-08de71f"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-73ca159",
+    "to": "commit-1ab86d9"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-3f4c148",
+    "to": "commit-4d2fa71"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-06e4f24",
+    "to": "commit-c61216f"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-2b5a4fc",
+    "to": "commit-2033c90"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-96cd0b8",
+    "to": "commit-682d688"
+   },
+   {
+    "id": "gh:gpicart/gleaming-crystal",
+    "name": "gleaming crystal",
+    "from": "commit-1c6969d",
+    "to": "v1.0.2"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-c3fa220",
+    "to": "commit-2d737b9"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-7c5ffc9",
+    "to": "commit-0ab4e84"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-3958230",
+    "to": "commit-dd643d4"
+   },
+   {
+    "id": "gh:maulikmehta/obsidian-book-pipeline",
+    "name": "obsidian book pipeline",
+    "from": "commit-505951e",
+    "to": "commit-0fdd406"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-b4935ad",
+    "to": "commit-0c12773"
+   },
+   {
+    "id": "gh:mochx07/pkmultiplayer",
+    "name": "PkMultiplayer",
+    "from": "v1.6.18",
+    "to": "v2.0.0"
+   },
+   {
+    "id": "gh:mochx-007/pkmultiplayer",
+    "name": "PkMultiplayer (Online Co-op)",
+    "from": "v1.6.18",
+    "to": "v2.0.0"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-78bad3e",
+    "to": "commit-7449345"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.32.1",
+    "to": "v0.33.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:faustmusteloidea/1025-crazy-randomizer",
+    "name": "1025Dex Crazy Randomizer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:allwinandrews/aiseries",
+    "name": "aiseries",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:ddagent/gen1recomp-battle-dex",
+    "name": "Battle Dex",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-better-battle-ui",
+    "name": "Better Battle UI",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/color-saturation",
+    "name": "Color Saturation",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ddagent/gen1recomp-dex-pages",
+    "name": "Dex Pages",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/eduardocalafell",
+    "name": "eduardocalafell",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-fakemons",
+    "name": "Fakémons",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tomastienegilbert/gen1recomp_gen2chiptunekantomusic",
+    "name": "Gen-2-Chiptune-Music",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yyoossk/gen1recomp-translation-jp-mod",
+    "name": "Gen1Recomp-translation-jp-mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:notquiteog/johtodioramacart",
+    "name": "Johto Diorama",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:haseosora/kanto-in-motion",
+    "name": "Kanto in Motion",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-modern-dialog",
+    "name": "Modern Dialogue Boxes",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wizzstar/pkmn-g1r-pokelog",
+    "name": "PKMN-G1R-PokeLog",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:imantheman/pocket-voxel3d",
+    "name": "PocketVoxel 3DS",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:imantheman/pvsync",
+    "name": "PocketVoxel Sync",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:1d3g0/pok-mon-cries",
+    "name": "Pok-mon-Cries",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/3d-pokemon-sprites",
+    "name": "Pokemon Stadium Overworld Models",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/stadium-model-viewer-for-pokedex",
+    "name": "Pokemon Stadium UI Model Viewer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:elrcx/gen1recomp-mod-heal-rotate",
+    "name": "Rotate Down After Heal",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jovinull/september32",
+    "name": "September32",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:burningnite/shin-red-recomp-mods",
+    "name": "shin-red-recomp-mods",
+    "from": "abandoned",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:notquiteog/voxelred",
+    "name": "Voxel Red Preview",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:hernan0078/voxeltrail-ios",
+    "name": "voxeltrail-ios",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:notquiteog/yellow-online",
+    "name": "Yellow Online",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-07T15:20:30Z",
   "new": [
    {
