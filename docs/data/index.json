@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:29:35Z",
- "count": 487,
+ "generated_at": "2026-12-09T17:55:08Z",
+ "count": 479,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -3678,7 +3678,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.1.6",
+   "version": "1.3.1",
    "categories": [
     "CONTENT"
    ],
@@ -3687,18 +3687,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.1.6",
-    "tag": "1.1.6",
-    "name": "1.1.6",
+    "version": "1.3.1",
+    "tag": "1.3.1",
+    "name": "1.3.1",
     "prerelease": false,
-    "published_at": "2026-12-08T06:17:31Z",
+    "published_at": "2026-12-09T16:44:12Z",
     "zip": {
-     "name": "Free-Roam-1.1.6.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.1.6/Free-Roam-1.1.6.zip"
+     "name": "Free-Roam-1.3.1.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.1/Free-Roam-1.3.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-08T06:17:31Z",
+   "last_release": "2026-12-09T16:44:12Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4099,7 +4099,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.18.1",
+   "version": "0.18.2",
    "categories": [
     "LIBRARY"
    ],
@@ -4108,18 +4108,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.18.1",
-    "tag": "v0.18.1",
-    "name": "v0.18.1",
+    "version": "0.18.2",
+    "tag": "v0.18.2",
+    "name": "v0.18.2",
     "prerelease": false,
-    "published_at": "2026-12-05T21:10:30Z",
+    "published_at": "2026-12-09T17:07:44Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.18.1.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.1/gen3-hd-sprites-0.18.1.zip"
+     "name": "gen3-hd-sprites-0.18.2.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.2/gen3-hd-sprites-0.18.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-05T21:10:30Z",
+   "last_release": "2026-12-09T17:07:44Z",
    "games": [
     "gen3"
    ],
@@ -4696,7 +4696,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.186",
+   "version": "content-editor-v0.1.187",
    "categories": [
     "TOOL"
    ],
@@ -4705,18 +4705,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.186",
-    "tag": "content-editor-v0.1.186",
-    "name": "content-editor-v0.1.186",
+    "version": "content-editor-v0.1.187",
+    "tag": "content-editor-v0.1.187",
+    "name": "content-editor-v0.1.187",
     "prerelease": false,
-    "published_at": "2026-12-06T18:28:25Z",
+    "published_at": "2026-12-08T17:48:55Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.186/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.187/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-06T18:28:25Z",
+   "last_release": "2026-12-08T17:48:55Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -5462,7 +5462,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.62",
+   "version": "0.8.63",
    "categories": [
     "TRANSLATION"
    ],
@@ -5471,18 +5471,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.62",
-    "tag": "v0.8.62",
-    "name": "v0.8.62",
+    "version": "0.8.63",
+    "tag": "v0.8.63",
+    "name": "v0.8.63",
     "prerelease": false,
-    "published_at": "2026-11-30T01:18:48Z",
+    "published_at": "2026-12-09T04:19:50Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.62-rg34xxsp-stockos64-mod.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.62/Gen2Recomped-0.8.62-rg34xxsp-stockos64-mod.zip"
+     "name": "Gen2Recomped-0.8.63-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T01:18:48Z",
+   "last_release": "2026-12-09T04:19:50Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -7360,35 +7360,6 @@
    "github": "Vuelos/poke-gen1-love2d-map-editor-mod"
   },
   {
-   "folder": "Connor-Miller@map_randomizer",
-   "id": "map_randomizer",
-   "title": "map randomizer",
-   "author": "Connor-Miller",
-   "version": "0.2.9",
-   "categories": [
-    "TOTAL_CONVERSION"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "gen1recomp mod: randomize where Gen 2 warps lead",
-   "latest": {
-    "version": "0.2.9",
-    "tag": "v0.2.9",
-    "name": "v0.2.9",
-    "prerelease": false,
-    "published_at": "2026-12-03T00:36:06Z",
-    "zip": {
-     "name": "map_randomizer-0.2.9.zip",
-     "url": "https://github.com/Connor-Miller/map_randomizer/releases/download/v0.2.9/map_randomizer-0.2.9.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-12-03T00:36:06Z",
-   "repo": "https://github.com/Connor-Miller/map_randomizer",
-   "github": "Connor-Miller/map_randomizer"
-  },
-  {
    "folder": "Vuelos@mapamap",
    "id": "mapamap",
    "title": "Mapamap",
@@ -7512,7 +7483,7 @@
    "id": "max_raids",
    "title": "max raids",
    "author": "poooooby",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -7521,18 +7492,18 @@
    ],
    "summary": "Sword and Shield's Max Raid Battles for Gen1Recomp's Gen 3 games",
    "latest": {
-    "version": "1.0.1",
-    "tag": "v1.0.1",
-    "name": "v1.0.1",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2026-11-23T07:57:17Z",
+    "published_at": "2026-12-09T17:04:08Z",
     "zip": {
-     "name": "max_raids-1.0.1.zip",
-     "url": "https://github.com/poooooby/max-raids/releases/download/v1.0.1/max_raids-1.0.1.zip"
+     "name": "max_raids-1.1.0.zip",
+     "url": "https://github.com/poooooby/max-raids/releases/download/v1.1.0/max_raids-1.1.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-23T07:57:17Z",
+   "last_release": "2026-12-09T17:04:08Z",
    "repo": "https://github.com/poooooby/max-raids",
    "github": "poooooby/max-raids"
   },
@@ -11907,35 +11878,6 @@
    "github": "Elrcx/gen1recomp-mod-heal-rotate"
   },
   {
-   "folder": "somekindawizard@rse_day_night",
-   "id": "rse_day_night",
-   "title": "rse day night",
-   "author": "somekindawizard",
-   "version": "1.1.0",
-   "categories": [
-    "UI"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Day & Night for gen1recomp: time-of-day tint and night lights for Pokemon Emerald, Ruby and Sapphire",
-   "latest": {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "name": "v1.1.0",
-    "prerelease": false,
-    "published_at": "2026-12-04T01:07:35Z",
-    "zip": {
-     "name": "day_night-1.1.0.zip",
-     "url": "https://github.com/somekindawizard/rse-day-night/releases/download/v1.1.0/day_night-1.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-12-04T01:07:35Z",
-   "repo": "https://github.com/somekindawizard/rse-day-night",
-   "github": "somekindawizard/rse-day-night"
-  },
-  {
    "folder": "shadowjackyl@s_j_s_aio_gen_2",
    "id": "s_j_s_aio_gen_2",
    "title": "S-J-s-AIO-Gen-2",
@@ -13891,64 +13833,6 @@
    "github": "Berniuz/Gen1Recomp-Italian-Translation"
   },
   {
-   "folder": "MarcoAFSchaefer@trainer_controls",
-   "id": "trainer_controls",
-   "title": "trainer controls",
-   "author": "MarcoAFSchaefer",
-   "version": "0.4.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "0.4.0",
-    "tag": "v0.4.0",
-    "name": "v0.4.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:32Z",
-    "zip": {
-     "name": "trainer_controls-0.4.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-controls/releases/download/v0.4.0/trainer_controls-0.4.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:32Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-controls",
-   "github": "MarcoAFSchaefer/trainer-controls"
-  },
-  {
-   "folder": "MarcoAFSchaefer@trainer_desk",
-   "id": "trainer_desk",
-   "title": "trainer desk",
-   "author": "MarcoAFSchaefer",
-   "version": "0.9.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "0.9.0",
-    "tag": "v0.9.0",
-    "name": "v0.9.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:14Z",
-    "zip": {
-     "name": "trainer_desk-0.9.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-desk/releases/download/v0.9.0/trainer_desk-0.9.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:14Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-desk",
-   "github": "MarcoAFSchaefer/trainer-desk"
-  },
-  {
    "folder": "ScottExplores@trainer_forfeit",
    "id": "trainer_forfeit",
    "title": "Trainer Forfeit & Rematches",
@@ -13981,122 +13865,6 @@
    ],
    "repo": "https://github.com/ScottExplores/gen1recomp-trainer-forfeit",
    "github": "ScottExplores/gen1recomp-trainer-forfeit"
-  },
-  {
-   "folder": "MarcoAFSchaefer@trainer_journey",
-   "id": "trainer_journey",
-   "title": "trainer journey",
-   "author": "MarcoAFSchaefer",
-   "version": "0.5.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "0.5.0",
-    "tag": "v0.5.0",
-    "name": "v0.5.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:35Z",
-    "zip": {
-     "name": "trainer_journey-0.5.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-journey/releases/download/v0.5.0/trainer_journey-0.5.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:35Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-journey",
-   "github": "MarcoAFSchaefer/trainer-journey"
-  },
-  {
-   "folder": "MarcoAFSchaefer@trainer_lens",
-   "id": "trainer_lens",
-   "title": "trainer lens",
-   "author": "MarcoAFSchaefer",
-   "version": "2.17.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "2.17.0",
-    "tag": "v2.17.0",
-    "name": "v2.17.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:22Z",
-    "zip": {
-     "name": "trainer_lens-2.17.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-lens/releases/download/v2.17.0/trainer_lens-2.17.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:22Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-lens",
-   "github": "MarcoAFSchaefer/trainer-lens"
-  },
-  {
-   "folder": "MarcoAFSchaefer@trainer_pilot",
-   "id": "trainer_pilot",
-   "title": "trainer pilot",
-   "author": "MarcoAFSchaefer",
-   "version": "0.36.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "0.36.0",
-    "tag": "v0.36.0",
-    "name": "v0.36.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:25Z",
-    "zip": {
-     "name": "trainer_pilot-0.36.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-pilot/releases/download/v0.36.0/trainer_pilot-0.36.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:25Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-pilot",
-   "github": "MarcoAFSchaefer/trainer-pilot"
-  },
-  {
-   "folder": "MarcoAFSchaefer@trainer_tactics",
-   "id": "trainer_tactics",
-   "title": "trainer tactics",
-   "author": "MarcoAFSchaefer",
-   "version": "0.3.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "0.3.0",
-    "tag": "v0.3.0",
-    "name": "v0.3.0",
-    "prerelease": false,
-    "published_at": "2026-11-26T17:16:41Z",
-    "zip": {
-     "name": "trainer_tactics-0.3.0.zip",
-     "url": "https://github.com/MarcoAFSchaefer/trainer-tactics/releases/download/v0.3.0/trainer_tactics-0.3.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T17:16:41Z",
-   "repo": "https://github.com/MarcoAFSchaefer/trainer-tactics",
-   "github": "MarcoAFSchaefer/trainer-tactics"
   },
   {
    "folder": "ElvieBlooms@trainer_talk_packager",
@@ -14610,7 +14378,7 @@
    "id": "vivid_worlds_og",
    "title": "vivid worlds og",
    "author": "poooooby",
-   "version": "1.1.3",
+   "version": "1.2.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -14619,18 +14387,18 @@
    ],
    "summary": "Vivid Worlds: OG - visible, reactive wild Pokemon and a partner that battles and forages, for Gen1Recomp's Red/Blue/Yellow and Gold/Silver/Crystal. A lightweight sister to Vivid Worlds (Wilds of Hoenn).",
    "latest": {
-    "version": "1.1.3",
-    "tag": "v1.1.3",
-    "name": "v1.1.3",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "name": "v1.2.0",
     "prerelease": false,
-    "published_at": "2026-12-01T16:51:51Z",
+    "published_at": "2026-12-09T17:20:02Z",
     "zip": {
-     "name": "vivid-worlds-og-v1.1.3.zip",
-     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.1.3/vivid-worlds-og-v1.1.3.zip"
+     "name": "vivid-worlds-og-v1.2.0.zip",
+     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.2.0/vivid-worlds-og-v1.2.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-01T16:51:51Z",
+   "last_release": "2026-12-09T17:20:02Z",
    "repo": "https://github.com/poooooby/vivid-worlds-og",
    "github": "poooooby/vivid-worlds-og"
   },
