@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T17:55:08Z",
- "count": 479,
+ "generated_at": "2026-12-10T19:41:38Z",
+ "count": 485,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -1608,6 +1608,35 @@
    "github": "diocarvalho/catch-fix-helper"
   },
   {
+   "folder": "ElvieBlooms@catch_of_the_day",
+   "id": "catch_of_the_day",
+   "title": "catch of the day",
+   "author": "ElvieBlooms",
+   "version": "1.0.0",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-09T19:25:54Z",
+    "zip": {
+     "name": "catch_of_the_day-1.0.0.zip",
+     "url": "https://github.com/ElvieBlooms/catch_of_the_day/releases/download/v1.0.0/catch_of_the_day-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-09T19:25:54Z",
+   "repo": "https://github.com/ElvieBlooms/catch_of_the_day",
+   "github": "ElvieBlooms/catch_of_the_day"
+  },
+  {
    "folder": "1Jamie@celadon-living-district",
    "id": "celadon-living-district",
    "title": "Celadon Living District",
@@ -2025,6 +2054,35 @@
    "github": "HighDrexler/Colosseum-Overhaul-V1.0-For-Gen1Recomp-"
   },
   {
+   "folder": "ShaneMcGovernIE@critical_capture",
+   "id": "critical_capture",
+   "title": "Critical Capture",
+   "author": "ShaneMcGovernIE",
+   "version": "0.1.1",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Gen 5's critical capture: a thrown ball can whistle, pause and shudder mid-air, then shake once with far better odds, scaled with your Pokedex completion.",
+   "latest": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "name": "v0.1.1",
+    "prerelease": false,
+    "published_at": "2026-08-05T03:33:25Z",
+    "zip": {
+     "name": "critical_capture-0.1.1.zip",
+     "url": "https://github.com/Nexhas28/critical_capture/releases/download/v0.1.1/critical_capture-0.1.1.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-05T03:33:25Z",
+   "repo": "https://github.com/Nexhas28/critical_capture",
+   "github": "Nexhas28/critical_capture"
+  },
+  {
    "folder": "Tooandorisu@cross_game_music",
    "id": "cross_game_music",
    "title": "Cross Game Music",
@@ -2393,6 +2451,37 @@
    ],
    "repo": "https://github.com/ty-mcdk/custom-video-intro",
    "github": "ty-mcdk/custom-video-intro"
+  },
+  {
+   "folder": "JOttenmiller@decap_names",
+   "id": "decap_names",
+   "title": "Decapitalize Names",
+   "author": "JOttenmiller",
+   "version": "0.5.2",
+   "categories": [
+    "GAMEPLAY",
+    "UI",
+    "OTHER"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Decapitalize Gen 3 games!",
+   "latest": {
+    "version": "0.5.2",
+    "tag": "0.5.2",
+    "name": "0.5.2",
+    "prerelease": false,
+    "published_at": "2026-11-26T05:00:21Z",
+    "zip": {
+     "name": "decap-0.5.2.zip",
+     "url": "https://github.com/Fumblers-R-Us/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-11-26T05:00:21Z",
+   "repo": "https://github.com/Fumblers-R-Us/Gen3-Decap",
+   "github": "Fumblers-R-Us/Gen3-Decap"
   },
   {
    "folder": "gamecorner-033@DebugMenu",
@@ -2943,6 +3032,37 @@
    "github": "thorkdev/gen1recomp-effective-markers"
   },
   {
+   "folder": "Illan@wills_mod",
+   "id": "wills_mod",
+   "title": "Encounters Guide",
+   "author": "Illan",
+   "version": "1.0.1",
+   "categories": [
+    "QOL",
+    "UI",
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Map-first wild-encounter guide: browse the real Kanto Town Map and drill into exact routes, floors, and buildings with truthful level ranges and per-step odds.",
+   "latest": {
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
+    "prerelease": false,
+    "published_at": "2026-08-13T13:33:57Z",
+    "zip": {
+     "name": "wills_mod-1.0.1.zip",
+     "url": "https://github.com/illanrego/wills-mod/releases/download/v1.0.1/wills_mod-1.0.1.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-13T13:33:57Z",
+   "repo": "https://github.com/illanrego/wills-mod",
+   "github": "illanrego/wills-mod"
+  },
+  {
    "folder": "Deftones565@enhanced_music",
    "id": "enhanced_music",
    "title": "Enhanced Music",
@@ -3280,6 +3400,35 @@
    "github": "Bookfan97/expanded_exp_share_modes"
   },
   {
+   "folder": "xmiq-gen1recomp@extended_encounter_table",
+   "id": "extended_encounter_table",
+   "title": "extended encounter table",
+   "author": "xmiq-gen1recomp",
+   "version": "1.0.0",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Extends the encounter table for gen 1 recomp, gens 1 to 3",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "1.0.0",
+    "name": "1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-10T08:36:45Z",
+    "zip": {
+     "name": "extended_encounter_table.zip",
+     "url": "https://github.com/xmiq-gen1recomp/extended_encounter_table/releases/download/1.0.0/extended_encounter_table.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-10T08:36:45Z",
+   "repo": "https://github.com/xmiq-gen1recomp/extended_encounter_table",
+   "github": "xmiq-gen1recomp/extended_encounter_table"
+  },
+  {
    "folder": "harryw4444@fade_overlay_fix",
    "id": "fade_overlay_fix",
    "title": "Fade Overlay Fix",
@@ -3340,6 +3489,38 @@
    ],
    "repo": "https://github.com/jrmsrs/fair-battles",
    "github": "jrmsrs/fair-battles"
+  },
+  {
+   "folder": "duderosier@FAST_NURSE_JOY",
+   "id": "FAST_NURSE_JOY",
+   "title": "Fast Nurse Joy",
+   "author": "duderosier",
+   "version": "0.2.19",
+   "categories": [
+    "QOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Skip the wait at every Pokémon Center — and top everything up at the PC.",
+   "latest": {
+    "version": "0.2.19",
+    "tag": "v0.2.19",
+    "name": "v0.2.19",
+    "prerelease": false,
+    "published_at": "2026-08-22T20:44:35Z",
+    "zip": {
+     "name": "FAST_NURSE_JOY-0_2_19.zip",
+     "url": "https://github.com/duderosier/fast-nurse-joy/releases/download/v0.2.19/FAST_NURSE_JOY-0_2_19.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-22T20:44:35Z",
+   "games": [
+    "gen2"
+   ],
+   "repo": "https://github.com/duderosier/fast-nurse-joy",
+   "github": "duderosier/fast-nurse-joy"
   },
   {
    "folder": "mjdenucci@fast_pokemon_center",
@@ -3433,7 +3614,7 @@
    "id": "field_notes",
    "title": "field notes",
    "author": "ElvieBlooms",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "categories": [
     "LIBRARY"
    ],
@@ -3442,18 +3623,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "0.2.0",
-    "tag": "v0.2.0",
-    "name": "v0.2.0",
+    "version": "0.2.1",
+    "tag": "v0.2.1",
+    "name": "v0.2.1",
     "prerelease": false,
-    "published_at": "2026-11-26T04:24:37Z",
+    "published_at": "2026-12-10T13:38:46Z",
     "zip": {
-     "name": "field_notes-0.2.0.zip",
-     "url": "https://github.com/ElvieBlooms/field_notes/releases/download/v0.2.0/field_notes-0.2.0.zip"
+     "name": "field_notes-0.2.1.zip",
+     "url": "https://github.com/ElvieBlooms/field_notes/releases/download/v0.2.1/field_notes-0.2.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-26T04:24:37Z",
+   "last_release": "2026-12-10T13:38:46Z",
    "repo": "https://github.com/ElvieBlooms/field_notes",
    "github": "ElvieBlooms/field_notes"
   },
@@ -3678,7 +3859,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.3.1",
+   "version": "1.3.3",
    "categories": [
     "CONTENT"
    ],
@@ -3687,18 +3868,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.3.1",
-    "tag": "1.3.1",
-    "name": "1.3.1",
+    "version": "1.3.3",
+    "tag": "1.3.3",
+    "name": "1.3.3",
     "prerelease": false,
-    "published_at": "2026-12-09T16:44:12Z",
+    "published_at": "2026-12-10T15:50:33Z",
     "zip": {
-     "name": "Free-Roam-1.3.1.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.1/Free-Roam-1.3.1.zip"
+     "name": "Free-Roam-1.3.3.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.3/Free-Roam-1.3.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-09T16:44:12Z",
+   "last_release": "2026-12-10T15:50:33Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4099,7 +4280,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.18.2",
+   "version": "0.18.3",
    "categories": [
     "LIBRARY"
    ],
@@ -4108,18 +4289,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.18.2",
-    "tag": "v0.18.2",
-    "name": "v0.18.2",
+    "version": "0.18.3",
+    "tag": "v0.18.3",
+    "name": "v0.18.3",
     "prerelease": false,
-    "published_at": "2026-12-09T17:07:44Z",
+    "published_at": "2026-12-10T04:58:29Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.18.2.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.2/gen3-hd-sprites-0.18.2.zip"
+     "name": "gen3-hd-sprites-0.18.3.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.3/gen3-hd-sprites-0.18.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-09T17:07:44Z",
+   "last_release": "2026-12-10T04:58:29Z",
    "games": [
     "gen3"
    ],
@@ -5462,7 +5643,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.63",
+   "version": "0.8.66",
    "categories": [
     "TRANSLATION"
    ],
@@ -5471,18 +5652,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.63",
-    "tag": "v0.8.63",
-    "name": "v0.8.63",
+    "version": "0.8.66",
+    "tag": "v0.8.66",
+    "name": "v0.8.66",
     "prerelease": false,
-    "published_at": "2026-12-09T04:19:50Z",
+    "published_at": "2026-12-10T03:23:17Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.63-linux.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-linux.zip"
+     "name": "Gen2Recomped-0.8.66-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-09T04:19:50Z",
+   "last_release": "2026-12-10T03:23:17Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -7483,7 +7664,7 @@
    "id": "max_raids",
    "title": "max raids",
    "author": "poooooby",
-   "version": "1.1.0",
+   "version": "1.2.1",
    "categories": [
     "GAMEPLAY"
    ],
@@ -7492,18 +7673,18 @@
    ],
    "summary": "Sword and Shield's Max Raid Battles for Gen1Recomp's Gen 3 games",
    "latest": {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "name": "v1.1.0",
+    "version": "1.2.1",
+    "tag": "v1.2.1",
+    "name": "v1.2.1",
     "prerelease": false,
-    "published_at": "2026-12-09T17:04:08Z",
+    "published_at": "2026-12-10T04:59:30Z",
     "zip": {
-     "name": "max_raids-1.1.0.zip",
-     "url": "https://github.com/poooooby/max-raids/releases/download/v1.1.0/max_raids-1.1.0.zip"
+     "name": "max_raids-1.2.1.zip",
+     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.1/max_raids-1.2.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-09T17:04:08Z",
+   "last_release": "2026-12-10T04:59:30Z",
    "repo": "https://github.com/poooooby/max-raids",
    "github": "poooooby/max-raids"
   },
@@ -8078,7 +8259,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "0.20.1",
+   "version": "0.21.1",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8087,18 +8268,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
-    "name": "v0.20.1",
+    "version": "0.21.1",
+    "tag": "v0.21.1",
+    "name": "v0.21.1",
     "prerelease": false,
-    "published_at": "2026-11-22T19:26:14Z",
+    "published_at": "2026-12-10T03:32:49Z",
     "zip": {
-     "name": "modern_spawns-0.20.1.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.20.1/modern_spawns-0.20.1.zip"
+     "name": "modern_spawns-0.21.1.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.21.1/modern_spawns-0.21.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-22T19:26:14Z",
+   "last_release": "2026-12-10T03:32:49Z",
    "games": [
     "gen1",
     "gen2",
@@ -10409,7 +10590,7 @@
    "id": "pokepink_g1r",
    "title": "pokepink g1r",
    "author": "ElvieBlooms",
-   "version": "0.3.2",
+   "version": "0.3.4",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -10418,18 +10599,18 @@
    ],
    "summary": "A port of Pokemon Pink to G1R",
    "latest": {
-    "version": "0.3.2",
-    "tag": "v0.3.2",
-    "name": "v0.3.2",
+    "version": "0.3.4",
+    "tag": "v0.3.4",
+    "name": "v0.3.4",
     "prerelease": false,
-    "published_at": "2026-11-26T15:07:56Z",
+    "published_at": "2026-12-10T15:17:54Z",
     "zip": {
-     "name": "pink_manga_events-0.3.2.zip",
-     "url": "https://github.com/ElvieBlooms/pokepink-g1r/releases/download/v0.3.2/pink_manga_events-0.3.2.zip"
+     "name": "pink_achievements-0.3.4.zip",
+     "url": "https://github.com/ElvieBlooms/pokepink-g1r/releases/download/v0.3.4/pink_achievements-0.3.4.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-26T15:07:56Z",
+   "last_release": "2026-12-10T15:17:54Z",
    "repo": "https://github.com/ElvieBlooms/pokepink-g1r",
    "github": "ElvieBlooms/pokepink-g1r"
   },
@@ -14378,7 +14559,7 @@
    "id": "vivid_worlds_og",
    "title": "vivid worlds og",
    "author": "poooooby",
-   "version": "1.2.0",
+   "version": "1.3.1",
    "categories": [
     "GAMEPLAY"
    ],
@@ -14387,18 +14568,18 @@
    ],
    "summary": "Vivid Worlds: OG - visible, reactive wild Pokemon and a partner that battles and forages, for Gen1Recomp's Red/Blue/Yellow and Gold/Silver/Crystal. A lightweight sister to Vivid Worlds (Wilds of Hoenn).",
    "latest": {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "name": "v1.2.0",
+    "version": "1.3.1",
+    "tag": "v1.3.1",
+    "name": "v1.3.1",
     "prerelease": false,
-    "published_at": "2026-12-09T17:20:02Z",
+    "published_at": "2026-12-10T18:52:06Z",
     "zip": {
-     "name": "vivid-worlds-og-v1.2.0.zip",
-     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.2.0/vivid-worlds-og-v1.2.0.zip"
+     "name": "vivid-worlds-og-v1.3.1.zip",
+     "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.3.1/vivid-worlds-og-v1.3.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-09T17:20:02Z",
+   "last_release": "2026-12-10T18:52:06Z",
    "repo": "https://github.com/poooooby/vivid-worlds-og",
    "github": "poooooby/vivid-worlds-og"
   },

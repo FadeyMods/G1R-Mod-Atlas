@@ -1,5 +1,354 @@
 [
  {
+  "date": "2026-12-10T19:41:38Z",
+  "new": [
+   {
+    "id": "gh:xmiq-gen1recomp/extended_encounter_table",
+    "name": "extended encounter table"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-ab1635c",
+    "to": "commit-735ef26"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-4b4ac4f",
+    "to": "commit-9d7fa68"
+   },
+   {
+    "id": "gh:elvieblooms/catch_of_the_day",
+    "name": "catch of the day",
+    "from": "commit-a9253e5",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:elvieblooms/facets",
+    "name": "Facets",
+    "from": "v1.3.4",
+    "to": "v1.3.5"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.2",
+    "to": "v1.4.3"
+   },
+   {
+    "id": "gh:elvieblooms/field_day",
+    "name": "field day",
+    "from": "commit-a9253e5",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:elvieblooms/field_notes",
+    "name": "field notes",
+    "from": "v0.2.0",
+    "to": "v0.2.1"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.3.1",
+    "to": "1.3.3"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-b577aeb",
+    "to": "commit-11875b9"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.2",
+    "to": "v0.18.3"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-d5927a2",
+    "to": "commit-caace3a"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-fec2b2e",
+    "to": "commit-cf17d26"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-2e66c21",
+    "to": "commit-b22442a"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-3738254",
+    "to": "commit-7a9aec3"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.63",
+    "to": "v0.8.66"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-39e50cd",
+    "to": "commit-292423f"
+   },
+   {
+    "id": "gh:danielnash1611/jumpingoncoalsgame",
+    "name": "jumpingoncoalsgame",
+    "from": "commit-4d106a9",
+    "to": "commit-55bf396"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.1.0",
+    "to": "v1.2.1"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-65389b5",
+    "to": "commit-15933b1"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.20.1",
+    "to": "v0.21.1"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-5c05f00",
+    "to": "commit-6c274af"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-3fa8556",
+    "to": "commit-fcfb117"
+   },
+   {
+    "id": "gh:elvieblooms/pokepink-cart",
+    "name": "pokepink cart",
+    "from": "v0.1.0-beta.3",
+    "to": "v0.1.0-beta.4"
+   },
+   {
+    "id": "gh:elvieblooms/pokepink-g1r",
+    "name": "pokepink g1r",
+    "from": "v0.3.2",
+    "to": "v0.3.4"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-d7a3dde",
+    "to": "commit-b54dbc7"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.1.3",
+    "to": "v2.2.0"
+   },
+   {
+    "id": "gh:poooooby/vivid-worlds-og",
+    "name": "vivid worlds og",
+    "from": "v1.2.0",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:pustal/webos-repo",
+    "name": "webos repo",
+    "from": "commit-931e3ee",
+    "to": "commit-3e4cb79"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.22.3",
+    "to": "v1.23.0"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.10.0",
+    "to": "v1.11.1"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.33.0",
+    "to": "v0.34.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:1iminal/gen1recomp-no-exp-challenge",
+    "name": "0 EXP Challenge",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:parkerallen1/gen1recomp-auto-shiny-hunt",
+    "name": "Auto Shiny Hunt",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/bag_stock_preview_gen1recomp",
+    "name": "Bag Stock Preview",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tectorifter/battle_spees_mod",
+    "name": "Battle Speed",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/fade_overlay_fix_gen1recomp",
+    "name": "Fade Overlay Fix",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/fishing_mini_game_gen1recomp",
+    "name": "Fishing Minigame",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ayebathingape/gen1recomp-allgen-kaizo",
+    "name": "Gen1 Recomp Allgen Kaizo",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:cchrkk/gen1recomp-move-damage-info",
+    "name": "gen1recomp move damage info",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:duskpromised/gen1recomp-mod-index",
+    "name": "gen1recomp-mod-index",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:andreyneto/love-mmiyoo",
+    "name": "love mmiyoo",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eduardocalafell/gen1recomp-mega-evolution",
+    "name": "Mega Evolution",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:arsdaemonia-design/gen1recomp-modernbag",
+    "name": "Modern Bag",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:leftshoe18/more_gymz",
+    "name": "More Gymz",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/mute_low_hp_alarm_gen1recomp",
+    "name": "Mute Low HP Alarm",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tarnowskyy/nuzlocke-fr",
+    "name": "nuzlocke fr",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:p2pikaa/pika-s-accurate-anime-sprites",
+    "name": "Pikas Accurate Anime Sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dagoncs/premier-ball-bonus",
+    "name": "Poké Mart Premier Ball Bonus",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/green_sprites",
+    "name": "Pokémon Green Sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/silver_sprites",
+    "name": "Pokémon Silver Sprites (True Color)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/quickmap",
+    "name": "Quick Map",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/red_retranslated",
+    "name": "Red Translated",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yukitty/gen1mod-simple_girl",
+    "name": "Simple Girl mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:aghanim-3c/stadium_battle_fx_ds---unofficial-compatibility-fork",
+    "name": "Stadium Battle FX DS (Compat Fork)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:aghanim-3c/stadium_battle_fx_ds---dramatic-shape-and-battle-art-compatible",
+    "name": "STADIUM_BATTLE_FX_DS---DRAMATIC-SHAPE-AND-BATTLE-ART-COMPATIBLE",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:aghanim-3c/stadium_overworld_models-and-stadium_ui_model_viewer---crystal-251-mod-compatible",
+    "name": "STADIUM_OVERWORLD_MODELS-AND-STADIUM_UI_MODEL_VIEWER---CRYSTAL-251-MOD-COMPATIBLE",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09T17:55:08Z",
   "new": [
    {
