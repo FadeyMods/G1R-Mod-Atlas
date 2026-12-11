@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T19:41:38Z",
- "count": 485,
+ "generated_at": "2026-12-11T20:52:37Z",
+ "count": 482,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -2054,35 +2054,6 @@
    "github": "HighDrexler/Colosseum-Overhaul-V1.0-For-Gen1Recomp-"
   },
   {
-   "folder": "ShaneMcGovernIE@critical_capture",
-   "id": "critical_capture",
-   "title": "Critical Capture",
-   "author": "ShaneMcGovernIE",
-   "version": "0.1.1",
-   "categories": [
-    "GAMEPLAY"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Gen 5's critical capture: a thrown ball can whistle, pause and shudder mid-air, then shake once with far better odds, scaled with your Pokedex completion.",
-   "latest": {
-    "version": "0.1.1",
-    "tag": "v0.1.1",
-    "name": "v0.1.1",
-    "prerelease": false,
-    "published_at": "2026-08-05T03:33:25Z",
-    "zip": {
-     "name": "critical_capture-0.1.1.zip",
-     "url": "https://github.com/Nexhas28/critical_capture/releases/download/v0.1.1/critical_capture-0.1.1.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-05T03:33:25Z",
-   "repo": "https://github.com/Nexhas28/critical_capture",
-   "github": "Nexhas28/critical_capture"
-  },
-  {
    "folder": "Tooandorisu@cross_game_music",
    "id": "cross_game_music",
    "title": "Cross Game Music",
@@ -2451,37 +2422,6 @@
    ],
    "repo": "https://github.com/ty-mcdk/custom-video-intro",
    "github": "ty-mcdk/custom-video-intro"
-  },
-  {
-   "folder": "JOttenmiller@decap_names",
-   "id": "decap_names",
-   "title": "Decapitalize Names",
-   "author": "JOttenmiller",
-   "version": "0.5.2",
-   "categories": [
-    "GAMEPLAY",
-    "UI",
-    "OTHER"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Decapitalize Gen 3 games!",
-   "latest": {
-    "version": "0.5.2",
-    "tag": "0.5.2",
-    "name": "0.5.2",
-    "prerelease": false,
-    "published_at": "2026-11-26T05:00:21Z",
-    "zip": {
-     "name": "decap-0.5.2.zip",
-     "url": "https://github.com/Fumblers-R-Us/Gen3-Decap/releases/download/0.5.2/decap-0.5.2.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-26T05:00:21Z",
-   "repo": "https://github.com/Fumblers-R-Us/Gen3-Decap",
-   "github": "Fumblers-R-Us/Gen3-Decap"
   },
   {
    "folder": "gamecorner-033@DebugMenu",
@@ -3032,37 +2972,6 @@
    "github": "thorkdev/gen1recomp-effective-markers"
   },
   {
-   "folder": "Illan@wills_mod",
-   "id": "wills_mod",
-   "title": "Encounters Guide",
-   "author": "Illan",
-   "version": "1.0.1",
-   "categories": [
-    "QOL",
-    "UI",
-    "TOOL"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Map-first wild-encounter guide: browse the real Kanto Town Map and drill into exact routes, floors, and buildings with truthful level ranges and per-step odds.",
-   "latest": {
-    "version": "1.0.1",
-    "tag": "v1.0.1",
-    "name": "v1.0.1",
-    "prerelease": false,
-    "published_at": "2026-08-13T13:33:57Z",
-    "zip": {
-     "name": "wills_mod-1.0.1.zip",
-     "url": "https://github.com/illanrego/wills-mod/releases/download/v1.0.1/wills_mod-1.0.1.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-13T13:33:57Z",
-   "repo": "https://github.com/illanrego/wills-mod",
-   "github": "illanrego/wills-mod"
-  },
-  {
    "folder": "Deftones565@enhanced_music",
    "id": "enhanced_music",
    "title": "Enhanced Music",
@@ -3489,38 +3398,6 @@
    ],
    "repo": "https://github.com/jrmsrs/fair-battles",
    "github": "jrmsrs/fair-battles"
-  },
-  {
-   "folder": "duderosier@FAST_NURSE_JOY",
-   "id": "FAST_NURSE_JOY",
-   "title": "Fast Nurse Joy",
-   "author": "duderosier",
-   "version": "0.2.19",
-   "categories": [
-    "QOL"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Skip the wait at every Pokémon Center — and top everything up at the PC.",
-   "latest": {
-    "version": "0.2.19",
-    "tag": "v0.2.19",
-    "name": "v0.2.19",
-    "prerelease": false,
-    "published_at": "2026-08-22T20:44:35Z",
-    "zip": {
-     "name": "FAST_NURSE_JOY-0_2_19.zip",
-     "url": "https://github.com/duderosier/fast-nurse-joy/releases/download/v0.2.19/FAST_NURSE_JOY-0_2_19.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-22T20:44:35Z",
-   "games": [
-    "gen2"
-   ],
-   "repo": "https://github.com/duderosier/fast-nurse-joy",
-   "github": "duderosier/fast-nurse-joy"
   },
   {
    "folder": "mjdenucci@fast_pokemon_center",
@@ -4280,7 +4157,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.18.3",
+   "version": "0.18.4",
    "categories": [
     "LIBRARY"
    ],
@@ -4289,18 +4166,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.18.3",
-    "tag": "v0.18.3",
-    "name": "v0.18.3",
+    "version": "0.18.4",
+    "tag": "v0.18.4",
+    "name": "v0.18.4",
     "prerelease": false,
-    "published_at": "2026-12-10T04:58:29Z",
+    "published_at": "2026-12-11T02:50:36Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.18.3.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.3/gen3-hd-sprites-0.18.3.zip"
+     "name": "gen3-hd-sprites-0.18.4.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.4/gen3-hd-sprites-0.18.4.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T04:58:29Z",
+   "last_release": "2026-12-11T02:50:36Z",
    "games": [
     "gen3"
    ],
@@ -5643,7 +5520,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.66",
+   "version": "0.8.68",
    "categories": [
     "TRANSLATION"
    ],
@@ -5652,18 +5529,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.66",
-    "tag": "v0.8.66",
-    "name": "v0.8.66",
+    "version": "0.8.68",
+    "tag": "v0.8.68",
+    "name": "v0.8.68",
     "prerelease": false,
-    "published_at": "2026-12-10T03:23:17Z",
+    "published_at": "2026-12-11T02:54:49Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.66-linux.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-linux.zip"
+     "name": "Gen2Recomped-0.8.68-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T03:23:17Z",
+   "last_release": "2026-12-11T02:54:49Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -7664,7 +7541,7 @@
    "id": "max_raids",
    "title": "max raids",
    "author": "poooooby",
-   "version": "1.2.1",
+   "version": "1.2.2",
    "categories": [
     "GAMEPLAY"
    ],
@@ -7673,18 +7550,18 @@
    ],
    "summary": "Sword and Shield's Max Raid Battles for Gen1Recomp's Gen 3 games",
    "latest": {
-    "version": "1.2.1",
-    "tag": "v1.2.1",
-    "name": "v1.2.1",
+    "version": "1.2.2",
+    "tag": "v1.2.2",
+    "name": "v1.2.2",
     "prerelease": false,
-    "published_at": "2026-12-10T04:59:30Z",
+    "published_at": "2026-12-10T21:57:00Z",
     "zip": {
-     "name": "max_raids-1.2.1.zip",
-     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.1/max_raids-1.2.1.zip"
+     "name": "max_raids-1.2.2.zip",
+     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.2/max_raids-1.2.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T04:59:30Z",
+   "last_release": "2026-12-10T21:57:00Z",
    "repo": "https://github.com/poooooby/max-raids",
    "github": "poooooby/max-raids"
   },
@@ -8873,14 +8750,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-06T17:05:27Z",
+    "published_at": "2026-12-11T02:44:14Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-06T17:05:27Z",
+   "last_release": "2026-12-11T02:44:14Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -9616,6 +9493,35 @@
    "last_release": "2026-08-03T05:25:00Z",
    "repo": "https://github.com/HubGit8/Gen1Recomp-Phase-Step",
    "github": "HubGit8/Gen1Recomp-Phase-Step"
+  },
+  {
+   "folder": "colsonrice@phosphor_emulator",
+   "id": "phosphor_emulator",
+   "title": "phosphor emulator",
+   "author": "colsonrice",
+   "version": "gen1recomp-0.4.10",
+   "categories": [
+    "TOTAL_CONVERSION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "gen1recomp-0.4.10",
+    "tag": "gen1recomp-0.4.10",
+    "name": "gen1recomp-0.4.10",
+    "prerelease": false,
+    "published_at": "2026-12-08T04:23:26Z",
+    "zip": {
+     "name": "gen1recomp-fe303380e0cf.love",
+     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.10/gen1recomp-fe303380e0cf.love"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-08T04:23:26Z",
+   "repo": "https://github.com/colsonrice/phosphor-emulator",
+   "github": "colsonrice/phosphor-emulator"
   },
   {
    "folder": "ElvieBlooms@pika_remastered",
@@ -11235,7 +11141,7 @@
    "id": "project_highlander_gen1_2",
    "title": "Project Highlander Gen1 2",
    "author": "Waifu4Life",
-   "version": "1.87.1",
+   "version": "1.88.0",
    "categories": [
     "UI"
    ],
@@ -11244,18 +11150,18 @@
    ],
    "summary": "Project Highlander Gen1+2",
    "latest": {
-    "version": "1.87.1",
-    "tag": "1.87.1",
-    "name": "1.87.1",
+    "version": "1.88.0",
+    "tag": "1.88.0",
+    "name": "1.88.0",
     "prerelease": false,
-    "published_at": "2026-11-29T21:07:32Z",
+    "published_at": "2026-12-10T23:03:40Z",
     "zip": {
-     "name": "project_highlander_gen1%2B2-1.87.1.zip",
-     "url": "https://github.com/Waifu4Life/Project-Highlander-Gen1-2/releases/download/1.87.1/project_highlander_gen1%2B2-1.87.1.zip"
+     "name": "project_highlander_gen1%2B2-1.88.0.zip",
+     "url": "https://github.com/Waifu4Life/Project-Highlander-Gen1-2/releases/download/1.88.0/project_highlander_gen1%2B2-1.88.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-29T21:07:32Z",
+   "last_release": "2026-12-10T23:03:40Z",
    "repo": "https://github.com/Waifu4Life/Project-Highlander-Gen1-2",
    "github": "Waifu4Life/Project-Highlander-Gen1-2"
   },

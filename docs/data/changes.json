@@ -1,5 +1,274 @@
 [
  {
+  "date": "2026-12-11T20:52:37Z",
+  "new": [
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-735ef26",
+    "to": "commit-c7aaa04"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-9d7fa68",
+    "to": "commit-cdeff7c"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-11875b9",
+    "to": "commit-1c158b2"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.3",
+    "to": "v0.18.4"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-e5ef7e8",
+    "to": "commit-0166902"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-caace3a",
+    "to": "commit-17e9930"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-850ada0",
+    "to": "commit-40e4bf4"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-cf17d26",
+    "to": "commit-be4b303"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-b22442a",
+    "to": "commit-c4b9cc7"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-7a9aec3",
+    "to": "commit-3f5efb7"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.66",
+    "to": "v0.8.68"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.2.1",
+    "to": "v1.2.2"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-15933b1",
+    "to": "commit-a0c6a47"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-6c274af",
+    "to": "commit-3c87041"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-fcfb117",
+    "to": "commit-9c0e6f8"
+   },
+   {
+    "id": "gh:waifu4life/project-highlander-gen1-2",
+    "name": "Project Highlander Gen1 2",
+    "from": "1.87.1",
+    "to": "1.88.0"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.2.0",
+    "to": "v2.2.2"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.23.0",
+    "to": "v1.24.0"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.11.1",
+    "to": "v1.11.2"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.34.0",
+    "to": "v0.35.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:ty-mcdk/additional-story-healers",
+    "name": "Additional Story Healers",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:absol89/dramaticshapevoxelmod",
+    "name": "Battle Art Voxel Fork",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:linkthepalesystem64/buried-alive-battle-gen1recomp",
+    "name": "buried-alive-battle-gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:mrkrissatan/leaf",
+    "name": "Choose Your Avatar",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:thorkdev/gen1recomp-evolution-man",
+    "name": "Evolution Man",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:highdrexler/gen-3-inspired-ui-overhaul-for-gen1recomp-v1.1-w-updater",
+    "name": "Gen-3-inspired-UI-overhaul-for-Gen1Recomp-V1.1-w-updater",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/gen-1-3d-npc-s",
+    "name": "Gen1 TRUE 3D Characters",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:khabirthegoat/gen1recomp-backup",
+    "name": "gen1recomp backup",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:mrkrissatan/gen1recomp-acheivements",
+    "name": "Gen1recomp-acheivements",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:klokkett90/gen1recomp-italian",
+    "name": "gen1recomp-italian",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ventusxtm/gen1recomp-mod-index-personal",
+    "name": "gen1recomp-mod-index-personal",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:windwrecker/gen1recomp-perfect-start",
+    "name": "Gen1recomp-Perfect-Start",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:blankettomcat/gen2-recomp-automatic-clock-",
+    "name": "Gen2-Recomp-Automatic-Clock-",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/hoennto",
+    "name": "Hoennto",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:yedidiapery/gen1recomp-infinite-repel",
+    "name": "Infinite / Toggleable Repel",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:castdrian/gen1-kr",
+    "name": "Knight Rider",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gilles93/move-type-fix",
+    "name": "Move Type Fixes",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:raphabarreto/pokered-ptbr",
+    "name": "pokered-ptbr",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:castdrian/recomp-rider",
+    "name": "Recomp Rider",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:berniuz/gen1recomp-italian-translation",
+    "name": "Traduzione ITA",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sliferdag/textkerninggen1recomp",
+    "name": "Variable-Width Kerning",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:raphabarreto/versaovermelha-moves-en",
+    "name": "VersãoVermelha (Moves in English)",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10T19:41:38Z",
   "new": [
    {
