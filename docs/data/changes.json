@@ -1,5 +1,288 @@
 [
  {
+  "date": "2026-12-12T19:39:09Z",
+  "new": [
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-c7aaa04",
+    "to": "commit-37acea7"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-492c814",
+    "to": "commit-c6ae6e1"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.3",
+    "to": "v1.4.4"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-1c158b2",
+    "to": "commit-c23ee33"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-17e9930",
+    "to": "commit-b10d552"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-40e4bf4",
+    "to": "commit-06ccbd7"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-be4b303",
+    "to": "commit-ee74fb9"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-c4b9cc7",
+    "to": "commit-06634d6"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-3f5efb7",
+    "to": "commit-b0b2534"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-292423f",
+    "to": "commit-ee8cc1a"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.7.0",
+    "to": "v2.9.3"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.2.2",
+    "to": "v1.2.3"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-a0c6a47",
+    "to": "commit-c211dc8"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-3c87041",
+    "to": "commit-e3ccaad"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-9c0e6f8",
+    "to": "commit-7caac6f"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-b54dbc7",
+    "to": "commit-0f67603"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.2.2",
+    "to": "v2.2.3"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.11.2",
+    "to": "v1.11.3"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.35.1",
+    "to": "v0.36.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:keberos/button-shortcuts",
+    "name": "Button Shortcuts",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:on1san/crystal-clear-sprite-sheet-converter",
+    "name": "Crystal-Clear-Sprite-Sheet-Converter",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:khabirthegoat/voxel-mod-backup",
+    "name": "Dramatic Shape Voxel Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:illanrego/gen1recomp-encounter-guide",
+    "name": "Encounter Guide",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jonboncovey/gen2_voxelmod",
+    "name": "Gen 2 Voxel Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:celsoalexandersantiagomartinez-stack/gen1_and_2_recomp",
+    "name": "gen1 and 2 recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:chrispanella/gen1recomp-mods",
+    "name": "gen1recomp-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dburton95/girl-mode",
+    "name": "Girl Mode",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/green_sgb_palette_gen1recomp",
+    "name": "Green's SGB Palette",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/gen1-recomp-hd-grass",
+    "name": "HD Grass + LGPE Wind Flowers",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:maybegreg/modern_type_framework",
+    "name": "Modern Type Framework",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:maaggel/move-descriptions",
+    "name": "Move Descriptions",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dburton95/non-binary-mode",
+    "name": "Non-Binary Mode",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-oaks-spare-starter",
+    "name": "Oak's Spare Starter",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ehren1337/gen1performancemonitor",
+    "name": "Performance Monitor",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wizzstar/pkmn-g1r-immersive-bicycle-mod",
+    "name": "PKMN-G1R-Immersive-Bicycle-Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:randyadr/gen-2-stadium-model-viewer-for-pokedex",
+    "name": "Pokemon Stadium 2 UI Model Viewer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:moonfall-man/pokemon-couch-multiplayer",
+    "name": "pokemon-couch-multiplayer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:radleynelson/pokemon_silver",
+    "name": "pokemon_silver",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gb:699802",
+    "name": "Quality of Life",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ty-mcdk/replace-poke-centre-theme",
+    "name": "Replace Poke Centre Theme",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:maxtomahawk/gen1recomp-savestates",
+    "name": "Save States",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:satori7kensho/gen1recomp-shiny-starters-gifts",
+    "name": "Shiny Starters, Gifts, NPC Trades & Day Care Eggs",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:menyas/unique-menu-icons",
+    "name": "Unique Menu Icons",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottcandy34/voxelvr",
+    "name": "VoxelVR",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gb:703606",
+    "name": "Will's Mod - Encounter Guide + Owned Battle HUD",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11T20:52:37Z",
   "new": [
    {

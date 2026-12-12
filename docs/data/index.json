@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T20:52:37Z",
- "count": 482,
+ "generated_at": "2026-12-12T19:39:09Z",
+ "count": 483,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -6619,7 +6619,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.7.0",
+   "version": "2.9.3",
    "categories": [
     "ART"
    ],
@@ -6629,18 +6629,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.7.0",
-    "tag": "v2.7.0",
-    "name": "v2.7.0",
+    "version": "2.9.3",
+    "tag": "v2.9.3",
+    "name": "v2.9.3",
     "prerelease": false,
-    "published_at": "2026-11-25T06:35:05Z",
+    "published_at": "2026-12-12T19:23:28Z",
     "zip": {
-     "name": "Kanto-Adventure-2.7.0.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.7.0/Kanto-Adventure-2.7.0.zip"
+     "name": "Kanto-Adventure-2.9.3.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.3/Kanto-Adventure-2.9.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-25T06:35:05Z",
+   "last_release": "2026-12-12T19:23:28Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -7541,7 +7541,7 @@
    "id": "max_raids",
    "title": "max raids",
    "author": "poooooby",
-   "version": "1.2.2",
+   "version": "1.2.3",
    "categories": [
     "GAMEPLAY"
    ],
@@ -7550,18 +7550,18 @@
    ],
    "summary": "Sword and Shield's Max Raid Battles for Gen1Recomp's Gen 3 games",
    "latest": {
-    "version": "1.2.2",
-    "tag": "v1.2.2",
-    "name": "v1.2.2",
+    "version": "1.2.3",
+    "tag": "v1.2.3",
+    "name": "v1.2.3",
     "prerelease": false,
-    "published_at": "2026-12-10T21:57:00Z",
+    "published_at": "2026-12-12T01:11:37Z",
     "zip": {
-     "name": "max_raids-1.2.2.zip",
-     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.2/max_raids-1.2.2.zip"
+     "name": "max_raids-1.2.3.zip",
+     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.3/max_raids-1.2.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T21:57:00Z",
+   "last_release": "2026-12-12T01:11:37Z",
    "repo": "https://github.com/poooooby/max-raids",
    "github": "poooooby/max-raids"
   },
@@ -8750,14 +8750,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-11T02:44:14Z",
+    "published_at": "2026-12-12T07:10:35Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-11T02:44:14Z",
+   "last_release": "2026-12-12T07:10:35Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -13565,6 +13565,35 @@
    "last_release": "2026-08-25T03:42:07Z",
    "repo": "https://github.com/inmento/Texture-Pack-Templates",
    "github": "inmento/Texture-Pack-Templates"
+  },
+  {
+   "folder": "Primor-Labs-Admin@the_rainbow_shell",
+   "id": "the_rainbow_shell",
+   "title": "The Rainbow Shell",
+   "author": "Primor-Labs-Admin",
+   "version": "1.0.3",
+   "categories": [
+    "TRANSLATION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
+   "latest": {
+    "version": "1.0.3",
+    "tag": "v1.0.3",
+    "name": "v1.0.3",
+    "prerelease": false,
+    "published_at": "2026-12-12T18:39:51Z",
+    "zip": {
+     "name": "TheRainbowShell-Windows-x86_64.zip",
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.0.3/TheRainbowShell-Windows-x86_64.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-12T18:39:51Z",
+   "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
+   "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },
   {
    "folder": "MrKrisSatan@the_world",
