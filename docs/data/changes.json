@@ -1,5 +1,312 @@
 [
  {
+  "date": "2026-12-13T19:04:34Z",
+  "new": [
+   {
+    "id": "gh:thcrazy420/gen1recomp-kanto-pinball",
+    "name": "Gen1recomp Kanto Pinball"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-37acea7",
+    "to": "commit-cdeb148"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.3.3",
+    "to": "1.3.5"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-c23ee33",
+    "to": "commit-d939c00"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-0166902",
+    "to": "commit-39b0eb8"
+   },
+   {
+    "id": "gh:zeak6464/gen1recomp-content-editor",
+    "name": "Gen1Recomp-Content-Editor",
+    "from": "content-editor-v0.1.187",
+    "to": "content-editor-v0.1.188"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-b10d552",
+    "to": "commit-fd0f39e"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-06ccbd7",
+    "to": "commit-225af55"
+   },
+   {
+    "id": "gh:thibautbus/gen1recomp-translation-mod-generator",
+    "name": "gen1recomp-translation-mod-generator",
+    "from": "v0.10.1",
+    "to": "v0.11.0"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-ee74fb9",
+    "to": "commit-d9e840c"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-06634d6",
+    "to": "commit-086c5f0"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-b0b2534",
+    "to": "commit-8265c72"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.3",
+    "to": "v2.9.5"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-c211dc8",
+    "to": "commit-e6a48c8"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-e3ccaad",
+    "to": "commit-922cb67"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-7caac6f",
+    "to": "commit-be647e7"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator",
+    "from": "gen1recomp-0.4.10",
+    "to": "gen1recomp-0.4.11"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.61.0",
+    "to": "1.62.0"
+   },
+   {
+    "id": "gh:artyrambles/st_spriteswapper",
+    "name": "Sprite Swapper by Stahl",
+    "from": "v.1.3.1",
+    "to": "v1.3.2"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.0.3",
+    "to": "v1.08"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-0f67603",
+    "to": "commit-b7bd259"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:lionheartchiptuner/2xgb-gen1recomp",
+    "name": "2xGB-gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/can-always-escape",
+    "name": "Always Escape",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:blackwing182/autosave_timer",
+    "name": "Autosave Timer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/press-b-to-escape-wild-encounters",
+    "name": "B to Escape Encounters",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zetto22/dex_radar",
+    "name": "Dex Radar",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:illanrego/wills-mod",
+    "name": "Encounters Guide",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/evolve-in-battle",
+    "name": "Evolve in Battle",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kurokratos/full_dex",
+    "name": "Full Dex",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:blankettomcat/gen2-recomp-time-date-selector",
+    "name": "Gen2-Recomp-Time-Date-Selector",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/help-story-guide",
+    "name": "HELP - Story Guide",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-kanto-dex-atlas",
+    "name": "Kanto Dex Atlas",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jtfresh90/kanto-life-mod",
+    "name": "Kanto Life",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:kurokratos/modern_qol",
+    "name": "Modern QoL",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kurokratos/new_types",
+    "name": "New Types",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bryanthaboi/nuzlocke",
+    "name": "Nuzlocke",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gamecorner-033/gen1pc-overworldencounters",
+    "name": "Overworld Wild Encounters Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tooandorisu/perfect-start",
+    "name": "Perfect Start",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:zyrancz/professor-oak-dv-stat-evaluation",
+    "name": "Professor Oak's Pokemon Appraisal",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:keberos/rename-character",
+    "name": "Rename Character",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:workspacedive/scripting-gen1recomp",
+    "name": "scripting gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/special-stat-split",
+    "name": "Special Stat Split",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bountyhunterkanden/statdex",
+    "name": "StatDex",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/fairy-steel-dark-and-typing-charts",
+    "name": "STEEL/FAIRY AND TYPING CHARTS",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:eioo/gen1recomp-finnish-mod",
+    "name": "Suomi",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zetto22/sweet_share",
+    "name": "Sweet Share",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-trainer-forfeit",
+    "name": "Trainer Forfeit & Rematches",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/trainers-let-you-choose-lead-pokemon",
+    "name": "Trainers Let You Choose Lead Pokemon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bryanthaboi/versaovermelha",
+    "name": "VersãoVermelha",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:pustal/webmon",
+    "name": "Webmon",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-12T19:39:09Z",
   "new": [
    {

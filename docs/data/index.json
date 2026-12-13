@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T19:39:09Z",
+ "generated_at": "2026-12-13T19:04:34Z",
  "count": 483,
  "mods": [
   {
@@ -3736,7 +3736,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.3.3",
+   "version": "1.3.5",
    "categories": [
     "CONTENT"
    ],
@@ -3745,18 +3745,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.3.3",
-    "tag": "1.3.3",
-    "name": "1.3.3",
+    "version": "1.3.5",
+    "tag": "1.3.5",
+    "name": "1.3.5",
     "prerelease": false,
-    "published_at": "2026-12-10T15:50:33Z",
+    "published_at": "2026-12-13T00:06:09Z",
     "zip": {
-     "name": "Free-Roam-1.3.3.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.3/Free-Roam-1.3.3.zip"
+     "name": "Free-Roam-1.3.5.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.3.5/Free-Roam-1.3.5.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T15:50:33Z",
+   "last_release": "2026-12-13T00:06:09Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4754,7 +4754,7 @@
    "id": "gen1recomp_content_editor",
    "title": "Gen1Recomp-Content-Editor",
    "author": "zeak6464",
-   "version": "content-editor-v0.1.187",
+   "version": "content-editor-v0.1.188",
    "categories": [
     "TOOL"
    ],
@@ -4763,18 +4763,18 @@
    ],
    "summary": "Pokemon Gen 1 Content Editor",
    "latest": {
-    "version": "content-editor-v0.1.187",
-    "tag": "content-editor-v0.1.187",
-    "name": "content-editor-v0.1.187",
+    "version": "content-editor-v0.1.188",
+    "tag": "content-editor-v0.1.188",
+    "name": "content-editor-v0.1.188",
     "prerelease": false,
-    "published_at": "2026-12-08T17:48:55Z",
+    "published_at": "2026-12-12T21:35:08Z",
     "zip": {
      "name": "gen1recomp-content-editor-win64.zip",
-     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.187/gen1recomp-content-editor-win64.zip"
+     "url": "https://github.com/zeak6464/Gen1Recomp-Content-Editor/releases/download/content-editor-v0.1.188/gen1recomp-content-editor-win64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-08T17:48:55Z",
+   "last_release": "2026-12-12T21:35:08Z",
    "repo": "https://github.com/zeak6464/Gen1Recomp-Content-Editor",
    "github": "zeak6464/Gen1Recomp-Content-Editor"
   },
@@ -5251,7 +5251,7 @@
    "id": "gen1recomp_translation_mod_generator",
    "title": "gen1recomp-translation-mod-generator",
    "author": "thibautbus",
-   "version": "0.10.1",
+   "version": "0.11.0",
    "categories": [
     "TOOL"
    ],
@@ -5260,18 +5260,18 @@
    ],
    "summary": "Generate ready-to-import multilingual translation mods for gen1recomp using your own dumps of the US cartridges.",
    "latest": {
-    "version": "0.10.1",
-    "tag": "v0.10.1",
-    "name": "v0.10.1",
+    "version": "0.11.0",
+    "tag": "v0.11.0",
+    "name": "v0.11.0",
     "prerelease": false,
-    "published_at": "2026-10-10T20:38:26Z",
+    "published_at": "2026-12-13T12:22:01Z",
     "zip": {
-     "name": "gen1recomp-translation-mod-generator-0.10.1-gui-macos-x86_64.zip",
-     "url": "https://github.com/thibautbus/gen1recomp-translation-mod-generator/releases/download/v0.10.1/gen1recomp-translation-mod-generator-0.10.1-gui-macos-x86_64.zip"
+     "name": "gen1recomp-translation-mod-generator-0.11.0-gui-macos-x86_64.zip",
+     "url": "https://github.com/thibautbus/gen1recomp-translation-mod-generator/releases/download/v0.11.0/gen1recomp-translation-mod-generator-0.11.0-gui-macos-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-10T20:38:26Z",
+   "last_release": "2026-12-13T12:22:01Z",
    "repo": "https://github.com/thibautbus/gen1recomp-translation-mod-generator",
    "github": "thibautbus/gen1recomp-translation-mod-generator"
   },
@@ -6619,7 +6619,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.3",
+   "version": "2.9.5",
    "categories": [
     "ART"
    ],
@@ -6629,18 +6629,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.3",
-    "tag": "v2.9.3",
-    "name": "v2.9.3",
+    "version": "2.9.5",
+    "tag": "v2.9.5",
+    "name": "v2.9.5",
     "prerelease": false,
-    "published_at": "2026-12-12T19:23:28Z",
+    "published_at": "2026-12-12T22:47:25Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.3.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.3/Kanto-Adventure-2.9.3.zip"
+     "name": "Kanto-Adventure-2.9.5.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.5/Kanto-Adventure-2.9.5.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-12T19:23:28Z",
+   "last_release": "2026-12-12T22:47:25Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -9499,7 +9499,7 @@
    "id": "phosphor_emulator",
    "title": "phosphor emulator",
    "author": "colsonrice",
-   "version": "gen1recomp-0.4.10",
+   "version": "gen1recomp-0.4.11",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -9508,18 +9508,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "gen1recomp-0.4.10",
-    "tag": "gen1recomp-0.4.10",
-    "name": "gen1recomp-0.4.10",
+    "version": "gen1recomp-0.4.11",
+    "tag": "gen1recomp-0.4.11",
+    "name": "gen1recomp-0.4.11",
     "prerelease": false,
-    "published_at": "2026-12-08T04:23:26Z",
+    "published_at": "2026-12-13T13:24:33Z",
     "zip": {
-     "name": "gen1recomp-fe303380e0cf.love",
-     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.10/gen1recomp-fe303380e0cf.love"
+     "name": "gen1recomp-eb65892ed050.love",
+     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.11/gen1recomp-eb65892ed050.love"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-08T04:23:26Z",
+   "last_release": "2026-12-13T13:24:33Z",
    "repo": "https://github.com/colsonrice/phosphor-emulator",
    "github": "colsonrice/phosphor-emulator"
   },
@@ -11261,7 +11261,7 @@
    "id": "qol_comp",
    "title": "QoL Comp",
    "author": "Theeohn",
-   "version": "1.61.0",
+   "version": "1.62.0",
    "categories": [
     "QOL"
    ],
@@ -11270,18 +11270,18 @@
    ],
    "summary": "One quality-of-life compilation mod for all eleven games in Gen1Recomp Deluxe",
    "latest": {
-    "version": "1.61.0",
-    "tag": "1.61.0",
-    "name": "1.61.0",
+    "version": "1.62.0",
+    "tag": "1.62.0",
+    "name": "1.62.0",
     "prerelease": false,
-    "published_at": "2026-11-30T01:10:30Z",
+    "published_at": "2026-12-13T19:35:15Z",
     "zip": {
-     "name": "qol_comp-1.61.0.zip",
-     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/1.61.0/qol_comp-1.61.0.zip"
+     "name": "qol_comp-1.62.0.zip",
+     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/1.62.0/qol_comp-1.62.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-30T01:10:30Z",
+   "last_release": "2026-12-13T19:35:15Z",
    "repo": "https://github.com/Theeohn/QoL-Comp",
    "github": "Theeohn/QoL-Comp"
   },
@@ -12775,7 +12775,7 @@
    "id": "ST_SPRITESWAPPER",
    "title": "Sprite Swapper by Stahl",
    "author": "artyrambles",
-   "version": ".1.3.1",
+   "version": "1.3.2",
    "categories": [
     "ART"
    ],
@@ -12784,18 +12784,18 @@
    ],
    "summary": "Utility mod for gen1recomp.",
    "latest": {
-    "version": ".1.3.1",
-    "tag": "v.1.3.1",
-    "name": "v.1.3.1",
+    "version": "1.3.2",
+    "tag": "v1.3.2",
+    "name": "v1.3.2",
     "prerelease": false,
-    "published_at": "2026-10-31T15:00:49Z",
+    "published_at": "2026-12-13T15:55:35Z",
     "zip": {
-     "name": "ST_SPRITESWAPPER_1-3-1.zip",
-     "url": "https://github.com/artyrambles/ST_SPRITESWAPPER/releases/download/v.1.3.1/ST_SPRITESWAPPER_1-3-1.zip"
+     "name": "ST_SPRITESWAPPER_1-3-2.zip",
+     "url": "https://github.com/artyrambles/ST_SPRITESWAPPER/releases/download/v1.3.2/ST_SPRITESWAPPER_1-3-2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-31T15:00:49Z",
+   "last_release": "2026-12-13T15:55:35Z",
    "games": [
     "gen1",
     "gen2",
@@ -13571,7 +13571,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.0.3",
+   "version": "1.08",
    "categories": [
     "TRANSLATION"
    ],
@@ -13580,18 +13580,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.0.3",
-    "tag": "v1.0.3",
-    "name": "v1.0.3",
+    "version": "1.08",
+    "tag": "v1.08",
+    "name": "v1.08",
     "prerelease": false,
-    "published_at": "2026-12-12T18:39:51Z",
+    "published_at": "2026-12-13T15:31:49Z",
     "zip": {
-     "name": "TheRainbowShell-Windows-x86_64.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.0.3/TheRainbowShell-Windows-x86_64.zip"
+     "name": "TheRainbowShell-Windows-x86_64.1.zip",
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.08/TheRainbowShell-Windows-x86_64.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-12T18:39:51Z",
+   "last_release": "2026-12-13T15:31:49Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },
