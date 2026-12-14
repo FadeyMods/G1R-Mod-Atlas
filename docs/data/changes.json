@@ -1,5 +1,360 @@
 [
  {
+  "date": "2026-12-14T20:52:32Z",
+  "new": [
+   {
+    "id": "gh:lucianoneo/lucianoneo",
+    "name": "LucianoNeo"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:lordsangreal/gen3_frlg_pt-br_mod",
+    "name": "[PT-BR] Versão Brasileira (FRLG)",
+    "from": "v0.1.9",
+    "to": "v0.2.0"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-c6ae6e1",
+    "to": "commit-32ee245"
+   },
+   {
+    "id": "gh:edgytoast/avp-ports-index",
+    "name": "avp ports index",
+    "from": "whats-new-2026-11-30",
+    "to": "whats-new-2026-12-07"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-cdeff7c",
+    "to": "commit-f7b6e08"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-76e7005",
+    "to": "commit-4d3a7dc"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.3.5",
+    "to": "1.4.1"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-d939c00",
+    "to": "commit-3678f2b"
+   },
+   {
+    "id": "gh:himionegranger/frlg-voxel-engine",
+    "name": "FRLG-Voxel-Engine",
+    "from": "commit-35d710d",
+    "to": "commit-1f8b35a"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.4",
+    "to": "v0.18.6"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-kanto-pinball",
+    "name": "Gen1recomp Kanto Pinball",
+    "from": "commit-21598f2",
+    "to": "10.0.0"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-fd0f39e",
+    "to": "commit-dedfd2d"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-225af55",
+    "to": "commit-525b962"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "2.0.9",
+    "to": "3.0.0"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-weatherfx-simulator",
+    "name": "Gen1recomp-WeatherFX-Simulator",
+    "from": "8.2.9",
+    "to": "8.3.2"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-d9e840c",
+    "to": "commit-0fe49f6"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-086c5f0",
+    "to": "commit-25b8d8d"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-8265c72",
+    "to": "commit-49784ff"
+   },
+   {
+    "id": "gh:matheus2x/ie3ogre-nds-recomp",
+    "name": "ie3ogre nds recomp",
+    "from": "v0.1.41",
+    "to": "v0.1.42"
+   },
+   {
+    "id": "gh:danielnash1611/jumpingoncoalsgame",
+    "name": "jumpingoncoalsgame",
+    "from": "commit-55bf396",
+    "to": "commit-8843f71"
+   },
+   {
+    "id": "gh:himionegranger/lightweight-weather-and-skies",
+    "name": "Lightweight Weather & Skies",
+    "from": "v1.3.0",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-e6a48c8",
+    "to": "commit-cccfa39"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-922cb67",
+    "to": "commit-d26d505"
+   },
+   {
+    "id": "gh:maulikmehta/obsidian-book-pipeline",
+    "name": "obsidian book pipeline",
+    "from": "commit-0fdd406",
+    "to": "commit-a6d2edc"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-be647e7",
+    "to": "commit-370ab87"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator",
+    "from": "gen1recomp-0.4.11",
+    "to": "gen1recomp-0.4.12"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.62.0",
+    "to": "1.7.0"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.4.20",
+    "to": "v1.5.0"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-b7bd259",
+    "to": "commit-bbd9744"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.2.3",
+    "to": "v2.2.5"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:xkrisl/character-sprite-selection",
+    "name": "Character Sprite Selection",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:weskestis/classic-ironmon-kaizo",
+    "name": "Classic Ironmon Kaizo",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gymleadermatt/disable_controller_gen1_recomp",
+    "name": "Controller Disabler",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:code-grub/crystal-animated-sprites",
+    "name": "Crystal Animated Sprites",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:mfsierpe/gen1recomp-dv-viewer",
+    "name": "DV Viewer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:radekhm/xp_multiplier_gen1recomp",
+    "name": "Exp Multiplier",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:xkrisl/fast-pokemon-center-heal",
+    "name": "Fast Pokemon Center Heal",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:weskestis/gen-1-randomizer-251-support",
+    "name": "Gen 1 Randomizer 251",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dix01/gen1recomp-firered-fx",
+    "name": "gen1recomp-FireRed-FX",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dix01/gen1recomp-mods",
+    "name": "gen1recomp-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kurokratos/gen1recomp-mods",
+    "name": "gen1recomp-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-weatherfx-simulator",
+    "name": "Gen1recomp-WeatherFX-Simulator",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:randyadr/gen2-cheat-menu",
+    "name": "Gen2 Gold Cheat Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:chrismckerracher/iron-nuzlocke",
+    "name": "Iron Nuzlocke",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-lets-go-catch-throw",
+    "name": "Let's Go Catch & Throw",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kurokratos/level_caps",
+    "name": "Level Caps",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ascedent-omega/omega-kanto-ascendant----gen2recomp",
+    "name": "Omega Kanto Ascendant    Gen2Recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:argallo/palworld_crafting",
+    "name": "Palworld Crafting",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:battlica/party-hud-switcher",
+    "name": "Party HUD Switcher",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:radekhm/party_presets_gen1recomp",
+    "name": "Party Presets",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:moglipapy/pm-crystal-android",
+    "name": "PM-Crystal-Android",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:moonfall-man/pokemon-couch-multiplayer",
+    "name": "pokemon-couch-multiplayer",
+    "from": "abandoned",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:moonfall-man/pokepack",
+    "name": "pokepack",
+    "from": "inactive",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:chrismckerracher/quiet-please",
+    "name": "Quiet Please",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:luisvent/gen1recomp_smartai",
+    "name": "Smart Ai",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:alewiccan/trimuigen2recomp",
+    "name": "TrimuiGen2Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ascedent-omega/voxel-omega-ascendant-----gen2recomp",
+    "name": "Voxel Omega Ascendant     Gen2Recomp",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13T19:04:34Z",
   "new": [
    {
