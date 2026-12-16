@@ -1,5 +1,307 @@
 [
  {
+  "date": "2026-12-16T00:22:05Z",
+  "new": [],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-cdeb148",
+    "to": "commit-a2555e1"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-32ee245",
+    "to": "commit-ce9ace7"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-f7b6e08",
+    "to": "commit-ebe4697"
+   },
+   {
+    "id": "gh:dburton95/crystal",
+    "name": "Crystal",
+    "from": "2.2.1",
+    "to": "3.0.0"
+   },
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "commit-3dbf04b",
+    "to": "commit-a09771a"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-3678f2b",
+    "to": "commit-2df5601"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.6",
+    "to": "v0.18.7"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-kanto-pinball",
+    "name": "Gen1recomp Kanto Pinball",
+    "from": "10.0.0",
+    "to": "13.1.1"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-dedfd2d",
+    "to": "commit-c9d94db"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-525b962",
+    "to": "commit-48d9357"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-nexus-ui",
+    "name": "Gen1recomp-Nexus-UI",
+    "from": "1.0.83",
+    "to": "1.0.85"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "3.0.0",
+    "to": "4.0.0"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-weatherfx-simulator",
+    "name": "Gen1recomp-WeatherFX-Simulator",
+    "from": "8.3.2",
+    "to": "8.3.6"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-0fe49f6",
+    "to": "commit-69ecb60"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-25b8d8d",
+    "to": "commit-dfddcad"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-49784ff",
+    "to": "commit-3f92a1e"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.5",
+    "to": "v2.9.7"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-cccfa39",
+    "to": "commit-5625a96"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-d26d505",
+    "to": "commit-a88c799"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-370ab87",
+    "to": "commit-20c1d33"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator",
+    "from": "gen1recomp-0.4.12",
+    "to": "gen1recomp-0.4.13"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "commit-3dbf04b",
+    "to": "commit-3a554a2"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.4",
+    "to": "v1.0.5"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-bbd9744",
+    "to": "commit-c1d12eb"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v0.36.0",
+    "to": "v1.0.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:randyadr/gen1recomp-character-selector",
+    "name": "3D Character Selector - Mobile Touch (Gen 1 + Gen 2)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:businessmachines02/a-new-world",
+    "name": "A New World",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:businessmachines02/anime-realism",
+    "name": "Anime Realism",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:almewty/crystal-time-change",
+    "name": "crystal time change",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:glamurio/dex_expansion",
+    "name": "Dex Expansion (Gen 2-5)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tridentbr/firered-languages",
+    "name": "FireRed languages",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:jo5-k/floating-glass-gen3",
+    "name": "Floating Glass Gen3",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:rakmahefa/g1r-mods",
+    "name": "G1R Mods",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:highdrexler/gen-3-inspired-ui-overhaul-for-gen1recomp-v2.0",
+    "name": "Gen 3 Inspired UI Overhaul",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:armstrongthomas/gen1-modern-ui",
+    "name": "Gen1 Modern UI",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:iphoenix042/gen1recomp-mods",
+    "name": "Gen1Recomp Mods",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-nexus-ui",
+    "name": "Gen1recomp-Nexus-UI",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:gmarcmods/gmarcs_gen2_spanish_mod",
+    "name": "gmarcs gen2 spanish mod",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:maybegreg/g2_sprites_for_natdex",
+    "name": "GSC Style Recolorisation for Gen 1",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:miguelcjalmeida/hiddenstats",
+    "name": "HiddenStats",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:therhyswyrill/instant_heal_pc_rest",
+    "name": "Nurse Speed Heal & PC Rest",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:admyrick/obt",
+    "name": "Obt",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:swissguy/omniqol",
+    "name": "OmniQoL",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gawdmode/phasmopokea",
+    "name": "PhasmoPokéa",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:sweetjbro/pokemon-matrix-widget",
+    "name": "Pokemon Matrix Widget",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:mresnick67/gen1recomp-pokewalker",
+    "name": "Pokewalker",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:is2b007/reed",
+    "name": "Reed",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-scotts-sprite-hub",
+    "name": "Scott's Sprite Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zyrancz/tap-to-move",
+    "name": "Tap to Move",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14T20:52:32Z",
   "new": [
    {

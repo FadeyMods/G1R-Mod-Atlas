@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T20:52:32Z",
+ "generated_at": "2026-12-16T00:22:05Z",
  "count": 483,
  "mods": [
   {
@@ -2148,7 +2148,7 @@
    "id": "crystal",
    "title": "Crystal",
    "author": "dburton95",
-   "version": "2.2.1",
+   "version": "3.0.0",
    "categories": [
     "ART"
    ],
@@ -2157,18 +2157,18 @@
    ],
    "summary": "A player sprite mod for gen1recomp",
    "latest": {
-    "version": "2.2.1",
-    "tag": "2.2.1",
-    "name": "2.2.1",
+    "version": "3.0.0",
+    "tag": "3.0.0",
+    "name": "3.0.0",
     "prerelease": false,
-    "published_at": "2026-11-25T13:09:53Z",
+    "published_at": "2026-12-15T18:10:46Z",
     "zip": {
-     "name": "crystal-2.2.1.zip",
-     "url": "https://github.com/dburton95/crystal/releases/download/2.2.1/crystal-2.2.1.zip"
+     "name": "crystal-3.0.0.zip",
+     "url": "https://github.com/dburton95/crystal/releases/download/3.0.0/crystal-3.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-11-25T13:09:53Z",
+   "last_release": "2026-12-15T18:10:46Z",
    "games": [
     "gen1",
     "gold",
@@ -4157,7 +4157,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.18.6",
+   "version": "0.18.7",
    "categories": [
     "LIBRARY"
    ],
@@ -4166,18 +4166,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.18.6",
-    "tag": "v0.18.6",
-    "name": "v0.18.6",
+    "version": "0.18.7",
+    "tag": "v0.18.7",
+    "name": "v0.18.7",
     "prerelease": false,
-    "published_at": "2026-12-14T15:55:40Z",
+    "published_at": "2026-12-14T21:13:11Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.18.6.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.6/gen3-hd-sprites-0.18.6.zip"
+     "name": "gen3-hd-sprites-0.18.7.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.7/gen3-hd-sprites-0.18.7.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T15:55:40Z",
+   "last_release": "2026-12-14T21:13:11Z",
    "games": [
     "gen3"
    ],
@@ -4638,7 +4638,7 @@
    "id": "gen1recomp_kanto_pinball",
    "title": "Gen1recomp Kanto Pinball",
    "author": "THCrazy420",
-   "version": "10.0.0",
+   "version": "13.1.1",
    "categories": [
     "OTHER"
    ],
@@ -4647,18 +4647,18 @@
    ],
    "summary": "Gen1recomp Kanto Pinball",
    "latest": {
-    "version": "10.0.0",
-    "tag": "10.0.0",
-    "name": "10.0.0",
+    "version": "13.1.1",
+    "tag": "13.1.1",
+    "name": "13.1.1",
     "prerelease": false,
-    "published_at": "2026-12-14T20:54:32Z",
+    "published_at": "2026-12-15T14:24:58Z",
     "zip": {
-     "name": "kanto_pinball-10.0.0.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball/releases/download/10.0.0/kanto_pinball-10.0.0.zip"
+     "name": "kanto_pinball-13.1.1.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball/releases/download/13.1.1/kanto_pinball-13.1.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T20:54:32Z",
+   "last_release": "2026-12-15T14:24:58Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball",
    "github": "THCrazy420/Gen1recomp-Kanto-Pinball"
   },
@@ -5106,7 +5106,7 @@
    "id": "gen1recomp_nexus_ui",
    "title": "Gen1recomp-Nexus-UI",
    "author": "THCrazy420",
-   "version": "1.0.83",
+   "version": "1.0.85",
    "categories": [
     "UI"
    ],
@@ -5115,18 +5115,18 @@
    ],
    "summary": "11 in 1 UI replacement",
    "latest": {
-    "version": "1.0.83",
-    "tag": "1.0.83",
-    "name": "1.0.83",
+    "version": "1.0.85",
+    "tag": "1.0.85",
+    "name": "1.0.85",
     "prerelease": false,
-    "published_at": "2026-09-09T04:29:19Z",
+    "published_at": "2026-12-15T13:36:50Z",
     "zip": {
-     "name": "NEXUS_UI-1.0.83.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI/releases/download/1.0.83/NEXUS_UI-1.0.83.zip"
+     "name": "NEXUS_UI-1.0.87-dev.123-PRIVATE-FULL-EDITABLE-INSTALLER-NO-ROM.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI/releases/download/1.0.85/NEXUS_UI-1.0.87-dev.123-PRIVATE-FULL-EDITABLE-INSTALLER-NO-ROM.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-09-09T04:29:19Z",
+   "last_release": "2026-12-15T13:36:50Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI",
    "github": "THCrazy420/Gen1recomp-Nexus-UI"
   },
@@ -5193,7 +5193,7 @@
    "id": "gen1recomp_poke_rave",
    "title": "Gen1recomp-Poke-Rave",
    "author": "THCrazy420",
-   "version": "3.0.0",
+   "version": "4.0.0",
    "categories": [
     "AUDIO"
    ],
@@ -5202,18 +5202,18 @@
    ],
    "summary": "Ravers Unite",
    "latest": {
-    "version": "3.0.0",
-    "tag": "3.0.0",
-    "name": "3.0.0",
+    "version": "4.0.0",
+    "tag": "4.0.0",
+    "name": "4.0.0",
     "prerelease": false,
-    "published_at": "2026-12-14T02:36:20Z",
+    "published_at": "2026-12-15T05:03:49Z",
     "zip": {
-     "name": "POKE_RAVE_DEV586_PRIVATE_FULL_WINDOWS_MOD.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave/releases/download/3.0.0/POKE_RAVE_DEV586_PRIVATE_FULL_WINDOWS_MOD.zip"
+     "name": "POKE_RAVE_DEV607_PRIVATE_FULL_WINDOWS_MOD.2.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave/releases/download/4.0.0/POKE_RAVE_DEV607_PRIVATE_FULL_WINDOWS_MOD.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T02:36:20Z",
+   "last_release": "2026-12-15T05:03:49Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave",
    "github": "THCrazy420/Gen1recomp-Poke-Rave"
   },
@@ -5339,7 +5339,7 @@
    "id": "gen1recomp_weatherfx_simulator",
    "title": "Gen1recomp-WeatherFX-Simulator",
    "author": "THCrazy420",
-   "version": "8.3.2",
+   "version": "8.3.6",
    "categories": [
     "ART"
    ],
@@ -5348,18 +5348,18 @@
    ],
    "summary": "Mods",
    "latest": {
-    "version": "8.3.2",
-    "tag": "8.3.2",
-    "name": "8.3.2",
+    "version": "8.3.6",
+    "tag": "8.3.6",
+    "name": "8.3.6",
     "prerelease": false,
-    "published_at": "2026-12-14T05:00:06Z",
+    "published_at": "2026-12-15T05:05:54Z",
     "zip": {
-     "name": "Weather_FX_S675_FULL_INSTALLABLE_EDITABLE_NO_ROM.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator/releases/download/8.3.2/Weather_FX_S675_FULL_INSTALLABLE_EDITABLE_NO_ROM.zip"
+     "name": "Weather_FX_S691_FULL_INSTALLABLE_EDITABLE_NO_ROM.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator/releases/download/8.3.6/Weather_FX_S691_FULL_INSTALLABLE_EDITABLE_NO_ROM.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T05:00:06Z",
+   "last_release": "2026-12-15T05:05:54Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator",
    "github": "THCrazy420/Gen1recomp-WeatherFX-Simulator"
   },
@@ -6648,7 +6648,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.5",
+   "version": "2.9.7",
    "categories": [
     "ART"
    ],
@@ -6658,18 +6658,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.5",
-    "tag": "v2.9.5",
-    "name": "v2.9.5",
+    "version": "2.9.7",
+    "tag": "v2.9.7",
+    "name": "v2.9.7",
     "prerelease": false,
-    "published_at": "2026-12-12T22:47:25Z",
+    "published_at": "2026-12-15T17:22:43Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.5.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.5/Kanto-Adventure-2.9.5.zip"
+     "name": "Kanto-Adventure-2.9.7.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.7/Kanto-Adventure-2.9.7.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-12T22:47:25Z",
+   "last_release": "2026-12-15T17:22:43Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -9528,7 +9528,7 @@
    "id": "phosphor_emulator",
    "title": "phosphor emulator",
    "author": "colsonrice",
-   "version": "gen1recomp-0.4.12",
+   "version": "gen1recomp-0.4.13",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -9537,18 +9537,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "gen1recomp-0.4.12",
-    "tag": "gen1recomp-0.4.12",
-    "name": "gen1recomp-0.4.12",
+    "version": "gen1recomp-0.4.13",
+    "tag": "gen1recomp-0.4.13",
+    "name": "gen1recomp-0.4.13",
     "prerelease": false,
-    "published_at": "2026-12-14T05:04:56Z",
+    "published_at": "2026-12-14T22:32:46Z",
     "zip": {
-     "name": "gen1recomp-855218ce0404.love",
-     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.12/gen1recomp-855218ce0404.love"
+     "name": "gen1recomp-2e9403640110.love",
+     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.13/gen1recomp-2e9403640110.love"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T05:04:56Z",
+   "last_release": "2026-12-14T22:32:46Z",
    "repo": "https://github.com/colsonrice/phosphor-emulator",
    "github": "colsonrice/phosphor-emulator"
   },
@@ -13297,7 +13297,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "categories": [
     "BALANCE"
    ],
@@ -13306,18 +13306,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.4",
-    "tag": "v1.0.4",
-    "name": "v1.0.4",
+    "version": "1.0.5",
+    "tag": "v1.0.5",
+    "name": "v1.0.5",
     "prerelease": false,
-    "published_at": "2026-12-03T15:49:59Z",
+    "published_at": "2026-12-15T18:43:18Z",
     "zip": {
-     "name": "smbjr-v1.0.4-web.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.4/smbjr-v1.0.4-web.zip"
+     "name": "smbjr-v1.0.5-web.zip",
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.5/smbjr-v1.0.5-web.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-03T15:49:59Z",
+   "last_release": "2026-12-15T18:43:18Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
