@@ -1,5 +1,278 @@
 [
  {
+  "date": "2026-12-17T10:57:35Z",
+  "new": [
+   {
+    "id": "gh:bryanthaboi/supervoxel69",
+    "name": "SuperVoxel69"
+   },
+   {
+    "id": "gh:depende3000/hidden_item_sparkles",
+    "name": "hidden item sparkles"
+   },
+   {
+    "id": "gh:thegildedgoo/thor-obtainium-pack",
+    "name": "thor obtainium pack"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:businessmachines02/anime-realism",
+    "name": "Anime Realism",
+    "from": "v4.2.10",
+    "to": "v1.9.2"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-ce9ace7",
+    "to": "commit-9ae577d"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-ebe4697",
+    "to": "commit-1b9f4a3"
+   },
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "commit-a09771a",
+    "to": "commit-405c587"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-2df5601",
+    "to": "commit-8b69864"
+   },
+   {
+    "id": "gh:waifu4life/g1r-frontend",
+    "name": "G1R-Frontend",
+    "from": "1.05.0",
+    "to": "1.08.0"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-c9d94db",
+    "to": "commit-b0599eb"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-48d9357",
+    "to": "commit-4dff2e7"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-69ecb60",
+    "to": "commit-a40eb04"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-dfddcad",
+    "to": "commit-0095261"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-3f92a1e",
+    "to": "commit-45f18a9"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.68",
+    "to": "v0.8.72"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-5625a96",
+    "to": "commit-4ccccc9"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-a88c799",
+    "to": "commit-a7180e9"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-20c1d33",
+    "to": "commit-95cec80"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator",
+    "from": "gen1recomp-0.4.13",
+    "to": "gen1recomp-0.4.16"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "commit-3a554a2",
+    "to": "commit-405c587"
+   },
+   {
+    "id": "gh:waifu4life/project-highlander-gen1-2",
+    "name": "Project Highlander Gen1 2",
+    "from": "1.88.0",
+    "to": "1.91.0"
+   },
+   {
+    "id": "gh:waifu4life/project-highlander-gen3",
+    "name": "Project Highlander Gen3",
+    "from": "1.97.0",
+    "to": "1.98.0"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.7.0",
+    "to": "1.7.1"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.0",
+    "to": "v1.5.4"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.08",
+    "to": "v1.09"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.2.5",
+    "to": "v2.2.6"
+   },
+   {
+    "id": "gh:poooooby/vivid-worlds-og",
+    "name": "vivid worlds og",
+    "from": "v1.3.1",
+    "to": "v1.3.3"
+   },
+   {
+    "id": "gh:pustal/webos-repo",
+    "name": "webos repo",
+    "from": "commit-3e4cb79",
+    "to": "commit-00f5567"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.0.1",
+    "to": "v1.0.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:diegolix29/advance-shape-mod-gen1recomp",
+    "name": "Advanced Voxel Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:czajo/gen1recomp-autosave",
+    "name": "Auto Save",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dscrete/gen1recomp_dscrete-items",
+    "name": "DScrete Items",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:waifu4life/g1r-frontend",
+    "name": "G1R-Frontend",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:workspacedive/gen1recomp",
+    "name": "gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:weskestis/hardcore-nuzlocke",
+    "name": "Hardcore-Nuzlocke",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:harryw4444/harryw4444",
+    "name": "harryw4444",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dburton95/its-clefairy",
+    "name": "Its Clefairy",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:polotas/kanto-coastal-ferry",
+    "name": "kanto-coastal-ferry",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:audris42/mods-gen1recomp",
+    "name": "Mods-Gen1Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dann1994/pokemon-edici-n-definitiva",
+    "name": "Pokemon edici n definitiva",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:johnjohto/pokemon-mods",
+    "name": "pokemon-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:theeelyt/g1r-hns",
+    "name": "Pokémon Heart & Soul - Exploration Prototype",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:blankettomcat/random-starters-gen-2",
+    "name": "Random Starters Gen 2",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:smidja2/red-3d-npc-viewer",
+    "name": "Red 3D NPC Viewer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:shanemcgovernie/surround-audio",
+    "name": "Stereo & 5.1 Audio",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16T00:22:05Z",
   "new": [],
   "updated": [
