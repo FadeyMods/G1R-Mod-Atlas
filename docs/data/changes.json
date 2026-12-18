@@ -1,5 +1,234 @@
 [
  {
+  "date": "2026-12-18T10:32:45Z",
+  "new": [
+   {
+    "id": "gh:ohgrimm/classicplus_exploration_edition",
+    "name": "ClassicPlus Exploration Edition"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-a2555e1",
+    "to": "commit-d818419"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-9ae577d",
+    "to": "commit-bcb7dcc"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.4.1",
+    "to": "1.5.0"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-8b69864",
+    "to": "commit-c9f0438"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.18.7",
+    "to": "v0.19.0"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-b0599eb",
+    "to": "commit-ffb4ac0"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-4dff2e7",
+    "to": "commit-109af1d"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-a40eb04",
+    "to": "commit-f61c956"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-0095261",
+    "to": "commit-03b4897"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-45f18a9",
+    "to": "commit-9347816"
+   },
+   {
+    "id": "gh:depende3000/hidden_item_sparkles",
+    "name": "hidden item sparkles",
+    "from": "v1.0.0",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.2.3",
+    "to": "v1.2.4"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-4ccccc9",
+    "to": "commit-c68b7e2"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.21.1",
+    "to": "v0.22.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-a7180e9",
+    "to": "commit-947ef20"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-95cec80",
+    "to": "commit-b4dd389"
+   },
+   {
+    "id": "gh:colsonrice/phosphor-emulator",
+    "name": "phosphor emulator",
+    "from": "gen1recomp-0.4.16",
+    "to": "gen1recomp-0.4.17"
+   },
+   {
+    "id": "gh:bryanthaboi/supervoxel69",
+    "name": "SuperVoxel69",
+    "from": "v0.1.7",
+    "to": "v0.1.9"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.2.6",
+    "to": "v2.3.0"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.11.3",
+    "to": "v1.12.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gb:706225",
+    "name": "[GEN1] Gold & Silver Soundtrack",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gb:706236",
+    "name": "[GEN1] Green Sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gb:706230",
+    "name": "[GEN1] Red ReTranslated",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tebwritescode/battlepad",
+    "name": "BattlePad",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanehudson-gen1recomp-mods/dev-hook-inspector",
+    "name": "Dev Hook Inspector",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanehudson-gen1recomp-mods/double_battles",
+    "name": "Double Battles",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tebwritescode/gen1recomp-mods",
+    "name": "gen1recomp-mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-mods-index",
+    "name": "gen1recomp-mods-index",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:donwaztok/gen3recomp",
+    "name": "Gen3Recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanehudson-gen1recomp-mods/pmd_sky_sprites",
+    "name": "pmd_sky_sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:code-grub/pokebag-plus",
+    "name": "PokéBag+",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:otaconrevengeance/gold_ost",
+    "name": "Pokémon Gold & Silver OST",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:razor1993-real/flyingoverhaul",
+    "name": "Razor1993s Flying Overhaul",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:alamops/rbyrunforrest",
+    "name": "Run Forrest",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:scottexplores/gen1recomp-battle-art-kanto",
+    "name": "Scott's Battle Art Kanto",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:castdrian/tloz-recomp-mania",
+    "name": "TLoZ: Recomp Mania",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17T10:57:35Z",
   "new": [
    {

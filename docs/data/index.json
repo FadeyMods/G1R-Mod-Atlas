@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T10:57:35Z",
- "count": 484,
+ "generated_at": "2026-12-18T10:32:45Z",
+ "count": 485,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -1849,6 +1849,35 @@
    "last_release": "2026-08-14T22:08:40Z",
    "repo": "https://github.com/weskestis/Classic-Ironmon-Kaizo",
    "github": "weskestis/Classic-Ironmon-Kaizo"
+  },
+  {
+   "folder": "Ohgrimm@classicplus_exploration_edition",
+   "id": "classicplus_exploration_edition",
+   "title": "ClassicPlus Exploration Edition",
+   "author": "Ohgrimm",
+   "version": ".1.0.2",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "A customizable exploration and navigation mod for Gen1Recomp. ",
+   "latest": {
+    "version": ".1.0.2",
+    "tag": "v.1.0.2",
+    "name": "v.1.0.2",
+    "prerelease": false,
+    "published_at": "2026-12-18T03:14:12Z",
+    "zip": {
+     "name": "ClassicPlus_Exploration_Edition_v1.0.2.zip",
+     "url": "https://github.com/Ohgrimm/ClassicPlus_Exploration_Edition/releases/download/v.1.0.2/ClassicPlus_Exploration_Edition_v1.0.2.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-18T03:14:12Z",
+   "repo": "https://github.com/Ohgrimm/ClassicPlus_Exploration_Edition",
+   "github": "Ohgrimm/ClassicPlus_Exploration_Edition"
   },
   {
    "folder": "Tooandorisu@cleanui_gen3",
@@ -3736,7 +3765,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.4.1",
+   "version": "1.5.0",
    "categories": [
     "CONTENT"
    ],
@@ -3745,18 +3774,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.4.1",
-    "tag": "1.4.1",
-    "name": "1.4.1",
+    "version": "1.5.0",
+    "tag": "1.5.0",
+    "name": "1.5.0",
     "prerelease": false,
-    "published_at": "2026-12-13T20:43:16Z",
+    "published_at": "2026-12-18T04:41:23Z",
     "zip": {
-     "name": "Free-Roam-1.4.1.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.4.1/Free-Roam-1.4.1.zip"
+     "name": "Free-Roam-1.5.0.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.0/Free-Roam-1.5.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-13T20:43:16Z",
+   "last_release": "2026-12-18T04:41:23Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4157,7 +4186,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.18.7",
+   "version": "0.19.0",
    "categories": [
     "LIBRARY"
    ],
@@ -4166,18 +4195,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.18.7",
-    "tag": "v0.18.7",
-    "name": "v0.18.7",
+    "version": "0.19.0",
+    "tag": "v0.19.0",
+    "name": "v0.19.0",
     "prerelease": false,
-    "published_at": "2026-12-14T21:13:11Z",
+    "published_at": "2026-12-17T15:19:58Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.18.7.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.18.7/gen3-hd-sprites-0.18.7.zip"
+     "name": "gen3-hd-sprites-0.19.0.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.0/gen3-hd-sprites-0.19.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T21:13:11Z",
+   "last_release": "2026-12-17T15:19:58Z",
    "games": [
     "gen3"
    ],
@@ -6147,7 +6176,7 @@
    "id": "hidden_item_sparkles",
    "title": "hidden item sparkles",
    "author": "depende3000",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "categories": [
     "ART"
    ],
@@ -6157,18 +6186,18 @@
    ],
    "summary": "Gen1Recomp mod: marks uncollected hidden items with a blinking sparkle on the overworld (Red/Blue/Yellow)",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2026-12-16T19:35:06Z",
+    "published_at": "2026-12-17T11:47:47Z",
     "zip": {
-     "name": "hidden_item_sparkles-1.0.0.zip",
-     "url": "https://github.com/depende3000/hidden_item_sparkles/releases/download/v1.0.0/hidden_item_sparkles-1.0.0.zip"
+     "name": "hidden_item_sparkles-1.1.0.zip",
+     "url": "https://github.com/depende3000/hidden_item_sparkles/releases/download/v1.1.0/hidden_item_sparkles-1.1.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-16T19:35:06Z",
+   "last_release": "2026-12-17T11:47:47Z",
    "repo": "https://github.com/depende3000/hidden_item_sparkles",
    "github": "depende3000/hidden_item_sparkles"
   },
@@ -7600,7 +7629,7 @@
    "id": "max_raids",
    "title": "max raids",
    "author": "poooooby",
-   "version": "1.2.3",
+   "version": "1.2.4",
    "categories": [
     "GAMEPLAY"
    ],
@@ -7609,18 +7638,18 @@
    ],
    "summary": "Sword and Shield's Max Raid Battles for Gen1Recomp's Gen 3 games",
    "latest": {
-    "version": "1.2.3",
-    "tag": "v1.2.3",
-    "name": "v1.2.3",
+    "version": "1.2.4",
+    "tag": "v1.2.4",
+    "name": "v1.2.4",
     "prerelease": false,
-    "published_at": "2026-12-12T01:11:37Z",
+    "published_at": "2026-12-17T15:20:15Z",
     "zip": {
-     "name": "max_raids-1.2.3.zip",
-     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.3/max_raids-1.2.3.zip"
+     "name": "max_raids-1.2.4.zip",
+     "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.4/max_raids-1.2.4.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-12T01:11:37Z",
+   "last_release": "2026-12-17T15:20:15Z",
    "repo": "https://github.com/poooooby/max-raids",
    "github": "poooooby/max-raids"
   },
@@ -8195,7 +8224,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "0.21.1",
+   "version": "0.22.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8204,18 +8233,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "0.21.1",
-    "tag": "v0.21.1",
-    "name": "v0.21.1",
+    "version": "0.22.0",
+    "tag": "v0.22.0",
+    "name": "v0.22.0",
     "prerelease": false,
-    "published_at": "2026-12-10T03:32:49Z",
+    "published_at": "2026-12-18T02:35:37Z",
     "zip": {
-     "name": "modern_spawns-0.21.1.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.21.1/modern_spawns-0.21.1.zip"
+     "name": "modern_spawns-0.22.0.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-10T03:32:49Z",
+   "last_release": "2026-12-18T02:35:37Z",
    "games": [
     "gen1",
     "gen2",
@@ -8809,14 +8838,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-16T05:43:03Z",
+    "published_at": "2026-12-18T04:54:18Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-16T05:43:03Z",
+   "last_release": "2026-12-18T04:54:18Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -9558,7 +9587,7 @@
    "id": "phosphor_emulator",
    "title": "phosphor emulator",
    "author": "colsonrice",
-   "version": "gen1recomp-0.4.16",
+   "version": "gen1recomp-0.4.17",
    "categories": [
     "TOTAL_CONVERSION"
    ],
@@ -9567,18 +9596,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "gen1recomp-0.4.16",
-    "tag": "gen1recomp-0.4.16",
-    "name": "gen1recomp-0.4.16",
+    "version": "gen1recomp-0.4.17",
+    "tag": "gen1recomp-0.4.17",
+    "name": "gen1recomp-0.4.17",
     "prerelease": false,
-    "published_at": "2026-12-16T18:58:34Z",
+    "published_at": "2026-12-17T19:46:04Z",
     "zip": {
-     "name": "gen1recomp-e95ab74baf05.love",
-     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.16/gen1recomp-e95ab74baf05.love"
+     "name": "gen1recomp-ced5d166807b.love",
+     "url": "https://github.com/colsonrice/phosphor-emulator/releases/download/gen1recomp-0.4.17/gen1recomp-ced5d166807b.love"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-16T18:58:34Z",
+   "last_release": "2026-12-17T19:46:04Z",
    "repo": "https://github.com/colsonrice/phosphor-emulator",
    "github": "colsonrice/phosphor-emulator"
   },
