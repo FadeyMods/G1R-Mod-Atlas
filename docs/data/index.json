@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:32:45Z",
- "count": 485,
+ "generated_at": "2026-12-19T10:01:48Z",
+ "count": 486,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -4750,6 +4750,35 @@
    "github": "cchrkk/gen1recomp-move-damage-info"
   },
   {
+   "folder": "YueYaiba@gen1recomp_sprite_styles",
+   "id": "gen1recomp_sprite_styles",
+   "title": "gen1recomp sprite styles",
+   "author": "YueYaiba",
+   "version": "3.4.4",
+   "categories": [
+    "ART"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Sprite Styles: Gen 1-5 Pokemon and trainer sprites, 16:9 battle backgrounds and transitions for Gen1Recomp, read from your own games",
+   "latest": {
+    "version": "3.4.4",
+    "tag": "v3.4.4",
+    "name": "v3.4.4",
+    "prerelease": false,
+    "published_at": "2026-12-19T10:10:15Z",
+    "zip": {
+     "name": "sprite_styles-3.4.4.zip",
+     "url": "https://github.com/YueYaiba/gen1recomp-sprite-styles/releases/download/v3.4.4/sprite_styles-3.4.4.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-19T10:10:15Z",
+   "repo": "https://github.com/YueYaiba/gen1recomp-sprite-styles",
+   "github": "YueYaiba/gen1recomp-sprite-styles"
+  },
+  {
    "folder": "MrKrisSatan@gen1recomp_acheivements",
    "id": "gen1recomp_acheivements",
    "title": "Gen1recomp-acheivements",
@@ -5578,7 +5607,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.72",
+   "version": "0.8.73",
    "categories": [
     "TRANSLATION"
    ],
@@ -5587,18 +5616,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.72",
-    "tag": "v0.8.72",
-    "name": "v0.8.72",
+    "version": "0.8.73",
+    "tag": "v0.8.73",
+    "name": "v0.8.73",
     "prerelease": false,
-    "published_at": "2026-12-17T09:29:04Z",
+    "published_at": "2026-12-19T04:07:20Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.72-ps5.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-ps5.zip"
+     "name": "Gen2Recomped-0.8.73-macos.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.73/Gen2Recomped-0.8.73-macos.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-17T09:29:04Z",
+   "last_release": "2026-12-19T04:07:20Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -6707,7 +6736,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.7",
+   "version": "2.9.10",
    "categories": [
     "ART"
    ],
@@ -6717,18 +6746,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.7",
-    "tag": "v2.9.7",
-    "name": "v2.9.7",
+    "version": "2.9.10",
+    "tag": "v2.9.10",
+    "name": "v2.9.10",
     "prerelease": false,
-    "published_at": "2026-12-15T17:22:43Z",
+    "published_at": "2026-12-19T09:32:50Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.7.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.7/Kanto-Adventure-2.9.7.zip"
+     "name": "Kanto-Adventure-2.9.10.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.10/Kanto-Adventure-2.9.10.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-15T17:22:43Z",
+   "last_release": "2026-12-19T09:32:50Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -13630,7 +13659,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.09",
+   "version": "1.1.0",
    "categories": [
     "TRANSLATION"
    ],
@@ -13639,18 +13668,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.09",
-    "tag": "v1.09",
-    "name": "v1.09",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2026-12-16T22:44:27Z",
+    "published_at": "2026-12-18T18:47:08Z",
     "zip": {
      "name": "TheRainbowShell-Windows-x86_64.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.09/TheRainbowShell-Windows-x86_64.zip"
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.0/TheRainbowShell-Windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-16T22:44:27Z",
+   "last_release": "2026-12-18T18:47:08Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },

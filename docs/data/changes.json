@@ -1,5 +1,244 @@
 [
  {
+  "date": "2026-12-19T10:01:48Z",
+  "new": [
+   {
+    "id": "gh:yueyaiba/gen1recomp-sprite-styles",
+    "name": "gen1recomp sprite styles"
+   },
+   {
+    "id": "gh:aynthor-recomps/aynthor-dualscreen-recomps",
+    "name": "aynthor dualscreen recomps"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-d818419",
+    "to": "commit-1e8c997"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-bcb7dcc",
+    "to": "commit-eca2267"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-c9f0438",
+    "to": "commit-658b410"
+   },
+   {
+    "id": "gh:himionegranger/frlg-voxel-engine",
+    "name": "FRLG-Voxel-Engine",
+    "from": "commit-1f8b35a",
+    "to": "commit-fd8c959"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-ffb4ac0",
+    "to": "commit-97c3bac"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-109af1d",
+    "to": "commit-4dabbdd"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-f61c956",
+    "to": "commit-05d1b48"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-03b4897",
+    "to": "commit-0b6ea5d"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-9347816",
+    "to": "commit-edfd5d2"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.72",
+    "to": "v0.8.73"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-ee8cc1a",
+    "to": "commit-0a24742"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.7",
+    "to": "v2.9.10"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-c68b7e2",
+    "to": "commit-63b070c"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-947ef20",
+    "to": "commit-18f011c"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-b4dd389",
+    "to": "commit-21aa226"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.09",
+    "to": "v1.1.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:arsdaemonia-design/gen1recomp-better-battles",
+    "name": "Better Battles",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tanukitooks/candy-jar",
+    "name": "Candy Jar",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ty-mcdk/custom-video-intro",
+    "name": "Custom Video Intro",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:smidja2/dx-realtime-and-overworld-for-gen1",
+    "name": "DX Realtime and Overworld (Gen 1)",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:mjdenucci/fast-pokemon-center",
+    "name": "Fast Pokemon Center",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:spencer-ross/gen1recomp-gen2-moves",
+    "name": "Gen 2 Moves & Learnsets 251",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:spencer-ross/gen1recomp-gen2-types",
+    "name": "Gen 2 Types 251 (Modern Kanto Compat)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:thingy-debug/gen-1-recomp-deltamon",
+    "name": "gen-1-recomp-deltamon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:deluxe0111/gen1recomp-content-editor",
+    "name": "Gen1Recomp Content Editor",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:jramiresbrito/mobile-pc",
+    "name": "Mobile PC",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:spencer-ross/gen1recomp-more-attacks",
+    "name": "More Attacks",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:smidja2/my-pokemon-ranch-importer",
+    "name": "My-Pokemon-Ranch-Importer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:keberos/pokeball-colorfix",
+    "name": "Pokeball Colorfix",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dunclan/pokemon-ptbr-voxel",
+    "name": "pokemon-ptbr-voxel",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tanukitooks/quest-menu",
+    "name": "Quest Menu",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:smidja2/rby-3d-npc",
+    "name": "RBY 3D NPC",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:sterlingwhy/recomp_mods",
+    "name": "recomp_mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tebwritescode/savesync",
+    "name": "SaveSync",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:xansur/silverencounters",
+    "name": "Silver Encounters",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:arsdaemonia-design/gen1recomp-vanillaplus",
+    "name": "Vanilla+",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:castdrian/what-the-heck",
+    "name": "what-the-heck",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18T10:32:45Z",
   "new": [
    {
