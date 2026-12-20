@@ -1,5 +1,324 @@
 [
  {
+  "date": "2026-12-20T10:08:17Z",
+  "new": [
+   {
+    "id": "gh:thcrazy420/gen1recomp-route-guardians",
+    "name": "Gen1recomp Route Guardians"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "commit-405c587",
+    "to": "commit-17259ea"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.4",
+    "to": "v1.4.6"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-658b410",
+    "to": "commit-f37a754"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.19.0",
+    "to": "v0.19.1"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-kanto-pinball",
+    "name": "Gen1recomp Kanto Pinball",
+    "from": "13.1.1",
+    "to": "14.1.1"
+   },
+   {
+    "id": "gh:yueyaiba/gen1recomp-sprite-styles",
+    "name": "gen1recomp sprite styles",
+    "from": "v3.4.4",
+    "to": "v3.4.6"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-97c3bac",
+    "to": "commit-b4d91dd"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-4dabbdd",
+    "to": "commit-8f4102b"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-weatherfx-simulator",
+    "name": "Gen1recomp-WeatherFX-Simulator",
+    "from": "8.3.6",
+    "to": "8.3.7"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-05d1b48",
+    "to": "commit-a2fa736"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-0b6ea5d",
+    "to": "commit-60ea46d"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-edfd5d2",
+    "to": "commit-cc6eef5"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.10",
+    "to": "v2.9.11"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.2.4",
+    "to": "v1.2.5"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-63b070c",
+    "to": "commit-d49efe5"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-18f011c",
+    "to": "commit-14e3f15"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-21aa226",
+    "to": "commit-efa9f2e"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "commit-405c587",
+    "to": "commit-17259ea"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-1e1d425",
+    "to": "commit-72cf6ff"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.7.1",
+    "to": "1.7.2"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.3.0",
+    "to": "v2.4.0"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.24.0",
+    "to": "v1.26.1"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.0.2",
+    "to": "v1.1.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:bentley734/1025dex",
+    "name": "1025Dex",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/1025dexnav",
+    "name": "1025DexNav",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:mrkrissatan/airivials",
+    "name": "AI Rivals",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:zeikar-ethereal/gen1recomp_bag_pc_999",
+    "name": "Bag and PC 999 Item Slots",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/battleuicustomizer",
+    "name": "Battle UI Customizer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/bedroom-snes",
+    "name": "Bedroom SNES",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/codebreaker",
+    "name": "CodeBreaker",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:keberos/gen1recomp-index",
+    "name": "gen1recomp-index",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yoga07/gen2recomp",
+    "name": "gen2recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/hd-dynamic-battlefields",
+    "name": "HD Dynamic Battlefields (Kanto + Johto + Hoenn Beta)",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/mewfrlg",
+    "name": "MewFRLG",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/missingno-mart",
+    "name": "MissingNo Mart",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/name-rater",
+    "name": "Name Rater",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/no-nickname",
+    "name": "No Nickname",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/noloadreport",
+    "name": "NoLoadReport",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:cademh/gen1_field-actions",
+    "name": "One-Button Field Actions",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/party-party",
+    "name": "Party-Party",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/pc-solitaire",
+    "name": "PC Games",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:keberos/pokedex-sprites-hgss",
+    "name": "Pokedex Sprites (HGSS)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:sataaa/pokemonstadiumrecomp",
+    "name": "PokemonStadiumRecomp",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:ruisu05/portyoshka",
+    "name": "Portyoshka",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/professors-favor",
+    "name": "Professors Favor",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:dudux42/recompmodlist",
+    "name": "recompModlist",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/screensaver",
+    "name": "Screensaver",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:rimurutorrent/faff0x-summon",
+    "name": "Summon",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/toolbattlemusic",
+    "name": "Tool Battle Music",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:l0rd92/gen1recomp-trainer-career",
+    "name": "Trainer Career",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:klx1204/types-mod-gen1recomp",
+    "name": "types mod gen1recomp",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19T10:01:48Z",
   "new": [
    {
