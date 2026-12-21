@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T10:08:17Z",
- "count": 487,
+ "generated_at": "2026-12-21T11:48:57Z",
+ "count": 486,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -4186,7 +4186,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.19.1",
+   "version": "0.19.2",
    "categories": [
     "LIBRARY"
    ],
@@ -4195,18 +4195,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
-    "name": "v0.19.1",
+    "version": "0.19.2",
+    "tag": "v0.19.2",
+    "name": "v0.19.2",
     "prerelease": false,
-    "published_at": "2026-12-20T00:02:56Z",
+    "published_at": "2026-12-20T17:03:48Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.19.1.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip"
+     "name": "gen3-hd-sprites-0.19.2.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.2/gen3-hd-sprites-0.19.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-20T00:02:56Z",
+   "last_release": "2026-12-20T17:03:48Z",
    "games": [
     "gen3"
    ],
@@ -4754,7 +4754,7 @@
    "id": "gen1recomp_sprite_styles",
    "title": "gen1recomp sprite styles",
    "author": "YueYaiba",
-   "version": "3.4.6",
+   "version": "3.4.7",
    "categories": [
     "ART"
    ],
@@ -4763,18 +4763,18 @@
    ],
    "summary": "Sprite Styles: Gen 1-5 Pokemon and trainer sprites, 16:9 battle backgrounds and transitions for Gen1Recomp, read from your own games",
    "latest": {
-    "version": "3.4.6",
-    "tag": "v3.4.6",
-    "name": "v3.4.6",
+    "version": "3.4.7",
+    "tag": "v3.4.7",
+    "name": "v3.4.7",
     "prerelease": false,
-    "published_at": "2026-12-19T19:41:57Z",
+    "published_at": "2026-12-20T17:24:23Z",
     "zip": {
-     "name": "sprite_styles-3.4.6.zip",
-     "url": "https://github.com/YueYaiba/gen1recomp-sprite-styles/releases/download/v3.4.6/sprite_styles-3.4.6.zip"
+     "name": "sprite_styles-3.4.7.zip",
+     "url": "https://github.com/YueYaiba/gen1recomp-sprite-styles/releases/download/v3.4.7/sprite_styles-3.4.7.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-19T19:41:57Z",
+   "last_release": "2026-12-20T17:24:23Z",
    "repo": "https://github.com/YueYaiba/gen1recomp-sprite-styles",
    "github": "YueYaiba/gen1recomp-sprite-styles"
   },
@@ -5607,7 +5607,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.73",
+   "version": "0.8.75",
    "categories": [
     "TRANSLATION"
    ],
@@ -5616,18 +5616,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.73",
-    "tag": "v0.8.73",
-    "name": "v0.8.73",
+    "version": "0.8.75",
+    "tag": "v0.8.75",
+    "name": "v0.8.75",
     "prerelease": false,
-    "published_at": "2026-12-19T04:07:20Z",
+    "published_at": "2026-12-21T03:33:43Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.73-macos.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.73/Gen2Recomped-0.8.73-macos.zip"
+     "name": "Gen2Recomped-0.8.75-macos.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-macos.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-19T04:07:20Z",
+   "last_release": "2026-12-21T03:33:43Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -5782,38 +5782,6 @@
    "last_release": "2026-12-08T10:14:56Z",
    "repo": "https://github.com/gpicart/gleaming-crystal",
    "github": "gpicart/gleaming-crystal"
-  },
-  {
-   "folder": "gmarcs@gmarcs_gen2_celebi_time_travel",
-   "id": "gmarcs_gen2_celebi_time_travel",
-   "title": "Gmarc's Gen 2 Celebi Through Time",
-   "author": "gmarcs",
-   "version": "0.0.19",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Celebi GS Ball event plus HGSS time-travel in Gen 2.",
-   "latest": {
-    "version": "0.0.19",
-    "tag": "v0.0.19",
-    "name": "v0.0.19",
-    "prerelease": false,
-    "published_at": "2026-11-07T15:15:56Z",
-    "zip": {
-     "name": "gmarcs_gen2_celebi_time_travel-0.0.19.zip",
-     "url": "https://github.com/gmarcmods/gmarcs_gen2_celebi_time_travel/releases/download/v0.0.19/gmarcs_gen2_celebi_time_travel-0.0.19.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-11-07T15:15:56Z",
-   "games": [
-    "gen2"
-   ],
-   "repo": "https://github.com/gmarcmods/gmarcs_gen2_celebi_time_travel",
-   "github": "gmarcmods/gmarcs_gen2_celebi_time_travel"
   },
   {
    "folder": "gmarcmods@gmarcs_gen2_spanish_mod",
@@ -6768,7 +6736,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.11",
+   "version": "2.9.12",
    "categories": [
     "ART"
    ],
@@ -6778,18 +6746,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.11",
-    "tag": "v2.9.11",
-    "name": "v2.9.11",
+    "version": "2.9.12",
+    "tag": "v2.9.12",
+    "name": "v2.9.12",
     "prerelease": false,
-    "published_at": "2026-12-20T05:27:42Z",
+    "published_at": "2026-12-20T17:42:09Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.11.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.11/Kanto-Adventure-2.9.11.zip"
+     "name": "Kanto-Adventure-2.9.12.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.12/Kanto-Adventure-2.9.12.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-20T05:27:42Z",
+   "last_release": "2026-12-20T17:42:09Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -8285,7 +8253,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "0.22.0",
+   "version": "0.23.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8294,18 +8262,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "0.22.0",
-    "tag": "v0.22.0",
-    "name": "v0.22.0",
+    "version": "0.23.0",
+    "tag": "v0.23.0",
+    "name": "v0.23.0",
     "prerelease": false,
-    "published_at": "2026-12-18T02:35:37Z",
+    "published_at": "2026-12-21T01:13:55Z",
     "zip": {
-     "name": "modern_spawns-0.22.0.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip"
+     "name": "modern_spawns-0.23.0.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-18T02:35:37Z",
+   "last_release": "2026-12-21T01:13:55Z",
    "games": [
     "gen1",
     "gen2",
@@ -8414,7 +8382,7 @@
    "id": "modern_ui_suite",
    "title": "Modern UI Suite",
    "author": "piftee",
-   "version": "0.1.43",
+   "version": "0.1.44",
    "categories": [
     "UI"
    ],
@@ -8423,18 +8391,18 @@
    ],
    "summary": "A responsive modern-retro interface for Pokémon menus, storage, Pokédex, battles, and moves in Gen1Recomp",
    "latest": {
-    "version": "0.1.43",
-    "tag": "v0.1.43",
-    "name": "v0.1.43",
+    "version": "0.1.44",
+    "tag": "v0.1.44",
+    "name": "v0.1.44",
     "prerelease": false,
-    "published_at": "2026-10-18T09:21:25Z",
+    "published_at": "2026-12-21T08:39:25Z",
     "zip": {
-     "name": "modern_ui_suite-0.1.43.zip",
-     "url": "https://github.com/piftee/gen1recomp-modern-ui-suite/releases/download/v0.1.43/modern_ui_suite-0.1.43.zip"
+     "name": "modern_ui_suite-0.1.44.zip",
+     "url": "https://github.com/piftee/gen1recomp-modern-ui-suite/releases/download/v0.1.44/modern_ui_suite-0.1.44.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-18T09:21:25Z",
+   "last_release": "2026-12-21T08:39:25Z",
    "games": [
     "gen1",
     "gen2"
@@ -13691,7 +13659,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.1.0",
+   "version": ".1.1.3",
    "categories": [
     "TRANSLATION"
    ],
@@ -13700,18 +13668,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "name": "v1.1.0",
+    "version": ".1.1.3",
+    "tag": "v.1.1.3",
+    "name": "v.1.1.3",
     "prerelease": false,
-    "published_at": "2026-12-18T18:47:08Z",
+    "published_at": "2026-12-20T17:00:57Z",
     "zip": {
      "name": "TheRainbowShell-Windows-x86_64.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.0/TheRainbowShell-Windows-x86_64.zip"
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v.1.1.3/TheRainbowShell-Windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-18T18:47:08Z",
+   "last_release": "2026-12-20T17:00:57Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },

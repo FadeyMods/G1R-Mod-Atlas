@@ -1,5 +1,400 @@
 [
  {
+  "date": "2026-12-21T11:48:57Z",
+  "new": [
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts"
+   },
+   {
+    "id": "gh:poooooby/poooooby.github.io",
+    "name": "poooooby.github.io"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-1e8c997",
+    "to": "commit-737dad6"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-eca2267",
+    "to": "commit-b75ef9e"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-1b9f4a3",
+    "to": "commit-4776aa1"
+   },
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "commit-17259ea",
+    "to": "commit-840985c"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.6",
+    "to": "v1.4.9"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-f37a754",
+    "to": "commit-a68c127"
+   },
+   {
+    "id": "gh:leomontenegro6/game-dialog-previewer",
+    "name": "game dialog previewer",
+    "from": "v0.0.2",
+    "to": "v0.1.2"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-gen3-boxes",
+    "name": "Gen 3 Box",
+    "from": "v1.27.9",
+    "to": "v1.27.10"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.19.1",
+    "to": "v0.19.2"
+   },
+   {
+    "id": "gh:yueyaiba/gen1recomp-sprite-styles",
+    "name": "gen1recomp sprite styles",
+    "from": "v3.4.6",
+    "to": "v3.4.7"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-b4d91dd",
+    "to": "commit-1c48013"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-8f4102b",
+    "to": "commit-d67deb2"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-a2fa736",
+    "to": "commit-dcecc05"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-60ea46d",
+    "to": "commit-421ef77"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-cc6eef5",
+    "to": "commit-5fb50f3"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.73",
+    "to": "v0.8.75"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.11",
+    "to": "v2.9.12"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-d49efe5",
+    "to": "commit-dfe6751"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-modern-kanto",
+    "name": "Modern Kanto",
+    "from": "v0.3.1",
+    "to": "v0.3.2"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.22.0",
+    "to": "v0.23.0"
+   },
+   {
+    "id": "gh:piftee/gen1recomp-modern-ui-suite",
+    "name": "Modern UI Suite",
+    "from": "v0.1.43",
+    "to": "v0.1.44"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-14e3f15",
+    "to": "commit-3b850c2"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-efa9f2e",
+    "to": "commit-d717701"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "commit-17259ea",
+    "to": "commit-840985c"
+   },
+   {
+    "id": "gh:poooooby/poooooby",
+    "name": "poooooby",
+    "from": "commit-10510aa",
+    "to": "commit-4f88c5e"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-72cf6ff",
+    "to": "commit-a73bb60"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-running-shoes",
+    "name": "Running Shoes",
+    "from": "v1.11.1",
+    "to": "v1.11.2"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.1.0",
+    "to": "v.1.1.3"
+   },
+   {
+    "id": "gh:poooooby/wooble-mod-index",
+    "name": "wooble mod index",
+    "from": "commit-5cb06b1",
+    "to": "commit-ae92e9b"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.12.1",
+    "to": "v1.13.0"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.1.1",
+    "to": "v1.1.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:jramiresbrito/1tb-agenda",
+    "name": "1TB Agenda",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gb:706221",
+    "name": "[GEN1] Gold & Silver Sprites (NOW WITH ANIMATED!)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-auto-breeder",
+    "name": "Auto Breeder",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gymleadermatt/badge_boost_glitch_gen1_recomp",
+    "name": "Badge Boost Glitch",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hydrohomie31415/better_battle_visuals",
+    "name": "Better Battle Visuals",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gymleadermatt/coalossal_gen1_recomp",
+    "name": "Coalossal 196",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-encounter-reset",
+    "name": "Encounter Reset",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-encounter-tour",
+    "name": "Encounter Tour",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-event-distributions",
+    "name": "Event Distributions",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:jrmsrs/fair-battles",
+    "name": "Fair Battles",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-mod-releases",
+    "name": "gen1recomp-mod-releases",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:inlasco/gen1recomp-web-pwa",
+    "name": "gen1recomp-web-pwa",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:n47h4ni3l/gen2recomp-indigo97",
+    "name": "INDIGO//97",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tectorifter/learn_any_move",
+    "name": "Learn any move",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-legalmon",
+    "name": "LegalMon",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:hunter6571/max_bag_capacity_gen2",
+    "name": "Max Bag Capacity",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gymleadermatt/mega_rayquaza_gen1_recomp",
+    "name": "Mega Rayquaza 152",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gymleadermatt/mewthree_gen1_recomp",
+    "name": "Mewthree 153",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:piftee/gen1recomp-modern-ui-suite",
+    "name": "Modern UI Suite",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:jramiresbrito/one-exp-line",
+    "name": "One EXP Line",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:real-cak3d/pokedex",
+    "name": "Pokedex",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-qol-suite",
+    "name": "QoL Suite",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gymleadermatt/rg_34xxsp_recomp_turbo",
+    "name": "RG 34XXSP Recomp Turbo (Controls)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ty-mcdk/safari-zone-infinite-steps",
+    "name": "Safari Zone Infinite Steps",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:capnjames95/gen1recomp-shiny-hunter",
+    "name": "Shiny Hunter",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:nezara/silph-scope-network",
+    "name": "Silph Scope Network",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nezara/silph-scope-tournament",
+    "name": "SilphScope-Tournament",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/sticky-zoom",
+    "name": "Sticky Zoom",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gymleadermatt/surge_trash_can_puzzle_gen1_recomp",
+    "name": "Trash Can Puzzle Solve",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/useful-marts-gold",
+    "name": "Useful Marts for Gold",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:davo1914/incompleta.-uso-de-referencia.-versioncristal-gen2recomped-spanish",
+    "name": "Version Cristal",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:poooooby/yapper-gen1recomp-mod-tool",
+    "name": "yapper-gen1recomp-mod-tool",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20T10:08:17Z",
   "new": [
    {
