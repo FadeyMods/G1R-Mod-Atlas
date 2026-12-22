@@ -1,5 +1,236 @@
 [
  {
+  "date": "2026-12-22T11:36:19Z",
+  "new": [
+   {
+    "id": "gh:materasua/-gen1recomp---3g-instant-text",
+    "name": " Gen1recomp   3G Instant Text"
+   },
+   {
+    "id": "gh:prebaked/wishes-of-tomorrow-native",
+    "name": "wishes of tomorrow native"
+   },
+   {
+    "id": "gh:chaoticspartan1/dramatic-mini-modifications-mod",
+    "name": "dramatic mini modifications mod"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:lordsangreal/gen3_frlg_pt-br_mod",
+    "name": "[PT-BR] Versão Brasileira (FRLG)",
+    "from": "v0.2.0",
+    "to": "v0.2.1"
+   },
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-737dad6",
+    "to": "commit-0c5a9a2"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-b75ef9e",
+    "to": "commit-3ae5124"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-4776aa1",
+    "to": "commit-c64cdb6"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-a68c127",
+    "to": "commit-592c63f"
+   },
+   {
+    "id": "gh:yueyaiba/gen1recomp-sprite-styles",
+    "name": "gen1recomp sprite styles",
+    "from": "v3.4.7",
+    "to": "v3.4.9"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-1c48013",
+    "to": "commit-7c388f8"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-dcecc05",
+    "to": "commit-bbe295a"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-421ef77",
+    "to": "commit-dada8b6"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-5fb50f3",
+    "to": "commit-1a89a2f"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-dfe6751",
+    "to": "commit-4b9f5eb"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.23.0",
+    "to": "v0.24.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-3b850c2",
+    "to": "commit-299d50f"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-d717701",
+    "to": "commit-f8c5207"
+   },
+   {
+    "id": "gh:poooooby/poooooby.github.io",
+    "name": "poooooby.github.io",
+    "from": "commit-fcd6e5b",
+    "to": "commit-9a5ab3b"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-a73bb60",
+    "to": "commit-4a0858d"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.4",
+    "to": "v1.5.10"
+   },
+   {
+    "id": "gh:bryanthaboi/supervoxel69",
+    "name": "SuperVoxel69",
+    "from": "v0.1.9",
+    "to": "v0.1.13"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.0",
+    "to": "v1.0.1"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.26.1",
+    "to": "v1.27.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:absol89/gen2recomped-dramaticshapes",
+    "name": "Battle Art Voxel Gen2",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:diocarvalho/catch-fix-helper",
+    "name": "Catch Fix & Helper",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nezara/gen1recomp-dialogue-portraits",
+    "name": "Dialogue Portraits",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kaboggs/dramatic-mini-modifications-mod",
+    "name": "dramatic-mini-modifications-mod",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:syybott/dramatic-sky-ride",
+    "name": "dramatic-sky-ride",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:duderosier/fast-nurse-joy",
+    "name": "Fast Nurse Joy",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tectorifter/g9-battle-suit",
+    "name": "g9-battle-suit",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:armstrongthomas/gen2-clean-ui",
+    "name": "gen2-clean-ui",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:elfuegotx/gender_display",
+    "name": "Gender Display",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hunter6571/hm_anywhere_gen2",
+    "name": "HM Anywhere (Gen 2)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ddagent/gen1recomp-npc-bubbles",
+    "name": "NPC Bubbles",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/pokemon-auto-deposit",
+    "name": "Pokemon Auto Deposit",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:weskestis/universal-randomizer",
+    "name": "Universal-Randomizer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/unown-caught-mark",
+    "name": "Unown Caught Mark",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:primianocristino/traduzione_italiana_gen1recomp",
+    "name": "Versione Italiana Gen1",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21T11:48:57Z",
   "new": [
    {

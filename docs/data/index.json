@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T11:48:57Z",
+ "generated_at": "2026-12-22T11:36:19Z",
  "count": 486,
  "mods": [
   {
@@ -384,7 +384,7 @@
    "id": "gen3_frlg_pt-br_mod",
    "title": "[PT-BR] Versão Brasileira (FRLG)",
    "author": "LordSangreal",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "categories": [
     "TRANSLATION"
    ],
@@ -393,18 +393,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "0.2.0",
-    "tag": "v0.2.0",
-    "name": "v0.2.0",
+    "version": "0.2.1",
+    "tag": "v0.2.1",
+    "name": "v0.2.1",
     "prerelease": false,
-    "published_at": "2026-12-14T01:33:45Z",
+    "published_at": "2026-12-22T01:30:53Z",
     "zip": {
-     "name": "gen3_frlg_pt-br_mod-0.2.0.zip",
-     "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.0/gen3_frlg_pt-br_mod-0.2.0.zip"
+     "name": "gen3_frlg_pt-br_mod-0.2.1.zip",
+     "url": "https://github.com/LordSangreal/gen3_frlg_pt-br_mod/releases/download/v0.2.1/gen3_frlg_pt-br_mod-0.2.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T01:33:45Z",
+   "last_release": "2026-12-22T01:30:53Z",
    "games": [
     "firered",
     "leafgreen"
@@ -4754,7 +4754,7 @@
    "id": "gen1recomp_sprite_styles",
    "title": "gen1recomp sprite styles",
    "author": "YueYaiba",
-   "version": "3.4.7",
+   "version": "3.4.9",
    "categories": [
     "ART"
    ],
@@ -4763,18 +4763,18 @@
    ],
    "summary": "Sprite Styles: Gen 1-5 Pokemon and trainer sprites, 16:9 battle backgrounds and transitions for Gen1Recomp, read from your own games",
    "latest": {
-    "version": "3.4.7",
-    "tag": "v3.4.7",
-    "name": "v3.4.7",
+    "version": "3.4.9",
+    "tag": "v3.4.9",
+    "name": "v3.4.9",
     "prerelease": false,
-    "published_at": "2026-12-20T17:24:23Z",
+    "published_at": "2026-12-21T21:09:04Z",
     "zip": {
-     "name": "sprite_styles-3.4.7.zip",
-     "url": "https://github.com/YueYaiba/gen1recomp-sprite-styles/releases/download/v3.4.7/sprite_styles-3.4.7.zip"
+     "name": "sprite_styles-3.4.9.zip",
+     "url": "https://github.com/YueYaiba/gen1recomp-sprite-styles/releases/download/v3.4.9/sprite_styles-3.4.9.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-20T17:24:23Z",
+   "last_release": "2026-12-21T21:09:04Z",
    "repo": "https://github.com/YueYaiba/gen1recomp-sprite-styles",
    "github": "YueYaiba/gen1recomp-sprite-styles"
   },
@@ -8253,7 +8253,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "0.23.0",
+   "version": "0.24.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8262,18 +8262,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "0.23.0",
-    "tag": "v0.23.0",
-    "name": "v0.23.0",
+    "version": "0.24.0",
+    "tag": "v0.24.0",
+    "name": "v0.24.0",
     "prerelease": false,
-    "published_at": "2026-12-21T01:13:55Z",
+    "published_at": "2026-12-22T04:38:43Z",
     "zip": {
-     "name": "modern_spawns-0.23.0.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip"
+     "name": "modern_spawns-0.24.0.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.24.0/modern_spawns-0.24.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-21T01:13:55Z",
+   "last_release": "2026-12-22T04:38:43Z",
    "games": [
     "gen1",
     "gen2",
