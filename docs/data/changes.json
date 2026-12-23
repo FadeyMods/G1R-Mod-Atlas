@@ -1,5 +1,402 @@
 [
  {
+  "date": "2026-12-23T11:28:35Z",
+  "new": [
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon"
+   },
+   {
+    "id": "gh:theeohn/hazy-memory",
+    "name": "Hazy Memory"
+   },
+   {
+    "id": "gh:gpicart/gleaming-crystal-mods",
+    "name": "gleaming crystal mods"
+   },
+   {
+    "id": "gh:himionegranger/g1r-vr-unplugged",
+    "name": "G1R VR Unplugged"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-0c5a9a2",
+    "to": "commit-db12a23"
+   },
+   {
+    "id": "gh:businessmachines02/anime-realism",
+    "name": "Anime Realism",
+    "from": "v1.9.2",
+    "to": "v4.6.1"
+   },
+   {
+    "id": "gh:benpaq/armeniabot-launcher",
+    "name": "armeniabot launcher",
+    "from": "commit-3ae5124",
+    "to": "commit-53a5877"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-childhood-myths-are-real",
+    "name": "Childhood Myths Are Real",
+    "from": "v0.2.0",
+    "to": "v0.3.0"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-4d3a7dc",
+    "to": "commit-70a8e36"
+   },
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "commit-840985c",
+    "to": "v0.3.1"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.5.0",
+    "to": "1.5.1"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-592c63f",
+    "to": "commit-fbd7e74"
+   },
+   {
+    "id": "gh:leomontenegro6/game-dialog-previewer",
+    "name": "game dialog previewer",
+    "from": "v0.1.2",
+    "to": "v0.1.3"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-gen3-boxes",
+    "name": "Gen 3 Box",
+    "from": "v1.27.10",
+    "to": "v1.28.0"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-gen3-dex",
+    "name": "Gen 3 Dex",
+    "from": "v0.23.1",
+    "to": "v0.24.0"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.19.2",
+    "to": "v0.20.1"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-7c388f8",
+    "to": "commit-f1a8a44"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-d67deb2",
+    "to": "commit-a2e7290"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-bbe295a",
+    "to": "commit-7ebd819"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-dada8b6",
+    "to": "commit-84574f6"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-1a89a2f",
+    "to": "commit-7a7b544"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.75",
+    "to": "v0.8.80"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-groovy-palette-frames",
+    "name": "Groovy Palette & Frames",
+    "from": "v0.7.0",
+    "to": "v0.8.0"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.12",
+    "to": "v2.9.14"
+   },
+   {
+    "id": "gh:averageconsumer/kanto-gear",
+    "name": "Kanto Gear",
+    "from": "v4.6.5",
+    "to": "v4.7.0"
+   },
+   {
+    "id": "gh:himionegranger/lightweight-weather-and-skies",
+    "name": "Lightweight Weather & Skies",
+    "from": "v1.3.1",
+    "to": "v1.4.0"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "max raids",
+    "from": "v1.2.5",
+    "to": "v1.3.1"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-4b9f5eb",
+    "to": "commit-96bd5d9"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-modern-johto",
+    "name": "Modern Johto",
+    "from": "v0.2.1",
+    "to": "v0.3.0"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-modern-kanto",
+    "name": "Modern Kanto",
+    "from": "v0.3.2",
+    "to": "v0.4.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-299d50f",
+    "to": "commit-6d80206"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-f8c5207",
+    "to": "commit-e1e1933"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "commit-840985c",
+    "to": "v0.3.1"
+   },
+   {
+    "id": "gh:theeohn/praise-helix",
+    "name": "Praise Helix",
+    "from": "1.11.0",
+    "to": "1.12.0"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-4a0858d",
+    "to": "commit-3ced6e5"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.7.2",
+    "to": "1.7.3"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.10",
+    "to": "v1.5.12"
+   },
+   {
+    "id": "gh:madeintaly/gen1recomp-running-shoes",
+    "name": "Running Shoes",
+    "from": "v1.11.2",
+    "to": "v1.12.0"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v.1.1.3",
+    "to": "v1.1.4"
+   },
+   {
+    "id": "gh:colimbuli/theos",
+    "name": "TheOS",
+    "from": "commit-306c53a",
+    "to": "commit-fd3c812"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-c1d12eb",
+    "to": "commit-1f8eab9"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.4.0",
+    "to": "v2.4.1"
+   },
+   {
+    "id": "gh:prebaked/wishes-of-tomorrow-native",
+    "name": "wishes of tomorrow native",
+    "from": "commit-56e86b1",
+    "to": "commit-cb7845f"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.1",
+    "to": "v1.0.2"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.27.1",
+    "to": "v1.27.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gb:708752",
+    "name": "[GEN1&GEN2] Gen1Recomp Overlay SGB Borders",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gb:706233",
+    "name": "[GEN1] Start Menu Extras",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:businessmachines02/a-new-world",
+    "name": "A New World",
+    "from": "abandoned",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:drglitchyphd/aio-recomp",
+    "name": "aio recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:jramiresbrito/auto-field-moves",
+    "name": "Auto Field Moves",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:alucardthefirsthunter/cryreplacementmod",
+    "name": "CryReplacementMod",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:fadeymods/definitiv-german-gen-2",
+    "name": "Definitiv German Gen 2",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:fadeymods/definitiv-german-gen-3",
+    "name": "Definitiv German Gen 3",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:ty-mcdk/easy-custom-music",
+    "name": "Easy Custom Music",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:git-mrjoufflu/gen1coop",
+    "name": "Gen1 Co-op (prototype)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/heal-me-fast",
+    "name": "Heal Me Fast",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/kurt-bulk-apricorns",
+    "name": "Kurt Bulk Apricorns",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ianmuler/localmind",
+    "name": "localMind",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:shanemcgovernie/pixelgen1_font",
+    "name": "PixelGen1 Font",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nexhas28/pixelgen1_font",
+    "name": "PixelGen1 Font",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gburgardt/pokemon-anime-brawler",
+    "name": "Pokemon Anime Brawler",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:millblues/poketouch",
+    "name": "PokeTouch",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/start_menu_extras",
+    "name": "Start Menu Extras",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:gilles93/stronger-trainers-gen-2",
+    "name": "Stronger Trainers (Gen 2)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:routeboundmods/gen1recomp-trainer-avatars",
+    "name": "Trainer Avatars: Choose Your Path",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yodrehdenswagauf/overworld-spawn-mod",
+    "name": "Wilds of Kanto",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22T11:36:19Z",
   "new": [
    {
