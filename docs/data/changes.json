@@ -1,5 +1,516 @@
 [
  {
+  "date": "2026-12-24T11:28:26Z",
+  "new": [
+   {
+    "id": "gh:ppoggi/kanto-mods",
+    "name": "kanto mods"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:businessmachines02/anime-realism",
+    "name": "Anime Realism",
+    "from": "v4.6.1",
+    "to": "v4.6.2"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "commit-c64cdb6",
+    "to": "tv-app-v0.1.0"
+   },
+   {
+    "id": "gh:highdrexler/colosseum-overhaul-v1.0-for-gen1recomp-",
+    "name": "Colosseum Overhaul",
+    "from": "V3.3.11",
+    "to": "V4.0.0"
+   },
+   {
+    "id": "gh:djmaccie/emerald",
+    "name": "Emerald",
+    "from": "v0.3.1",
+    "to": "v0.3.2"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.5.1",
+    "to": "1.6.0"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-fbd7e74",
+    "to": "commit-3feab4b"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.20.1",
+    "to": "v0.20.3"
+   },
+   {
+    "id": "gh:wild1walker/gen151",
+    "name": "Gen151",
+    "from": "v1.8.0",
+    "to": "v1.8.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1arena",
+    "name": "Gen1Arena",
+    "from": "v0.38.0",
+    "to": "v0.38.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1billsbox",
+    "name": "Gen1BillsBox",
+    "from": "v1.14.0",
+    "to": "v1.14.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1modernbag",
+    "name": "Gen1ModernBag",
+    "from": "v1.14.0",
+    "to": "v1.14.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-39b0eb8",
+    "to": "commit-506c0c5"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlymods",
+    "name": "Gen1NightlyMods",
+    "from": "commit-70a2de1",
+    "to": "commit-3301d34"
+   },
+   {
+    "id": "gh:wild1walker/gen1party",
+    "name": "Gen1Party",
+    "from": "v1.9.1",
+    "to": "v1.9.2"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-f1a8a44",
+    "to": "commit-99410e7"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-7ebd819",
+    "to": "commit-cbe54c1"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildqol",
+    "name": "Gen1WildQOL",
+    "from": "v1.35.0",
+    "to": "v1.35.2"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildui",
+    "name": "Gen1WildUI",
+    "from": "v1.44.0",
+    "to": "v1.44.2"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-84574f6",
+    "to": "commit-aa810de"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-7a7b544",
+    "to": "commit-a2ebd3b"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.80",
+    "to": "v0.8.81"
+   },
+   {
+    "id": "gh:gpicart/gleaming-crystal-mods",
+    "name": "gleaming crystal mods",
+    "from": "commit-febb6fd",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-0a24742",
+    "to": "commit-6cb5e58"
+   },
+   {
+    "id": "gh:theeohn/hazy-memory",
+    "name": "Hazy Memory",
+    "from": "0.1.1",
+    "to": "0.2.0"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.14",
+    "to": "v2.9.17"
+   },
+   {
+    "id": "gh:averageconsumer/kanto-gear",
+    "name": "Kanto Gear",
+    "from": "v4.7.0",
+    "to": "v5.0.0"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-96bd5d9",
+    "to": "commit-67fce94"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-6d80206",
+    "to": "commit-ba04811"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-e1e1933",
+    "to": "commit-aeb94cd"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.10.7",
+    "to": "v1.12.4"
+   },
+   {
+    "id": "gh:djmaccie/pokemon-emerald-3d-voxel-mod",
+    "name": "pokemon emerald 3d voxel mod",
+    "from": "v0.3.1",
+    "to": "v0.3.2"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-3ced6e5",
+    "to": "commit-f2eaf41"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.4.1",
+    "to": "v2.4.4"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildcrystal",
+    "name": "Wild Crystal",
+    "from": "v1.26.0",
+    "to": "v1.27.0"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildgreen",
+    "name": "Wild Green",
+    "from": "v1.78.0",
+    "to": "v1.79.0"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.2",
+    "to": "v1.0.3"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.13.0",
+    "to": "v1.13.1"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.1.2",
+    "to": "v1.3.0"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gb:709003",
+    "name": "[GEN1&GEN2] Gameboy Skins (With Touch Controls)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bananausagi/apps-release",
+    "name": "apps release",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bryanthaboi/bcr",
+    "name": "Bois Club Randomizer",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:darkheros09/bw-animated-sprites",
+    "name": "BW Animated Sprites",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:highdrexler/colosseum-overhaul-v1.0-for-gen1recomp-",
+    "name": "Colosseum Overhaul",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:kennethreitz/gen1-music-frlg",
+    "name": "Gen 1 Music for FireRed",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen151",
+    "name": "Gen151",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1arena",
+    "name": "Gen1Arena",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1autocontinue",
+    "name": "Gen1AutoContinue",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1autosave",
+    "name": "Gen1AutoSave",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1battleui",
+    "name": "Gen1BattleUI",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:syybott/gen1-better-sprites",
+    "name": "Gen1BetterSprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wild1walker/gen1billsbox",
+    "name": "Gen1BillsBox",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1dex",
+    "name": "Gen1Dex",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1follower",
+    "name": "Gen1Follower",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1menumanager",
+    "name": "Gen1MenuManager",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1modernbag",
+    "name": "Gen1ModernBag",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1modmenu",
+    "name": "Gen1ModMenu",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlymods",
+    "name": "Gen1NightlyMods",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1party",
+    "name": "Gen1Party",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:leadaenima/gen1recomp-a-everywhere",
+    "name": "gen1recomp-A-everywhere",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:showpei1203/gen1recomp-optimization-features",
+    "name": "gen1recomp-optimization-features",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:alfonspistoletti/gen1recomp-studio",
+    "name": "gen1recomp-studio",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen1soundqol",
+    "name": "Gen1SoundQOL",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1sprint",
+    "name": "Gen1Sprint",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildqol",
+    "name": "Gen1WildQOL",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildui",
+    "name": "Gen1WildUI",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:gmarcmods/gmarcs_gen2_celebi_time_travel",
+    "name": "Gmarc's Gen 2 Celebi Through Time",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gmarcmods/gmarcs_gen2_johto_in_first_person",
+    "name": "Gmarc's Gen 2 Johto in First Person",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gmarcmods/gmarcs_gen2_voxel_mod",
+    "name": "Gmarc's Gen 2 Voxel Mod",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:weskestis/kaizo-ultimate",
+    "name": "Kaizo-Ultimate",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:itchymichi/kantobridge",
+    "name": "KantoBridge",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:dragoon-103/level_caps_adjustment",
+    "name": "Level Cap Adjustments",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bentley734/menu-customizer",
+    "name": "Menu Customizer",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bryanthaboi/omega-random-competition",
+    "name": "OMEGA RANDOM COMPETITION",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bananausagi/pocket-recomp",
+    "name": "pocket recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:randyadr/gen2-3d-sprites",
+    "name": "Pokemon Stadium 2 Overworld Models - Gold/Silver/Crystal (Gen 2)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nexhas28/potato_voxel",
+    "name": "potato voxel",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:shanemcgovernie/potato_voxel",
+    "name": "PotatoVoxel (Beta)",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:zeikar-ethereal/revert-yellow-palette",
+    "name": "Revert-Yellow-Palette",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tectorifter/safari-",
+    "name": "safari-plus",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildcrystal",
+    "name": "Wild Crystal",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1makeitgreen",
+    "name": "Wild Green",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildgreen",
+    "name": "Wild Green",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:bentley734/wildfollowers",
+    "name": "WildFollowers",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23T11:28:35Z",
   "new": [
    {

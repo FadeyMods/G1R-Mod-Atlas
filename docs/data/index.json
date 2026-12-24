@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T11:28:35Z",
+ "generated_at": "2026-12-24T11:28:26Z",
  "count": 488,
  "mods": [
   {
@@ -634,7 +634,7 @@
    "id": "anime_realism",
    "title": "Anime Realism",
    "author": "businessmachines02",
-   "version": "4.6.1",
+   "version": "4.6.2",
    "categories": [
     "GAMEPLAY"
    ],
@@ -643,18 +643,18 @@
    ],
    "summary": "make battles feel more like the anime",
    "latest": {
-    "version": "4.6.1",
-    "tag": "v4.6.1",
-    "name": "v4.6.1",
+    "version": "4.6.2",
+    "tag": "v4.6.2",
+    "name": "v4.6.2",
     "prerelease": false,
-    "published_at": "2026-12-23T03:49:49Z",
+    "published_at": "2026-12-23T15:36:26Z",
     "zip": {
-     "name": "anime_realism-4.6.1.zip",
-     "url": "https://github.com/businessmachines02/anime-realism/releases/download/v4.6.1/anime_realism-4.6.1.zip"
+     "name": "anime_realism-4.6.2.zip",
+     "url": "https://github.com/businessmachines02/anime-realism/releases/download/v4.6.2/anime_realism-4.6.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T03:49:49Z",
+   "last_release": "2026-12-23T15:36:26Z",
    "games": [
     "gen1"
    ],
@@ -2049,7 +2049,7 @@
    "id": "COLOSSEUM_OVERHAUL",
    "title": "Colosseum Overhaul",
    "author": "HighDrexler",
-   "version": "3.3.11",
+   "version": "4.0.0",
    "categories": [
     "UI"
    ],
@@ -2058,18 +2058,18 @@
    ],
    "summary": "This is the official release of colosseum overhaul for Gen1Recomp. This is a merge of two existing mods, colosseum UI overhaul and Colosseum Battle Environments. Both updates will continue to receive updates as separate mods, but this is meant to be an easier experience for the user, along with a lo",
    "latest": {
-    "version": "3.3.11",
-    "tag": "V3.3.11",
-    "name": "V3.3.11",
+    "version": "4.0.0",
+    "tag": "V4.0.0",
+    "name": "V4.0.0",
     "prerelease": false,
-    "published_at": "2026-10-15T01:03:54Z",
+    "published_at": "2026-12-24T02:09:51Z",
     "zip": {
-     "name": "ColosseumOverhaul_3.3.11.zip",
-     "url": "https://github.com/HighDrexler/Colosseum-Overhaul-V1.0-For-Gen1Recomp-/releases/download/V3.3.11/ColosseumOverhaul_3.3.11.zip"
+     "name": "ColosseumOverhaul_4.0.0.zip",
+     "url": "https://github.com/HighDrexler/Colosseum-Overhaul-V1.0-For-Gen1Recomp-/releases/download/V4.0.0/ColosseumOverhaul_4.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-15T01:03:54Z",
+   "last_release": "2026-12-24T02:09:51Z",
    "games": [
     "gen1",
     "gen2",
@@ -3005,7 +3005,7 @@
    "id": "pokemon_emerald_3d_voxel_mod",
    "title": "Emerald",
    "author": "DJMAccie",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "categories": [
     "ART"
    ],
@@ -3015,18 +3015,18 @@
    ],
    "summary": "Emerald 3D voxel mod",
    "latest": {
-    "version": "0.3.1",
-    "tag": "v0.3.1",
-    "name": "v0.3.1",
+    "version": "0.3.2",
+    "tag": "v0.3.2",
+    "name": "v0.3.2",
     "prerelease": false,
-    "published_at": "2026-12-23T09:31:02Z",
+    "published_at": "2026-12-23T15:38:57Z",
     "zip": {
-     "name": "emerald_3d_voxel_mod-0.3.1.zip",
-     "url": "https://github.com/DJMAccie/pokemon-emerald-3d-voxel-mod/releases/download/v0.3.1/emerald_3d_voxel_mod-0.3.1.zip"
+     "name": "Emerald-3D-windows.zip",
+     "url": "https://github.com/DJMAccie/pokemon-emerald-3d-voxel-mod/releases/download/v0.3.2/Emerald-3D-windows.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T09:31:02Z",
+   "last_release": "2026-12-23T15:38:57Z",
    "repo": "https://github.com/DJMAccie/pokemon-emerald-3d-voxel-mod",
    "github": "DJMAccie/pokemon-emerald-3d-voxel-mod"
   },
@@ -3795,7 +3795,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.5.1",
+   "version": "1.6.0",
    "categories": [
     "CONTENT"
    ],
@@ -3804,18 +3804,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.5.1",
-    "tag": "1.5.1",
-    "name": "1.5.1",
+    "version": "1.6.0",
+    "tag": "1.6.0",
+    "name": "1.6.0",
     "prerelease": false,
-    "published_at": "2026-12-23T04:11:14Z",
+    "published_at": "2026-12-24T05:26:38Z",
     "zip": {
-     "name": "Free-Roam-1.5.1.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.5.1/Free-Roam-1.5.1.zip"
+     "name": "Free-Roam-1.6.0.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.0/Free-Roam-1.6.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T04:11:14Z",
+   "last_release": "2026-12-24T05:26:38Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4216,7 +4216,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.20.1",
+   "version": "0.20.3",
    "categories": [
     "LIBRARY"
    ],
@@ -4225,18 +4225,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
-    "name": "v0.20.1",
+    "version": "0.20.3",
+    "tag": "v0.20.3",
+    "name": "v0.20.3",
     "prerelease": false,
-    "published_at": "2026-12-23T05:43:59Z",
+    "published_at": "2026-12-24T01:12:44Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.20.1.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.1/gen3-hd-sprites-0.20.1.zip"
+     "name": "gen3-hd-sprites-0.20.3.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.20.3/gen3-hd-sprites-0.20.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T05:43:59Z",
+   "last_release": "2026-12-24T01:12:44Z",
    "games": [
     "gen3"
    ],
@@ -5637,7 +5637,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.80",
+   "version": "0.8.81",
    "categories": [
     "TRANSLATION"
    ],
@@ -5646,18 +5646,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.80",
-    "tag": "v0.8.80",
-    "name": "v0.8.80",
+    "version": "0.8.81",
+    "tag": "v0.8.81",
+    "name": "v0.8.81",
     "prerelease": false,
-    "published_at": "2026-12-23T06:36:08Z",
+    "published_at": "2026-12-23T16:19:47Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.80-linux.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.80/Gen2Recomped-0.8.80-linux.zip"
+     "name": "Gen2Recomped-0.8.81-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T06:36:08Z",
+   "last_release": "2026-12-23T16:19:47Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -5785,33 +5785,34 @@
    "github": "Jo5-K/GiveNationaldex---Gen1recomp-mod"
   },
   {
-   "folder": "gpicart@gleaming_crystal",
-   "id": "gleaming_crystal",
-   "title": "gleaming crystal",
+   "folder": "gpicart@gleaming_crystal_mods",
+   "id": "gleaming_crystal_mods",
+   "title": "gleaming crystal mods",
    "author": "gpicart",
-   "version": "1.0.2",
+   "version": "1.0.0",
    "categories": [
-    "TRANSLATION"
+    "ART"
    ],
    "tags": [
+    "voxel",
     "unlisted"
    ],
-   "summary": "",
+   "summary": "All the mods in gleaming crystal to use separated ",
    "latest": {
-    "version": "1.0.2",
-    "tag": "v1.0.2",
-    "name": "v1.0.2",
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
     "prerelease": false,
-    "published_at": "2026-12-08T10:14:56Z",
+    "published_at": "2026-12-23T12:34:00Z",
     "zip": {
-     "name": "cart-gleaming_crystal.zip",
-     "url": "https://github.com/gpicart/gleaming-crystal/releases/download/v1.0.2/cart-gleaming_crystal.zip"
+     "name": "cart-gleaming_complete.zip",
+     "url": "https://github.com/gpicart/gleaming-crystal-mods/releases/download/v1.0.0/cart-gleaming_complete.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-08T10:14:56Z",
-   "repo": "https://github.com/gpicart/gleaming-crystal",
-   "github": "gpicart/gleaming-crystal"
+   "last_release": "2026-12-23T12:34:00Z",
+   "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+   "github": "gpicart/gleaming-crystal-mods"
   },
   {
    "folder": "gmarcmods@gmarcs_gen2_spanish_mod",
@@ -6102,7 +6103,7 @@
    "id": "hazy_memory",
    "title": "Hazy Memory",
    "author": "Theeohn",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "categories": [
     "TOOL"
    ],
@@ -6111,18 +6112,18 @@
    ],
    "summary": "Adds a \"fog of war\" discovery feature to the overworld in the Gen1Recomp Deluxe project, across all 11 games.",
    "latest": {
-    "version": "0.1.1",
-    "tag": "0.1.1",
-    "name": "0.1.1",
+    "version": "0.2.0",
+    "tag": "0.2.0",
+    "name": "0.2.0",
     "prerelease": false,
-    "published_at": "2026-12-23T04:57:40Z",
+    "published_at": "2026-12-24T04:13:19Z",
     "zip": {
-     "name": "Hazy-Memory-0.1.1.zip",
-     "url": "https://github.com/Theeohn/Hazy-Memory/releases/download/0.1.1/Hazy-Memory-0.1.1.zip"
+     "name": "Hazy-Memory-0.2.0.zip",
+     "url": "https://github.com/Theeohn/Hazy-Memory/releases/download/0.2.0/Hazy-Memory-0.2.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T04:57:40Z",
+   "last_release": "2026-12-24T04:13:19Z",
    "repo": "https://github.com/Theeohn/Hazy-Memory",
    "github": "Theeohn/Hazy-Memory"
   },
@@ -6795,7 +6796,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.14",
+   "version": "2.9.17",
    "categories": [
     "ART"
    ],
@@ -6805,18 +6806,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.14",
-    "tag": "v2.9.14",
-    "name": "v2.9.14",
+    "version": "2.9.17",
+    "tag": "v2.9.17",
+    "name": "v2.9.17",
     "prerelease": false,
-    "published_at": "2026-12-23T08:30:39Z",
+    "published_at": "2026-12-24T09:15:48Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.14.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.14/Kanto-Adventure-2.9.14.zip"
+     "name": "Kanto-Adventure-2.9.17.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.17/Kanto-Adventure-2.9.17.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T08:30:39Z",
+   "last_release": "2026-12-24T09:15:48Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -8926,14 +8927,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-22T19:11:04Z",
+    "published_at": "2026-12-23T18:05:54Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-22T19:11:04Z",
+   "last_release": "2026-12-23T18:05:54Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
