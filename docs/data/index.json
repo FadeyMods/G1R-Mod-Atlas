@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T11:28:26Z",
- "count": 488,
+ "generated_at": "2026-12-25T11:31:20Z",
+ "count": 491,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -634,7 +634,7 @@
    "id": "anime_realism",
    "title": "Anime Realism",
    "author": "businessmachines02",
-   "version": "4.6.2",
+   "version": "4.7.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -643,18 +643,18 @@
    ],
    "summary": "make battles feel more like the anime",
    "latest": {
-    "version": "4.6.2",
-    "tag": "v4.6.2",
-    "name": "v4.6.2",
+    "version": "4.7.0",
+    "tag": "v4.7.0",
+    "name": "v4.7.0",
     "prerelease": false,
-    "published_at": "2026-12-23T15:36:26Z",
+    "published_at": "2026-12-24T22:29:11Z",
     "zip": {
-     "name": "anime_realism-4.6.2.zip",
-     "url": "https://github.com/businessmachines02/anime-realism/releases/download/v4.6.2/anime_realism-4.6.2.zip"
+     "name": "anime_realism-4.7.0.zip",
+     "url": "https://github.com/businessmachines02/anime-realism/releases/download/v4.7.0/anime_realism-4.7.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T15:36:26Z",
+   "last_release": "2026-12-24T22:29:11Z",
    "games": [
     "gen1"
    ],
@@ -4693,6 +4693,35 @@
    "github": "KhabirTheGoat/gen1recomp-backup"
   },
   {
+   "folder": "Rapi-shiny@gen1recomp_hoenn_field_scout",
+   "id": "gen1recomp_hoenn_field_scout",
+   "title": "gen1recomp hoenn field scout",
+   "author": "Rapi-shiny",
+   "version": "0.1.4",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "A field radar mod for Pokémon Ruby, Sapphire and Emerald in Gen1Recomp Deluxe.",
+   "latest": {
+    "version": "0.1.4",
+    "tag": "v0.1.4",
+    "name": "v0.1.4",
+    "prerelease": false,
+    "published_at": "2026-12-24T17:03:41Z",
+    "zip": {
+     "name": "hoenn_field_scout-0.1.4.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-hoenn-field-scout/releases/download/v0.1.4/hoenn_field_scout-0.1.4.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-24T17:03:41Z",
+   "repo": "https://github.com/Rapi-shiny/gen1recomp-hoenn-field-scout",
+   "github": "Rapi-shiny/gen1recomp-hoenn-field-scout"
+  },
+  {
    "folder": "inevitableworry@gen1recomp_mod_database",
    "id": "gen1recomp_mod_database",
    "title": "Gen1recomp Mod Database",
@@ -4720,6 +4749,35 @@
    "last_release": "2026-12-04T06:21:32Z",
    "repo": "https://github.com/inevitableworry/Gen1recomp-Mod-Database",
    "github": "inevitableworry/Gen1recomp-Mod-Database"
+  },
+  {
+   "folder": "Rapi-shiny@gen1recomp_mod_list_filter",
+   "id": "gen1recomp_mod_list_filter",
+   "title": "gen1recomp mod list filter",
+   "author": "Rapi-shiny",
+   "version": "1.1.1",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "An in-game enabled-mods filter for Pokémon Ruby, Sapphire and Emerald in Gen1Recomp Deluxe.",
+   "latest": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "name": "v1.1.1",
+    "prerelease": false,
+    "published_at": "2026-12-24T13:27:25Z",
+    "zip": {
+     "name": "filtre_mods_emeraude-1.1.1.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-mod-list-filter/releases/download/v1.1.1/filtre_mods_emeraude-1.1.1.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-24T13:27:25Z",
+   "repo": "https://github.com/Rapi-shiny/gen1recomp-mod-list-filter",
+   "github": "Rapi-shiny/gen1recomp-mod-list-filter"
   },
   {
    "folder": "cchrkk@gen1recomp_move_damage_info",
@@ -4807,6 +4865,35 @@
    "last_release": "2026-12-21T21:09:04Z",
    "repo": "https://github.com/YueYaiba/gen1recomp-sprite-styles",
    "github": "YueYaiba/gen1recomp-sprite-styles"
+  },
+  {
+   "folder": "metalmouse2022-dev@gen1recomp_zh_hans_yellow",
+   "id": "gen1recomp_zh_hans_yellow",
+   "title": "gen1recomp zh hans yellow",
+   "author": "metalmouse2022-dev",
+   "version": "0.1.0",
+   "categories": [
+    "TRANSLATION"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "《宝可梦 黄》gen1recomp 简体中文翻译模组 | Full Simplified Chinese (zh-Hans) translation mod for Pokemon Yellow on gen1recomp",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "name": "v0.1.0",
+    "prerelease": false,
+    "published_at": "2026-12-24T15:07:45Z",
+    "zip": {
+     "name": "zh_hans_yellow-0.1.0.zip",
+     "url": "https://github.com/metalmouse2022-dev/gen1recomp-zh-hans-yellow/releases/download/v0.1.0/zh_hans_yellow-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-24T15:07:45Z",
+   "repo": "https://github.com/metalmouse2022-dev/gen1recomp-zh-hans-yellow",
+   "github": "metalmouse2022-dev/gen1recomp-zh-hans-yellow"
   },
   {
    "folder": "MrKrisSatan@gen1recomp_acheivements",
@@ -5637,7 +5724,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.81",
+   "version": "0.8.82",
    "categories": [
     "TRANSLATION"
    ],
@@ -5646,18 +5733,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.81",
-    "tag": "v0.8.81",
-    "name": "v0.8.81",
+    "version": "0.8.82",
+    "tag": "v0.8.82",
+    "name": "v0.8.82",
     "prerelease": false,
-    "published_at": "2026-12-23T16:19:47Z",
+    "published_at": "2026-12-25T00:38:37Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.81-linux.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-linux.zip"
+     "name": "Gen2Recomped-0.8.82-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T16:19:47Z",
+   "last_release": "2026-12-25T00:38:37Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -5789,7 +5876,7 @@
    "id": "gleaming_crystal_mods",
    "title": "gleaming crystal mods",
    "author": "gpicart",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "categories": [
     "ART"
    ],
@@ -5799,18 +5886,18 @@
    ],
    "summary": "All the mods in gleaming crystal to use separated ",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
     "prerelease": false,
-    "published_at": "2026-12-23T12:34:00Z",
+    "published_at": "2026-12-24T12:59:21Z",
     "zip": {
      "name": "cart-gleaming_complete.zip",
-     "url": "https://github.com/gpicart/gleaming-crystal-mods/releases/download/v1.0.0/cart-gleaming_complete.zip"
+     "url": "https://github.com/gpicart/gleaming-crystal-mods/releases/download/v1.0.1/cart-gleaming_complete.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T12:34:00Z",
+   "last_release": "2026-12-24T12:59:21Z",
    "repo": "https://github.com/gpicart/gleaming-crystal-mods",
    "github": "gpicart/gleaming-crystal-mods"
   },
@@ -8927,14 +9014,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-23T18:05:54Z",
+    "published_at": "2026-12-25T05:01:08Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T18:05:54Z",
+   "last_release": "2026-12-25T05:01:08Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -13719,7 +13806,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.1.4",
+   "version": "1.1.5",
    "categories": [
     "TRANSLATION"
    ],
@@ -13728,18 +13815,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.1.4",
-    "tag": "v1.1.4",
-    "name": "v1.1.4",
+    "version": "1.1.5",
+    "tag": "v1.1.5",
+    "name": "v1.1.5",
     "prerelease": false,
-    "published_at": "2026-12-22T22:55:58Z",
+    "published_at": "2026-12-24T19:14:33Z",
     "zip": {
-     "name": "TheRainbowShell-Windows-x86_64.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.4/TheRainbowShell-Windows-x86_64.zip"
+     "name": "Arquivos-do-repositorio.zip",
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.5/Arquivos-do-repositorio.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-22T22:55:58Z",
+   "last_release": "2026-12-24T19:14:33Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },
@@ -14985,7 +15072,7 @@
    "id": "zone_radar_gen2",
    "title": "Zone Radar",
    "author": "zingamau-dev",
-   "version": "1.2.0",
+   "version": "2.1.1",
    "categories": [
     "UI"
    ],
@@ -14994,18 +15081,18 @@
    ],
    "summary": "Mod fo Gen1recomp gen2 that allows you to check the wild grass and cave encounters of your current location directly from your party menu.",
    "latest": {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "name": "v1.2.0",
+    "version": "2.1.1",
+    "tag": "v2.1.1",
+    "name": "v2.1.1",
     "prerelease": false,
-    "published_at": "2026-10-08T19:04:33Z",
+    "published_at": "2026-12-24T18:59:25Z",
     "zip": {
-     "name": "zone_radar_gen2-1.2.0.zip",
-     "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v1.2.0/zone_radar_gen2-1.2.0.zip"
+     "name": "zone_radar_gen2-2.1.1.zip",
+     "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.1/zone_radar_gen2-2.1.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-08T19:04:33Z",
+   "last_release": "2026-12-24T18:59:25Z",
    "games": [
     "gen2"
    ],

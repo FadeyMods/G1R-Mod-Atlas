@@ -1,5 +1,270 @@
 [
  {
+  "date": "2026-12-25T11:31:20Z",
+  "new": [
+   {
+    "id": "gh:adrianiam/gen1recomp-mod",
+    "name": "gen1recomp mod"
+   },
+   {
+    "id": "gh:metalmouse2022-dev/gen1recomp-zh-hans-yellow",
+    "name": "gen1recomp zh hans yellow"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-hoenn-field-scout",
+    "name": "gen1recomp hoenn field scout"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-mod-list-filter",
+    "name": "gen1recomp mod list filter"
+   },
+   {
+    "id": "gh:gpicart/adv-moves",
+    "name": "adv moves"
+   },
+   {
+    "id": "gh:gpicart/adv-dex",
+    "name": "adv dex"
+   },
+   {
+    "id": "gh:gpicart/adv-challenge",
+    "name": "adv challenge"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-db12a23",
+    "to": "commit-12d1150"
+   },
+   {
+    "id": "gh:businessmachines02/anime-realism",
+    "name": "Anime Realism",
+    "from": "v4.6.2",
+    "to": "v4.7.0"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.4.9",
+    "to": "v1.5.2"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-3feab4b",
+    "to": "commit-cf8ac29"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-506c0c5",
+    "to": "commit-623e7b3"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-99410e7",
+    "to": "commit-d0e9c60"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-a2e7290",
+    "to": "commit-ad72182"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-cbe54c1",
+    "to": "commit-9bb6eeb"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-aa810de",
+    "to": "commit-944fefa"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-a2ebd3b",
+    "to": "commit-a6909ca"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.81",
+    "to": "v0.8.82"
+   },
+   {
+    "id": "gh:gpicart/gleaming-crystal-mods",
+    "name": "gleaming crystal mods",
+    "from": "v1.0.0",
+    "to": "v1.0.1"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-67fce94",
+    "to": "commit-8312572"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-ba04811",
+    "to": "commit-3e8daf0"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-aeb94cd",
+    "to": "commit-8b3dfbd"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.12.4",
+    "to": "v1.12.6"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-f2eaf41",
+    "to": "commit-d71da0e"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.1.4",
+    "to": "v1.1.5"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.3",
+    "to": "v1.0.4"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.13.1",
+    "to": "v1.13.2"
+   },
+   {
+    "id": "gh:zingamau-dev/zone_radar_gen2",
+    "name": "Zone Radar",
+    "from": "v1.2.0",
+    "to": "v2.1.1"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:bentley734/1025dex",
+    "name": "1025Dex",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:martin2844/gen1recomp-blackjack-corner",
+    "name": "Blackjack Corner",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:leadaenima/gen2recomp-gen2-radar",
+    "name": "Encounter Radar",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:1jamie/game-corner-hub",
+    "name": "Game Corner Community Hub",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:radeatsworld/pkm-gen1recomp-gameshark-mod",
+    "name": "GameShark Compatibility",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:tebwritescode/gen1mmo",
+    "name": "Gen1MMO",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:moneyth/gen1recomp-update",
+    "name": "Gen1recomp update",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:illanrego/illanrego",
+    "name": "illanrego",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:redelpedron/kanto-companion-lite",
+    "name": "Kanto Companion Lite",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:deluxe0111/mega-evolution-gen-3",
+    "name": "Mega Evolution Gen 3",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:bentley734/menu-customizer",
+    "name": "Menu Customizer",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:javi5cript/gen1recomp-mouse-adventure",
+    "name": "Mouse Adventure",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:1jamie/pokegear_cards",
+    "name": "Pokegear Cards",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:marcpique/pokemon3d-portable-builder",
+    "name": "Pokemon3D Portable Builder",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:kennethreitz/symphonyrecomp-android",
+    "name": "SymphonyRecomp Android",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:elvieblooms/trainer_talk_packager",
+    "name": "trainer_talk_packager",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:zingamau-dev/zone_radar_gen2",
+    "name": "Zone Radar",
+    "from": "inactive",
+    "to": "active"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24T11:28:26Z",
   "new": [
    {
