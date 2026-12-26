@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:31:20Z",
- "count": 491,
+ "generated_at": "2026-12-26T10:58:21Z",
+ "count": 499,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -440,6 +440,122 @@
    "last_release": "2026-08-07T20:08:49Z",
    "repo": "https://github.com/Nexhas28/active_system_pokemon",
    "github": "Nexhas28/active_system_pokemon"
+  },
+  {
+   "folder": "gpicart@adv_challenge",
+   "id": "adv_challenge",
+   "title": "adv challenge",
+   "author": "gpicart",
+   "version": "1.0.0",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:43:26Z",
+    "zip": {
+     "name": "adv_difficulty-1.0.0.zip",
+     "url": "https://github.com/gpicart/adv-challenge/releases/download/v1.0.0/adv_difficulty-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:43:26Z",
+   "repo": "https://github.com/gpicart/adv-challenge",
+   "github": "gpicart/adv-challenge"
+  },
+  {
+   "folder": "gpicart@adv_day",
+   "id": "adv_day",
+   "title": "adv day",
+   "author": "gpicart",
+   "version": "1.0.0",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:43:52Z",
+    "zip": {
+     "name": "adv_day-1.0.0.zip",
+     "url": "https://github.com/gpicart/adv-day/releases/download/v1.0.0/adv_day-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:43:52Z",
+   "repo": "https://github.com/gpicart/adv-day",
+   "github": "gpicart/adv-day"
+  },
+  {
+   "folder": "gpicart@adv_dex",
+   "id": "adv_dex",
+   "title": "adv dex",
+   "author": "gpicart",
+   "version": "1.0.0",
+   "categories": [
+    "CONTENT"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:42:55Z",
+    "zip": {
+     "name": "adv_pokedex-1.0.0.zip",
+     "url": "https://github.com/gpicart/adv-dex/releases/download/v1.0.0/adv_pokedex-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:42:55Z",
+   "repo": "https://github.com/gpicart/adv-dex",
+   "github": "gpicart/adv-dex"
+  },
+  {
+   "folder": "gpicart@adv_moves",
+   "id": "adv_moves",
+   "title": "adv moves",
+   "author": "gpicart",
+   "version": "1.0.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:43:43Z",
+    "zip": {
+     "name": "adv_items-1.0.0.zip",
+     "url": "https://github.com/gpicart/adv-moves/releases/download/v1.0.0/adv_items-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:43:43Z",
+   "repo": "https://github.com/gpicart/adv-moves",
+   "github": "gpicart/adv-moves"
   },
   {
    "folder": "MrKrisSatan@ai_rivals",
@@ -1574,6 +1690,35 @@
    ],
    "repo": "https://github.com/zingamau-dev/catch_em_all_gen2",
    "github": "zingamau-dev/catch_em_all_gen2"
+  },
+  {
+   "folder": "zingamau-dev@catch_em_all_gen3",
+   "id": "catch_em_all_gen3",
+   "title": "catch em all gen3",
+   "author": "zingamau-dev",
+   "version": "1.0.0",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "All 386 Pokémon in one playthrough of Ruby, Sapphire or Emerald. A mod for gen1recomp.",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:22:19Z",
+    "zip": {
+     "name": "catch_em_all_gen3-1.0.0.zip",
+     "url": "https://github.com/zingamau-dev/catch_em_all_gen3/releases/download/v1.0.0/catch_em_all_gen3-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:22:19Z",
+   "repo": "https://github.com/zingamau-dev/catch_em_all_gen3",
+   "github": "zingamau-dev/catch_em_all_gen3"
   },
   {
    "folder": "diocarvalho@catch_Fix_Helper",
@@ -4693,11 +4838,11 @@
    "github": "KhabirTheGoat/gen1recomp-backup"
   },
   {
-   "folder": "Rapi-shiny@gen1recomp_hoenn_field_scout",
-   "id": "gen1recomp_hoenn_field_scout",
+   "folder": "Rapi-shiny@gen1recomp_hoenn_navi_dex",
+   "id": "gen1recomp_hoenn_navi_dex",
    "title": "gen1recomp hoenn field scout",
    "author": "Rapi-shiny",
-   "version": "0.1.4",
+   "version": "0.1.19",
    "categories": [
     "TOOL"
    ],
@@ -4706,20 +4851,49 @@
    ],
    "summary": "A field radar mod for Pokémon Ruby, Sapphire and Emerald in Gen1Recomp Deluxe.",
    "latest": {
-    "version": "0.1.4",
-    "tag": "v0.1.4",
-    "name": "v0.1.4",
+    "version": "0.1.19",
+    "tag": "v0.1.19",
+    "name": "v0.1.19",
     "prerelease": false,
-    "published_at": "2026-12-24T17:03:41Z",
+    "published_at": "2026-12-25T22:09:32Z",
     "zip": {
-     "name": "hoenn_field_scout-0.1.4.zip",
-     "url": "https://github.com/Rapi-shiny/gen1recomp-hoenn-field-scout/releases/download/v0.1.4/hoenn_field_scout-0.1.4.zip"
+     "name": "hoenn_field_scout-0.1.19.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-hoenn-navi-dex/releases/download/v0.1.19/hoenn_field_scout-0.1.19.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-24T17:03:41Z",
-   "repo": "https://github.com/Rapi-shiny/gen1recomp-hoenn-field-scout",
-   "github": "Rapi-shiny/gen1recomp-hoenn-field-scout"
+   "last_release": "2026-12-25T22:09:32Z",
+   "repo": "https://github.com/Rapi-shiny/gen1recomp-hoenn-navi-dex",
+   "github": "Rapi-shiny/gen1recomp-hoenn-navi-dex"
+  },
+  {
+   "folder": "THCrazy420@gen1recomp_kanto_pinball",
+   "id": "gen1recomp_kanto_pinball",
+   "title": "Gen1recomp Kanto Pinball",
+   "author": "THCrazy420",
+   "version": "14.5.3",
+   "categories": [
+    "OTHER"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Gen1recomp Kanto Pinball",
+   "latest": {
+    "version": "14.5.3",
+    "tag": "14.5.3",
+    "name": "14.5.3",
+    "prerelease": false,
+    "published_at": "2026-12-26T06:03:06Z",
+    "zip": {
+     "name": "kanto_pinball-14.5.3.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball/releases/download/14.5.3/kanto_pinball-14.5.3.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T06:03:06Z",
+   "repo": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball",
+   "github": "THCrazy420/Gen1recomp-Kanto-Pinball"
   },
   {
    "folder": "inevitableworry@gen1recomp_mod_database",
@@ -4809,11 +4983,40 @@
    "github": "cchrkk/gen1recomp-move-damage-info"
   },
   {
+   "folder": "THCrazy420@gen1recomp_pixel_racers",
+   "id": "gen1recomp_pixel_racers",
+   "title": "Gen1recomp Pixel Racers",
+   "author": "THCrazy420",
+   "version": "0.6.0",
+   "categories": [
+    "OTHER"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Pixel Racers",
+   "latest": {
+    "version": "0.6.0",
+    "tag": "0.6.0",
+    "name": "0.6.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T07:30:34Z",
+    "zip": {
+     "name": "pixel_racers-0.6.0.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers/releases/download/0.6.0/pixel_racers-0.6.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T07:30:34Z",
+   "repo": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers",
+   "github": "THCrazy420/Gen1recomp-Pixel-Racers"
+  },
+  {
    "folder": "THCrazy420@gen1recomp_route_guardians",
    "id": "gen1recomp_route_guardians",
    "title": "Gen1recomp Route Guardians",
    "author": "THCrazy420",
-   "version": "0.2.66",
+   "version": "0.2.71",
    "categories": [
     "OTHER"
    ],
@@ -4822,18 +5025,18 @@
    ],
    "summary": "Route Guardians Tower Defense ",
    "latest": {
-    "version": "0.2.66",
-    "tag": "0.2.66",
-    "name": "0.2.66",
+    "version": "0.2.71",
+    "tag": "0.2.71",
+    "name": "0.2.71",
     "prerelease": false,
-    "published_at": "2026-12-20T04:22:14Z",
+    "published_at": "2026-12-26T06:30:06Z",
     "zip": {
-     "name": "route_guardians-0.2.66.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-Route-Guardians/releases/download/0.2.66/route_guardians-0.2.66.zip"
+     "name": "route_guardians-0.2.71.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Route-Guardians/releases/download/0.2.71/route_guardians-0.2.71.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-20T04:22:14Z",
+   "last_release": "2026-12-26T06:30:06Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Route-Guardians",
    "github": "THCrazy420/Gen1recomp-Route-Guardians"
   },
@@ -4865,6 +5068,35 @@
    "last_release": "2026-12-21T21:09:04Z",
    "repo": "https://github.com/YueYaiba/gen1recomp-sprite-styles",
    "github": "YueYaiba/gen1recomp-sprite-styles"
+  },
+  {
+   "folder": "Rapi-shiny@gen1recomp_unlimited_hoenn_bag",
+   "id": "gen1recomp_unlimited_hoenn_bag",
+   "title": "gen1recomp unlimited hoenn bag",
+   "author": "Rapi-shiny",
+   "version": "0.1.0",
+   "categories": [
+    "QOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Unlimited bag pocket slots for Pokémon Ruby, Sapphire and Emerald in Gen1Recomp Deluxe.",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "name": "v0.1.0",
+    "prerelease": false,
+    "published_at": "2026-12-26T10:46:55Z",
+    "zip": {
+     "name": "unlimited_hoenn_bag-0.1.0.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-unlimited-hoenn-bag/releases/download/v0.1.0/unlimited_hoenn_bag-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-26T10:46:55Z",
+   "repo": "https://github.com/Rapi-shiny/gen1recomp-unlimited-hoenn-bag",
+   "github": "Rapi-shiny/gen1recomp-unlimited-hoenn-bag"
   },
   {
    "folder": "metalmouse2022-dev@gen1recomp_zh_hans_yellow",
@@ -9014,14 +9246,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-25T05:01:08Z",
+    "published_at": "2026-12-26T00:51:34Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-25T05:01:08Z",
+   "last_release": "2026-12-26T00:51:34Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -12578,7 +12810,7 @@
    "id": "self_trade_gen2",
    "title": "Self Trade",
    "author": "zingamau-dev",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -12587,18 +12819,18 @@
    ],
    "summary": "Mod fo Gen1recomp gen2 that that allows you to evolve Pokémon that normally require trading (like Kadabra, Haunter, Graveler, Machoke, Scyther, Onix, etc.) entirely on your own.",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2026-10-07T19:57:41Z",
+    "published_at": "2026-12-26T10:10:35Z",
     "zip": {
-     "name": "self_trade_gen2-1.0.0.zip",
-     "url": "https://github.com/zingamau-dev/self_trade_gen2/releases/download/v1.0.0/self_trade_gen2-1.0.0.zip"
+     "name": "self_trade_gen2-1.1.0.zip",
+     "url": "https://github.com/zingamau-dev/self_trade_gen2/releases/download/v1.1.0/self_trade_gen2-1.1.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-07T19:57:41Z",
+   "last_release": "2026-12-26T10:10:35Z",
    "games": [
     "gen2"
    ],
@@ -15072,7 +15304,7 @@
    "id": "zone_radar_gen2",
    "title": "Zone Radar",
    "author": "zingamau-dev",
-   "version": "2.1.1",
+   "version": "2.1.2",
    "categories": [
     "UI"
    ],
@@ -15081,18 +15313,18 @@
    ],
    "summary": "Mod fo Gen1recomp gen2 that allows you to check the wild grass and cave encounters of your current location directly from your party menu.",
    "latest": {
-    "version": "2.1.1",
-    "tag": "v2.1.1",
-    "name": "v2.1.1",
+    "version": "2.1.2",
+    "tag": "v2.1.2",
+    "name": "v2.1.2",
     "prerelease": false,
-    "published_at": "2026-12-24T18:59:25Z",
+    "published_at": "2026-12-26T10:12:57Z",
     "zip": {
-     "name": "zone_radar_gen2-2.1.1.zip",
-     "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.1/zone_radar_gen2-2.1.1.zip"
+     "name": "zone_radar_gen2-2.1.2.zip",
+     "url": "https://github.com/zingamau-dev/zone_radar_gen2/releases/download/v2.1.2/zone_radar_gen2-2.1.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-24T18:59:25Z",
+   "last_release": "2026-12-26T10:12:57Z",
    "games": [
     "gen2"
    ],

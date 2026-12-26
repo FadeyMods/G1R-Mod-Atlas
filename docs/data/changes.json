@@ -1,5 +1,256 @@
 [
  {
+  "date": "2026-12-26T10:58:21Z",
+  "new": [
+   {
+    "id": "gh:rapi-shiny/gen1recomp-unlimited-hoenn-bag",
+    "name": "gen1recomp unlimited hoenn bag"
+   },
+   {
+    "id": "gh:zingamau-dev/catch_em_all_gen3",
+    "name": "catch em all gen3"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-pixel-racers",
+    "name": "Gen1recomp Pixel Racers"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-hoenn-navi-dex",
+    "name": "gen1recomp hoenn navi dex"
+   },
+   {
+    "id": "gh:gpicart/adv-across-the-sea",
+    "name": "adv across the sea"
+   },
+   {
+    "id": "gh:gpicart/adv-day",
+    "name": "adv day"
+   },
+   {
+    "id": "gh:pueo-labs/pokebrute",
+    "name": "pokebrute"
+   },
+   {
+    "id": "gh:materasua/hm-field-use-without-learning-for-rubis",
+    "name": "HM Field Use Without Learning for Rubis"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:gpicart/adv-challenge",
+    "name": "adv challenge",
+    "from": "commit-122117e",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:gpicart/adv-dex",
+    "name": "adv dex",
+    "from": "commit-fd32e08",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:gpicart/adv-moves",
+    "name": "adv moves",
+    "from": "commit-819cbd5",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "tv-app-v0.1.0",
+    "to": "tv-app-v0.2.1"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-70a8e36",
+    "to": "commit-1ba9bfe"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.5.2",
+    "to": "v1.5.4"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-cf8ac29",
+    "to": "commit-4124975"
+   },
+   {
+    "id": "gh:himionegranger/g1r-vr-unplugged",
+    "name": "G1R VR Unplugged",
+    "from": "commit-489154c",
+    "to": "commit-ee557ac"
+   },
+   {
+    "id": "gh:wild1walker/gen1nightlyindex",
+    "name": "Gen1NightlyIndex",
+    "from": "commit-623e7b3",
+    "to": "commit-95fcfcc"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-hoenn-field-scout",
+    "name": "gen1recomp hoenn field scout",
+    "from": "v0.1.4",
+    "to": "v0.1.19"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-kanto-pinball",
+    "name": "Gen1recomp Kanto Pinball",
+    "from": "14.1.1",
+    "to": "14.5.3"
+   },
+   {
+    "id": "gh:adrianiam/gen1recomp-mod",
+    "name": "gen1recomp mod",
+    "from": "commit-17b67d3",
+    "to": "commit-927792a"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-route-guardians",
+    "name": "Gen1recomp Route Guardians",
+    "from": "0.2.66",
+    "to": "0.2.71"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-d0e9c60",
+    "to": "commit-171abe7"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-ad72182",
+    "to": "commit-1166c65"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-9bb6eeb",
+    "to": "commit-368993a"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-944fefa",
+    "to": "commit-030fd67"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-a6909ca",
+    "to": "commit-3119d10"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-8312572",
+    "to": "commit-54a0168"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-3e8daf0",
+    "to": "commit-707839f"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-8b3dfbd",
+    "to": "commit-e512bce"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.12.6",
+    "to": "v1.12.10"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-d71da0e",
+    "to": "commit-b6c16d2"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.12",
+    "to": "v1.5.13"
+   },
+   {
+    "id": "gh:zingamau-dev/self_trade_gen2",
+    "name": "Self Trade",
+    "from": "v1.0.0",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:wild1walker/gen1wildgreen",
+    "name": "Wild Green",
+    "from": "v1.79.0",
+    "to": "v1.79.1"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.4",
+    "to": "v1.0.5"
+   },
+   {
+    "id": "gh:zingamau-dev/zone_radar_gen2",
+    "name": "Zone Radar",
+    "from": "v2.1.1",
+    "to": "v2.1.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:madramdesign/gen1recomp-mod-catalog",
+    "name": "gen1recomp-mod-catalog",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:maaggel/mew-under-the-truck",
+    "name": "Mew Under the Truck",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:adhdandy/gen1recomp-no-bike-music",
+    "name": "No Bike Music",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:pluto-94/pokemon-yellow-super-rod-fix-gen1recomp",
+    "name": "Pokemon-Yellow-Super-Rod-Fix-gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:is2b007/reed",
+    "name": "Reed",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:zingamau-dev/self_trade_gen2",
+    "name": "Self Trade",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:bentley734/tileshift",
+    "name": "TileShift",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25T11:31:20Z",
   "new": [
    {
