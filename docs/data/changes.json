@@ -1,5 +1,300 @@
 [
  {
+  "date": "2026-12-28T13:06:07Z",
+  "new": [
+   {
+    "id": "gh:imp-tea/real-time-combat",
+    "name": "real time combat"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-gen3-eons-soaring",
+    "name": "gen1recomp gen3 eons soaring"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-gen3-wild-overworld",
+    "name": "gen1recomp gen3 wild overworld"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-gen3-navi-dex",
+    "name": "gen1recomp gen3 navi dex"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-unlimited-gen3-bag",
+    "name": "gen1recomp unlimited gen3 bag"
+   },
+   {
+    "id": "gh:the-real-mexona/pokemon-blue-arabic-gen1recomp",
+    "name": "pokemon blue arabic gen1recomp"
+   },
+   {
+    "id": "gh:pterodactyl/game-eggs",
+    "name": "game eggs"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:gpicart/adv-across-the-sea",
+    "name": "adv across the sea",
+    "from": "v0.9.0-beta",
+    "to": "v0.10.1"
+   },
+   {
+    "id": "gh:gpicart/adv-challenge",
+    "name": "adv challenge",
+    "from": "v1.0.0",
+    "to": "v1.1.1"
+   },
+   {
+    "id": "gh:gpicart/adv-dex",
+    "name": "adv dex",
+    "from": "v1.0.0",
+    "to": "v1.1.1"
+   },
+   {
+    "id": "gh:gpicart/adv-moves",
+    "name": "adv moves",
+    "from": "v1.0.1",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "tv-app-v1.0.0",
+    "to": "tv-app-v1.1.1"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-1ba9bfe",
+    "to": "commit-f3cf8c1"
+   },
+   {
+    "id": "gh:theeohn/free-roam",
+    "name": "Free Roam",
+    "from": "1.6.0",
+    "to": "1.6.3"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-8cce503",
+    "to": "commit-a7d8a20"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-hoenn-field-scout",
+    "name": "gen1recomp hoenn field scout",
+    "from": "v0.1.20",
+    "to": "v0.1.24"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-hoenn-navi-dex",
+    "name": "gen1recomp hoenn navi dex",
+    "from": "v0.1.20",
+    "to": "v0.1.24"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-mod-list-filter",
+    "name": "gen1recomp mod list filter",
+    "from": "v1.1.1",
+    "to": "v1.1.2"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-pixel-racers",
+    "name": "Gen1recomp Pixel Racers",
+    "from": "0.6.23",
+    "to": "0.6.31"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-unlimited-hoenn-bag",
+    "name": "gen1recomp unlimited hoenn bag",
+    "from": "v0.1.0",
+    "to": "v0.1.2"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-ba0d2c2",
+    "to": "commit-e869e5f"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "4.0.0",
+    "to": "4.0.1"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-0a0dfd1",
+    "to": "commit-cbd698c"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-25fa7db",
+    "to": "commit-c25a18b"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.82",
+    "to": "v0.8.83"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-07ae412",
+    "to": "commit-4643723"
+   },
+   {
+    "id": "gh:theeohn/hazy-memory",
+    "name": "Hazy Memory",
+    "from": "0.3.0",
+    "to": "0.3.1"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.17",
+    "to": "v2.9.19"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-ea0e6da",
+    "to": "commit-e04abb7"
+   },
+   {
+    "id": "gh:fomophil/mpselector",
+    "name": "mpselector",
+    "from": "v1.4.0",
+    "to": "v1.4.1"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-498aff3",
+    "to": "commit-03e2f67"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-4541648",
+    "to": "commit-1ad8130"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.13.0",
+    "to": "v1.13.2"
+   },
+   {
+    "id": "gh:gamecorner-033/pokeflower",
+    "name": "Pokeflower",
+    "from": "v1.7.3-pokeflower.10",
+    "to": "v1.7.3-pokeflower.12"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.7.3",
+    "to": "1.7.4"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-1f8eab9",
+    "to": "commit-3799e40"
+   },
+   {
+    "id": "gh:poooooby/vivid-worlds-og",
+    "name": "vivid worlds og",
+    "from": "v1.3.3",
+    "to": "v1.3.5"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.5",
+    "to": "v1.0.6"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.27.2",
+    "to": "v1.27.3"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.13.2",
+    "to": "v1.13.3"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.4.0",
+    "to": "v1.5.2"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:bryanthaboi/bryanthaboi",
+    "name": "bryanthaboi",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:gamecorner-033/gen1online",
+    "name": "Gen1Online",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:aaronjenkins/gen1recomp-fast-pokecenter",
+    "name": "gen1recomp-fast-pokecenter",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/highlandermods",
+    "name": "highlandermods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:vuelos/mapamap",
+    "name": "Mapamap",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:nezara/oaks-lab",
+    "name": "oaks-lab",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:otaconrevengeance/gold_sprites",
+    "name": "Pokémon Gold & Silver Sprites",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:samuel-sslabs/port-mobile",
+    "name": "Port Mobile",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:ainen/qol_suite",
+    "name": "qol_suite",
+    "from": "inactive",
+    "to": "deleted"
+   }
+  ]
+ },
+ {
   "date": "2026-12-27T11:09:42Z",
   "new": [
    {
