@@ -1,5 +1,426 @@
 [
  {
+  "date": "2026-12-29T12:32:13Z",
+  "new": [
+   {
+    "id": "gh:marghost/gen1recomp_slot_modded",
+    "name": "gen1recomp slot modded"
+   },
+   {
+    "id": "gh:wollip-art/crystal-voxel",
+    "name": "Crystal Voxel"
+   },
+   {
+    "id": "gh:flixtkc/frlg-voxel-engine",
+    "name": "FRLG Voxel Engine"
+   },
+   {
+    "id": "gh:mosherc/game-console-home",
+    "name": "game console home"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-7a2333f",
+    "to": "commit-86d5065"
+   },
+   {
+    "id": "gh:gpicart/adv-across-the-sea",
+    "name": "adv across the sea",
+    "from": "v0.10.1",
+    "to": "v0.11.0"
+   },
+   {
+    "id": "gh:gpicart/adv-challenge",
+    "name": "adv challenge",
+    "from": "v1.1.1",
+    "to": "v1.2.0"
+   },
+   {
+    "id": "gh:gpicart/adv-day",
+    "name": "adv day",
+    "from": "v1.0.0",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:gpicart/adv-dex",
+    "name": "adv dex",
+    "from": "v1.1.1",
+    "to": "v1.2.0"
+   },
+   {
+    "id": "gh:gpicart/adv-moves",
+    "name": "adv moves",
+    "from": "v1.1.0",
+    "to": "v1.2.0"
+   },
+   {
+    "id": "gh:edgytoast/avp-ports-index",
+    "name": "avp ports index",
+    "from": "whats-new-2026-12-07",
+    "to": "whats-new-2026-12-21"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "tv-app-v1.1.1",
+    "to": "tv-app-v1.2.1"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.5.4",
+    "to": "v1.5.5"
+   },
+   {
+    "id": "gh:inmento/firered-tilesheet-importer",
+    "name": "FireRed Tilesheet Importer Prototype",
+    "from": "commit-58be566",
+    "to": "commit-5614558"
+   },
+   {
+    "id": "gh:himionegranger/g1r-vr-unplugged",
+    "name": "G1R VR Unplugged",
+    "from": "commit-ee557ac",
+    "to": "v0.4.21-vr.1"
+   },
+   {
+    "id": "gh:poooooby/gen3-hd-sprites",
+    "name": "Gen 3 HD Sprites",
+    "from": "v0.20.3",
+    "to": "v0.21.0"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-pixel-racers",
+    "name": "Pixel Racers",
+    "from": "0.6.31",
+    "to": "0.6.35"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-e869e5f",
+    "to": "commit-4e82cea"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-1fbe6c1",
+    "to": "commit-7a0665c"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "4.0.1",
+    "to": "4.1.0"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-cbd698c",
+    "to": "commit-11e0a0a"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-c895a70",
+    "to": "commit-1a8f3ed"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-c25a18b",
+    "to": "commit-f1d5760"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.83",
+    "to": "v0.8.89"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-4643723",
+    "to": "commit-8b1d576"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.19",
+    "to": "v2.9.22"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-e04abb7",
+    "to": "commit-205a3b8"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.24.0",
+    "to": "v0.26.1"
+   },
+   {
+    "id": "gh:javi5cript/gen1recomp-mouse-adventure",
+    "name": "Mouse Adventure",
+    "from": "v1.2.0",
+    "to": "v1.5.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-03e2f67",
+    "to": "commit-a9e6933"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-1ad8130",
+    "to": "commit-79e85b1"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.13.2",
+    "to": "v1.14.1"
+   },
+   {
+    "id": "gh:pueo-labs/pokebrute",
+    "name": "pokebrute",
+    "from": "commit-fcc7eb4",
+    "to": "commit-cb63678"
+   },
+   {
+    "id": "gh:gamecorner-033/pokeflower",
+    "name": "Pokeflower",
+    "from": "v1.7.3-pokeflower.12",
+    "to": "v1.7.3-pokeflower.13"
+   },
+   {
+    "id": "gh:ruisu05/portyoshka",
+    "name": "Portyoshka",
+    "from": "v1.5.2",
+    "to": "v1.5.3"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-b6c16d2",
+    "to": "commit-521750e"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.14",
+    "to": "v1.5.20"
+   },
+   {
+    "id": "gh:imp-tea/real-time-combat",
+    "name": "real time combat",
+    "from": "v0.9.1",
+    "to": "v0.9.5"
+   },
+   {
+    "id": "gh:bryanthaboi/supervoxel69",
+    "name": "SuperVoxel69",
+    "from": "v0.1.13",
+    "to": "v0.1.16"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.1.6",
+    "to": "v1.1.7"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-3799e40",
+    "to": "commit-c607325"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.4.4",
+    "to": "v2.4.5"
+   },
+   {
+    "id": "gh:prebaked/wishes-of-tomorrow-native",
+    "name": "wishes of tomorrow native",
+    "from": "commit-cb7845f",
+    "to": "commit-1bbd77f"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.6",
+    "to": "v1.0.7"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.27.3",
+    "to": "v1.27.4"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.5.2",
+    "to": "v1.5.5"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:inmento/firered-kanto-visual-importer",
+    "name": "FireRed Kanto Visual Importer",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/firered-tilesheet-importer",
+    "name": "FireRed Tilesheet Importer Prototype",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:himionegranger/frlg-voxel-engine",
+    "name": "FRLG-Voxel-Engine",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:hazard15301/g1gpp",
+    "name": "Gen 1 Glitch Preservation Project",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:inmento/gen1-shedinja",
+    "name": "Gen 1 Shedinja",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/gold-silver-case-style",
+    "name": "Gen 2 Case Style",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-widescreen-battle-intro",
+    "name": "gen1recomp widescreen battle intro",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:35bucks/gold-next-encounter-spawner",
+    "name": "Gold Next Encounter Spawner",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:35bucks/pokemon-gold-universal-fly",
+    "name": "Gold Universal Fly",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:inmento/gym-leader-rush-plus",
+    "name": "Gym Leader Rush + Shuffle",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:jramiresbrito/house-always-lose",
+    "name": "House Always Lose",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/infinite-hair-cuts",
+    "name": "Infinite Haircuts",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:bastinjul/infinite_tms",
+    "name": "infinite_tms",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:inmento/inventory-qol",
+    "name": "Inventory QoL",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:yaizoo/k89-pokemon-gen2-jp",
+    "name": "K89 Pokemon Gold JP",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yaizoo/k89-pokemon-gen1-jp",
+    "name": "K89 Pokemon Red & Blue JP",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:ruisu05/portyoshka",
+    "name": "Portyoshka",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/red-centered-layout",
+    "name": "Red & Yellow Centered Layout",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/shedinja",
+    "name": "Shedinja",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/shedinja-expanded-bridge",
+    "name": "Shedinja Compatibility Bridge",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/texture-pack-templates",
+    "name": "Texture-Pack-Templates",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:inmento/typed-metronomes",
+    "name": "Typed Metronomes",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:shanemcgovernie/gen1recomp-widescreen-battle-intro",
+    "name": "Widescreen Battle Intro",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:yaizoo/yaizoo",
+    "name": "yaizoo",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28T13:06:07Z",
   "new": [
    {
