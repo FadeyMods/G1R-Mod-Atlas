@@ -1,5 +1,320 @@
 [
  {
+  "date": "2026-12-30T11:52:46Z",
+  "new": [
+   {
+    "id": "gh:duck-px/nx-redux-ru",
+    "name": "nx redux ru"
+   },
+   {
+    "id": "gh:pueo-labs/brutemon",
+    "name": "brutemon"
+   },
+   {
+    "id": "gh:duck-px/nx-apps",
+    "name": "nx apps"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-86d5065",
+    "to": "commit-603207f"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "tv-app-v1.2.1",
+    "to": "tv-app-v1.2.4"
+   },
+   {
+    "id": "gh:wollip-art/crystal-voxel",
+    "name": "Crystal Voxel",
+    "from": "v1.15.0",
+    "to": "preview19"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.5.5",
+    "to": "v1.5.6"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-a7d8a20",
+    "to": "commit-49c971a"
+   },
+   {
+    "id": "gh:poooooby/max-raids",
+    "name": "Galar Rising",
+    "from": "v1.3.1",
+    "to": "v1.3.2"
+   },
+   {
+    "id": "gh:marghost/gen1recomp_slot_modded",
+    "name": "gen1recomp slot modded",
+    "from": "v0.4.20-mod.1.2",
+    "to": "v0.4.20-mod.2.0"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-4e82cea",
+    "to": "commit-5d3bfac"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-7a0665c",
+    "to": "commit-41590ea"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-poke-rave",
+    "name": "Gen1recomp-Poke-Rave",
+    "from": "4.1.0",
+    "to": "4.2.0-dev.5"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-weatherfx-simulator",
+    "name": "Gen1recomp-WeatherFX-Simulator",
+    "from": "8.3.7",
+    "to": "8.5.9"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-11e0a0a",
+    "to": "commit-7c9ec66"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-1a8f3ed",
+    "to": "commit-644b519"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-f1d5760",
+    "to": "commit-dcb7eac"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.89",
+    "to": "v0.8.96"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-8b1d576",
+    "to": "commit-3143ebf"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.22",
+    "to": "v2.9.26"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-205a3b8",
+    "to": "commit-8efb8fa"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v0.26.1",
+    "to": "v0.27.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-a9e6933",
+    "to": "commit-118108e"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-79e85b1",
+    "to": "commit-cceba42"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.14.1",
+    "to": "v1.14.2"
+   },
+   {
+    "id": "gh:thcrazy420/gen1recomp-pixel-racers",
+    "name": "Pixel Racers",
+    "from": "0.6.35",
+    "to": "0.6.42"
+   },
+   {
+    "id": "gh:pueo-labs/pokebrute",
+    "name": "pokebrute",
+    "from": "commit-cb63678",
+    "to": "commit-11e1227"
+   },
+   {
+    "id": "gh:gamecorner-033/pokeflower",
+    "name": "Pokeflower",
+    "from": "v1.7.3-pokeflower.13",
+    "to": "v1.0.1"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "1.7.4",
+    "to": "1.7.5"
+   },
+   {
+    "id": "gh:imp-tea/real-time-combat",
+    "name": "real time combat",
+    "from": "v0.9.5",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.5",
+    "to": "v1.0.6"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.1.7",
+    "to": "v1.1.8"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-c607325",
+    "to": "commit-dc00da8"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.4.5",
+    "to": "v2.4.7"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.7",
+    "to": "v1.0.8"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v1.27.4",
+    "to": "v1.27.7"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.13.3",
+    "to": "v1.13.4"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v1.5.5",
+    "to": "v1.5.6"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:highdrexler/colosseum-inspired-crystal-custom-cart",
+    "name": "Colosseum-inspired-Crystal-custom-cart",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:leonardwohl/crystal-legacy-gen1recomp",
+    "name": "crystal legacy gen1recomp",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:feliznavidad-d/gen-2-recomp-mods",
+    "name": "FelizNavidad Gen 2 Mods (Limit Break u.a.)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:odiegoalessandro/gen2_pokemon",
+    "name": "Gen 2 Pokemon for Gen 1",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:carloscosta07-s/gen1_achievements",
+    "name": "Gen1 Achievements",
+    "from": "active",
+    "to": "deleted"
+   },
+   {
+    "id": "gh:aaronjenkins/gen1recomp-levelmatch",
+    "name": "gen1recomp-levelmatch",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:faendra/kanto-rework-suite",
+    "name": "kanto-rework-suite",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dyldog/mpc-boot-thingy",
+    "name": "mpc boot thingy",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:rahelpuest/mysticquestrecomp",
+    "name": "mysticquestrecomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:stone696/nuzlocke",
+    "name": "Nuzlocke",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:unxpected-uxp/pokemon-gen1-recomp-mod-qol",
+    "name": "Quality of Life",
+    "from": "wip",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:andremzzr/tchuimon",
+    "name": "Tchuimon Starter",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:poooooby/terrarium",
+    "name": "Terrarium",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:weskestis/universalrandomizer",
+    "name": "UniversalRandomizer",
+    "from": "active",
+    "to": "inactive"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29T12:32:13Z",
   "new": [
    {
