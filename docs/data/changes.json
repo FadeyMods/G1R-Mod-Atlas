@@ -1,5 +1,318 @@
 [
  {
+  "date": "2026-12-31T12:19:07Z",
+  "new": [
+   {
+    "id": "gh:ohgrimm/classicplus_complete_edition",
+    "name": "ClassicPlus Complete Edition"
+   },
+   {
+    "id": "gh:jramiresbrito/new-bark-mods",
+    "name": "new bark mods"
+   },
+   {
+    "id": "gh:ohgrimm/classicplus_battle_edition",
+    "name": "ClassicPlus Battle Edition"
+   },
+   {
+    "id": "gh:ohgrimm/classicplus_items_edition",
+    "name": "ClassicPlus Items Edition"
+   },
+   {
+    "id": "gh:duck-px/duckpx",
+    "name": "duckpx"
+   },
+   {
+    "id": "gh:luca-venturi/pokemon-silver-mods",
+    "name": "pokemon silver mods"
+   },
+   {
+    "id": "gh:treasurestudio/pocket-link",
+    "name": "pocket link"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-603207f",
+    "to": "commit-3bb0b87"
+   },
+   {
+    "id": "gh:pueo-labs/brutemon",
+    "name": "brutemon",
+    "from": "commit-11e1227",
+    "to": "commit-2f7f2e4"
+   },
+   {
+    "id": "gh:wollip-art/crystal-voxel",
+    "name": "Crystal Voxel",
+    "from": "preview19",
+    "to": "v1.19.0"
+   },
+   {
+    "id": "gh:farfaboulette7/farfalauncher",
+    "name": "FarfaLauncher",
+    "from": "v1.5.6",
+    "to": "v1.5.7"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-49c971a",
+    "to": "commit-cc526fd"
+   },
+   {
+    "id": "gh:himionegranger/g1r-vr-unplugged",
+    "name": "G1R VR Unplugged",
+    "from": "v0.4.21-vr.1",
+    "to": "v0.4.31-vr.1"
+   },
+   {
+    "id": "gh:waifu4life/g1r-frontend",
+    "name": "G1R-Frontend",
+    "from": "1.08.0",
+    "to": "1.09.0"
+   },
+   {
+    "id": "gh:rapi-shiny/gen1recomp-gen3-eons-soaring",
+    "name": "gen1recomp gen3 eons soaring",
+    "from": "v0.1.14",
+    "to": "v0.3.13"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-5d3bfac",
+    "to": "commit-a1fb1a8"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-41590ea",
+    "to": "commit-8a11dbb"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-7c9ec66",
+    "to": "commit-43c18ed"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-644b519",
+    "to": "commit-fed1865"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-dcb7eac",
+    "to": "commit-0aaf986"
+   },
+   {
+    "id": "gh:underdecoded/gen2recomped",
+    "name": "Gen2Recomped",
+    "from": "v0.8.96",
+    "to": "v0.9.1"
+   },
+   {
+    "id": "gh:gpicart/gleaming-crystal",
+    "name": "gleaming crystal",
+    "from": "v1.0.2",
+    "to": "v1.2.0"
+   },
+   {
+    "id": "gh:silencx/handheldbuildpickerobtanium",
+    "name": "HandheldBuildPickerObtanium",
+    "from": "commit-3143ebf",
+    "to": "commit-f352b5e"
+   },
+   {
+    "id": "gh:matheus2x/ie3ogre-nds-recomp",
+    "name": "ie3ogre nds recomp",
+    "from": "v0.1.42",
+    "to": "v0.1.44"
+   },
+   {
+    "id": "gh:jramiresbrito/jramiresbrito.github.io",
+    "name": "jramiresbrito.github.io",
+    "from": "commit-f42bc20",
+    "to": "commit-73b6102"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.26",
+    "to": "v2.9.30"
+   },
+   {
+    "id": "gh:ppoggi/kanto-mods",
+    "name": "kanto mods",
+    "from": "commit-f0800be",
+    "to": "commit-9edb16d"
+   },
+   {
+    "id": "gh:himionegranger/lightweight-weather-and-skies",
+    "name": "Lightweight Weather & Skies",
+    "from": "v1.4.0",
+    "to": "v1.5.0"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-8efb8fa",
+    "to": "commit-2320649"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-118108e",
+    "to": "commit-2b2ba01"
+   },
+   {
+    "id": "gh:duck-px/nx-apps",
+    "name": "nx apps",
+    "from": "apps-13",
+    "to": "apps-16"
+   },
+   {
+    "id": "gh:duck-px/nx-redux-ru",
+    "name": "nx redux ru",
+    "from": "v2.5.1-ru42",
+    "to": "v2.5.1-ru45"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-cceba42",
+    "to": "commit-877a692"
+   },
+   {
+    "id": "gh:nexhas28/papermon",
+    "name": "Papermon",
+    "from": "v1.14.2",
+    "to": "v1.15.2"
+   },
+   {
+    "id": "gh:pueo-labs/pokebrute",
+    "name": "pokebrute",
+    "from": "commit-11e1227",
+    "to": "commit-2f7f2e4"
+   },
+   {
+    "id": "gh:gamecorner-033/pokeflower",
+    "name": "Pokeflower",
+    "from": "v1.0.1",
+    "to": "v1.1.2"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-521750e",
+    "to": "commit-4ee68ed"
+   },
+   {
+    "id": "gh:alamops/rbymmomod",
+    "name": "RBY MMO",
+    "from": "v1.5.20",
+    "to": "v1.5.21"
+   },
+   {
+    "id": "gh:imp-tea/real-time-combat",
+    "name": "real time combat",
+    "from": "v1.0.0",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:gusdslara/supermonkeyballjr-recomp",
+    "name": "supermonkeyballjr recomp",
+    "from": "v1.0.6",
+    "to": "v1.0.7"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-dc00da8",
+    "to": "commit-9e6d1e0"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.8",
+    "to": "v1.0.9"
+   },
+   {
+    "id": "gh:poooooby/g9-battle-sprites-gen3",
+    "name": "WoobleSpritePack",
+    "from": "v1.13.4",
+    "to": "v1.13.5"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:bass-dv/g1rfloatingbattlehud",
+    "name": "Floating Battle HUD",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:wireproof/gen1recomp-plusplus",
+    "name": "Gen1Recomp PlusPlus",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:35bucks/bag-item-generator-pokemon-gold-gen2",
+    "name": "Gold Item Spawner",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:jramiresbrito/jramiresbrito.github.io",
+    "name": "jramiresbrito.github.io",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:mayoman7/level_match_mod",
+    "name": "Level Match Mod",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:mistermiracle3036/npc_inspector",
+    "name": "NPC Inspector (dev tool)",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:opidox/remove-battleartui",
+    "name": "Remove BattleArt UI",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:dburton95/secret-base",
+    "name": "Secret Base",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:silvershadowkat/gen1comp-silvershadow-lcd",
+    "name": "SilverShadow LCD",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:silvershadowkat/gen1recomp-silvershadow-touchpad",
+    "name": "SilverShadow Touchpad",
+    "from": "inactive",
+    "to": "abandoned"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30T11:52:46Z",
   "new": [
    {

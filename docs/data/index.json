@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T11:52:46Z",
- "count": 499,
+ "generated_at": "2026-12-31T12:19:07Z",
+ "count": 500,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -2476,7 +2476,7 @@
    "id": "crystal_voxel",
    "title": "Crystal Voxel",
    "author": "wollip-art",
-   "version": "preview19",
+   "version": "1.19.0",
    "categories": [
     "ART"
    ],
@@ -2486,14 +2486,14 @@
    ],
    "summary": "Crystal Voxel — a 3D voxel diorama mod for G1R with Gen 2 maps, 3D battles and dynamic lighting. Based on Dramatic Shape.",
    "latest": {
-    "version": "preview19",
-    "tag": "preview19",
-    "name": "preview19",
+    "version": "1.19.0",
+    "tag": "v1.19.0",
+    "name": "v1.19.0",
     "prerelease": false,
     "published_at": "2026-12-30T02:59:34Z",
     "zip": {
      "name": "Crystal-Voxel-Preview19.zip",
-     "url": "https://github.com/wollip-art/Crystal-Voxel/releases/download/preview19/Crystal-Voxel-Preview19.zip"
+     "url": "https://github.com/wollip-art/Crystal-Voxel/releases/download/v1.19.0/Crystal-Voxel-Preview19.zip"
     }
    },
    "update_check": "ok",
@@ -4029,7 +4029,7 @@
    "id": "g1r_vr_unplugged",
    "title": "G1R VR Unplugged",
    "author": "HimioneGranger",
-   "version": "0.4.21-vr.1",
+   "version": "0.4.31-vr.1",
    "categories": [
     "TOOL"
    ],
@@ -4038,18 +4038,18 @@
    ],
    "summary": "G1R VR Unplugged | Standalone launcher for Meta Quest and experimental Steam Frame testing",
    "latest": {
-    "version": "0.4.21-vr.1",
-    "tag": "v0.4.21-vr.1",
-    "name": "v0.4.21-vr.1",
+    "version": "0.4.31-vr.1",
+    "tag": "v0.4.31-vr.1",
+    "name": "v0.4.31-vr.1",
     "prerelease": false,
-    "published_at": "2026-12-29T02:05:47Z",
+    "published_at": "2026-12-31T08:47:32Z",
     "zip": {
-     "name": "G1R-Frame-Standalone-0.4.21-RC2-Experimental.zip",
-     "url": "https://github.com/HimioneGranger/G1R-VR-Unplugged/releases/download/v0.4.21-vr.1/G1R-Frame-Standalone-0.4.21-RC2-Experimental.zip"
+     "name": "G1R-Frame-Standalone-0.4.31-RC5-Experimental.zip",
+     "url": "https://github.com/HimioneGranger/G1R-VR-Unplugged/releases/download/v0.4.31-vr.1/G1R-Frame-Standalone-0.4.31-RC5-Experimental.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T02:05:47Z",
+   "last_release": "2026-12-31T08:47:32Z",
    "repo": "https://github.com/HimioneGranger/G1R-VR-Unplugged",
    "github": "HimioneGranger/G1R-VR-Unplugged"
   },
@@ -4058,7 +4058,7 @@
    "id": "g1r_frontend",
    "title": "G1R-Frontend",
    "author": "Waifu4Life",
-   "version": "1.08.0",
+   "version": "1.09.0",
    "categories": [
     "TOOL"
    ],
@@ -4067,18 +4067,18 @@
    ],
    "summary": "A Frontend for Gen1 Recomp Deluxe",
    "latest": {
-    "version": "1.08.0",
-    "tag": "1.08.0",
-    "name": "1.08.0",
+    "version": "1.09.0",
+    "tag": "1.09.0",
+    "name": "1.09.0",
     "prerelease": false,
-    "published_at": "2026-12-17T04:30:40Z",
+    "published_at": "2026-12-31T06:41:26Z",
     "zip": {
-     "name": "G1R-Frontend-1.08.0.zip",
-     "url": "https://github.com/Waifu4Life/G1R-Frontend/releases/download/1.08.0/G1R-Frontend-1.08.0.zip"
+     "name": "G1R-Frontend-1.09.0.zip",
+     "url": "https://github.com/Waifu4Life/G1R-Frontend/releases/download/1.09.0/G1R-Frontend-1.09.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-17T04:30:40Z",
+   "last_release": "2026-12-31T06:41:26Z",
    "repo": "https://github.com/Waifu4Life/G1R-Frontend",
    "github": "Waifu4Life/G1R-Frontend"
   },
@@ -4811,7 +4811,7 @@
    "id": "gen1recomp_gen3_eons_soaring",
    "title": "gen1recomp gen3 eons soaring",
    "author": "Rapi-shiny",
-   "version": "0.1.14",
+   "version": "0.3.13",
    "categories": [
     "ART"
    ],
@@ -4821,18 +4821,18 @@
    ],
    "summary": "Fly with Latias or Latios in Pokémon Ruby, Sapphire and Emerald on Gen1Recomp.",
    "latest": {
-    "version": "0.1.14",
-    "tag": "v0.1.14",
-    "name": "v0.1.14",
+    "version": "0.3.13",
+    "tag": "v0.3.13",
+    "name": "v0.3.13",
     "prerelease": false,
-    "published_at": "2026-12-27T22:06:08Z",
+    "published_at": "2026-12-30T23:44:16Z",
     "zip": {
-     "name": "hoenn_eons_soaring-0.1.14.zip",
-     "url": "https://github.com/Rapi-shiny/gen1recomp-gen3-eons-soaring/releases/download/v0.1.14/hoenn_eons_soaring-0.1.14.zip"
+     "name": "hoenn_eons_soaring-0.3.13.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-gen3-eons-soaring/releases/download/v0.3.13/hoenn_eons_soaring-0.3.13.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-27T22:06:08Z",
+   "last_release": "2026-12-30T23:44:16Z",
    "repo": "https://github.com/Rapi-shiny/gen1recomp-gen3-eons-soaring",
    "github": "Rapi-shiny/gen1recomp-gen3-eons-soaring"
   },
@@ -5957,7 +5957,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.8.96",
+   "version": "0.9.1",
    "categories": [
     "TRANSLATION"
    ],
@@ -5966,18 +5966,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.8.96",
-    "tag": "v0.8.96",
-    "name": "v0.8.96",
+    "version": "0.9.1",
+    "tag": "v0.9.1",
+    "name": "v0.9.1",
     "prerelease": false,
-    "published_at": "2026-12-30T07:43:58Z",
+    "published_at": "2026-12-31T02:31:06Z",
     "zip": {
-     "name": "Gen2Recomped-0.8.96-macos.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.96/Gen2Recomped-0.8.96-macos.zip"
+     "name": "Gen2Recomped-0.9.1-linux.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.1/Gen2Recomped-0.9.1-linux.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T07:43:58Z",
+   "last_release": "2026-12-31T02:31:06Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -6105,34 +6105,33 @@
    "github": "Jo5-K/GiveNationaldex---Gen1recomp-mod"
   },
   {
-   "folder": "gpicart@gleaming_crystal_mods",
-   "id": "gleaming_crystal_mods",
-   "title": "gleaming crystal mods",
+   "folder": "gpicart@gleaming_crystal",
+   "id": "gleaming_crystal",
+   "title": "gleaming crystal",
    "author": "gpicart",
-   "version": "1.0.1",
+   "version": "1.2.0",
    "categories": [
-    "ART"
+    "TRANSLATION"
    ],
    "tags": [
-    "voxel",
     "unlisted"
    ],
-   "summary": "All the mods in gleaming crystal to use separated ",
+   "summary": "",
    "latest": {
-    "version": "1.0.1",
-    "tag": "v1.0.1",
-    "name": "v1.0.1",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "name": "v1.2.0",
     "prerelease": false,
-    "published_at": "2026-12-24T12:59:21Z",
+    "published_at": "2026-12-31T12:48:26Z",
     "zip": {
-     "name": "cart-gleaming_complete.zip",
-     "url": "https://github.com/gpicart/gleaming-crystal-mods/releases/download/v1.0.1/cart-gleaming_complete.zip"
+     "name": "cart-gleaming_crystal.zip",
+     "url": "https://github.com/gpicart/gleaming-crystal/releases/download/v1.2.0/cart-gleaming_crystal.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-24T12:59:21Z",
-   "repo": "https://github.com/gpicart/gleaming-crystal-mods",
-   "github": "gpicart/gleaming-crystal-mods"
+   "last_release": "2026-12-31T12:48:26Z",
+   "repo": "https://github.com/gpicart/gleaming-crystal",
+   "github": "gpicart/gleaming-crystal"
   },
   {
    "folder": "gmarcmods@gmarcs_gen2_spanish_mod",
@@ -6749,7 +6748,7 @@
    "id": "ie3ogre_nds_recomp",
    "title": "ie3ogre nds recomp",
    "author": "matheus2x",
-   "version": "0.1.42",
+   "version": "0.1.44",
    "categories": [
     "ART"
    ],
@@ -6759,18 +6758,18 @@
    ],
    "summary": "Port nativo para Windows de Inazuma Eleven 3: Sekai heno Chousen!! The Ogre",
    "latest": {
-    "version": "0.1.42",
-    "tag": "v0.1.42",
-    "name": "v0.1.42",
+    "version": "0.1.44",
+    "tag": "v0.1.44",
+    "name": "v0.1.44",
     "prerelease": false,
-    "published_at": "2026-12-14T01:08:20Z",
+    "published_at": "2026-12-31T06:14:59Z",
     "zip": {
-     "name": "ie3ogre-recomp-0.1.42-windows.zip",
-     "url": "https://github.com/matheus2x/ie3ogre-nds-recomp/releases/download/v0.1.42/ie3ogre-recomp-0.1.42-windows.zip"
+     "name": "ie3ogre-recomp-0.1.44-windows.zip",
+     "url": "https://github.com/matheus2x/ie3ogre-nds-recomp/releases/download/v0.1.44/ie3ogre-recomp-0.1.44-windows.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-14T01:08:20Z",
+   "last_release": "2026-12-31T06:14:59Z",
    "repo": "https://github.com/matheus2x/ie3ogre-nds-recomp",
    "github": "matheus2x/ie3ogre-nds-recomp"
   },
@@ -7086,7 +7085,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.26",
+   "version": "2.9.30",
    "categories": [
     "ART"
    ],
@@ -7096,18 +7095,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.26",
-    "tag": "v2.9.26",
-    "name": "v2.9.26",
+    "version": "2.9.30",
+    "tag": "v2.9.30",
+    "name": "v2.9.30",
     "prerelease": false,
-    "published_at": "2026-12-30T01:17:51Z",
+    "published_at": "2026-12-31T07:54:48Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.26.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.26/Kanto-Adventure-2.9.26.zip"
+     "name": "Kanto-Adventure-2.9.30.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.30/Kanto-Adventure-2.9.30.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T01:17:51Z",
+   "last_release": "2026-12-31T07:54:48Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -7823,7 +7822,7 @@
    "id": "the_world_weather_quest_lite_private",
    "title": "Lightweight Weather & Skies",
    "author": "HimioneGranger",
-   "version": "1.4.0",
+   "version": "1.5.0",
    "categories": [
     "ART"
    ],
@@ -7833,18 +7832,18 @@
    ],
    "summary": "Lightweight weather and sky effects for Battle Art on Gen1Recomp. Private release preparation.",
    "latest": {
-    "version": "1.4.0",
-    "tag": "v1.4.0",
-    "name": "v1.4.0",
+    "version": "1.5.0",
+    "tag": "v1.5.0",
+    "name": "v1.5.0",
     "prerelease": false,
-    "published_at": "2026-12-23T01:56:42Z",
+    "published_at": "2026-12-31T09:36:42Z",
     "zip": {
-     "name": "Lightweight-Weather-and-Skies-1.4.0.zip",
-     "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.4.0/Lightweight-Weather-and-Skies-1.4.0.zip"
+     "name": "Lightweight-Weather-and-Skies-1.5.0.zip",
+     "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.0/Lightweight-Weather-and-Skies-1.5.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T01:56:42Z",
+   "last_release": "2026-12-31T09:36:42Z",
    "games": [
     "gen1",
     "gen2",
@@ -9188,14 +9187,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-26T00:51:34Z",
+    "published_at": "2026-12-31T03:14:25Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-26T00:51:34Z",
+   "last_release": "2026-12-31T03:14:25Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -9469,7 +9468,7 @@
    "id": "nx_apps",
    "title": "nx apps",
    "author": "duck-px",
-   "version": "apps-13",
+   "version": "apps-16",
    "categories": [
     "OTHER"
    ],
@@ -9478,18 +9477,18 @@
    ],
    "summary": "Утиная лавка — магазин приложений для NX Redux · Русское издание+",
    "latest": {
-    "version": "apps-13",
-    "tag": "apps-13",
-    "name": "apps-13",
+    "version": "apps-16",
+    "tag": "apps-16",
+    "name": "apps-16",
     "prerelease": false,
-    "published_at": "2026-12-29T20:35:07Z",
+    "published_at": "2026-12-31T09:01:07Z",
     "zip": {
-     "name": "audiobooks-1.0-76dc4180.zip",
-     "url": "https://github.com/duck-px/nx-apps/releases/download/apps-13/audiobooks-1.0-76dc4180.zip"
+     "name": "artwork-1.0-08d75f47.zip",
+     "url": "https://github.com/duck-px/nx-apps/releases/download/apps-16/artwork-1.0-08d75f47.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T20:35:07Z",
+   "last_release": "2026-12-31T09:01:07Z",
    "repo": "https://github.com/duck-px/nx-apps",
    "github": "duck-px/nx-apps"
   },
@@ -10255,6 +10254,35 @@
    "github": "shanehudson-gen1recomp-mods/pmd_sky_sprites"
   },
   {
+   "folder": "treasurestudio@pocket_link",
+   "id": "pocket_link",
+   "title": "pocket link",
+   "author": "treasurestudio",
+   "version": "1.1.0",
+   "categories": [
+    "TOOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
+    "prerelease": false,
+    "published_at": "2026-12-30T18:50:00Z",
+    "zip": {
+     "name": "pocket_link.zip",
+     "url": "https://github.com/treasurestudio/pocket-link/releases/download/v1.1.0/pocket_link.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-30T18:50:00Z",
+   "repo": "https://github.com/treasurestudio/pocket-link",
+   "github": "treasurestudio/pocket-link"
+  },
+  {
    "folder": "theusrsilva@pocket_monster_saphire_decomp",
    "id": "pocket_monster_saphire_decomp",
    "title": "pocket monster saphire decomp",
@@ -10467,7 +10495,7 @@
    "id": "pokeflower",
    "title": "Pokeflower",
    "author": "gamecorner-033",
-   "version": "1.0.1",
+   "version": "1.1.2",
    "categories": [
     "UI"
    ],
@@ -10476,18 +10504,18 @@
    ],
    "summary": "A custom fork of the Daisy app ",
    "latest": {
-    "version": "1.0.1",
-    "tag": "v1.0.1",
-    "name": "v1.0.1",
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "name": "v1.1.2",
     "prerelease": false,
-    "published_at": "2026-12-30T03:18:55Z",
+    "published_at": "2026-12-31T04:28:53Z",
     "zip": {
-     "name": "PokeFlower-1.0.1-windows-x86_64.zip",
-     "url": "https://github.com/gamecorner-033/Pokeflower/releases/download/v1.0.1/PokeFlower-1.0.1-windows-x86_64.zip"
+     "name": "PokeFlower-1.1.2-windows-x86_64.zip",
+     "url": "https://github.com/gamecorner-033/Pokeflower/releases/download/v1.1.2/PokeFlower-1.1.2-windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T03:18:55Z",
+   "last_release": "2026-12-31T04:28:53Z",
    "repo": "https://github.com/gamecorner-033/Pokeflower",
    "github": "gamecorner-033/Pokeflower"
   },
@@ -11968,7 +11996,7 @@
    "id": "real_time_combat",
    "title": "real time combat",
    "author": "imp-tea",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "categories": [
     "TOOL"
    ],
@@ -11977,18 +12005,18 @@
    ],
    "summary": "A standalone Gen1Recomp mod for real-time combat in Gen 3 pokemon games.",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2026-12-29T20:56:08Z",
+    "published_at": "2026-12-30T23:33:10Z",
     "zip": {
-     "name": "real-time-combat-1.0.0.zip",
-     "url": "https://github.com/imp-tea/real-time-combat/releases/download/v1.0.0/real-time-combat-1.0.0.zip"
+     "name": "real-time-combat-1.1.0.zip",
+     "url": "https://github.com/imp-tea/real-time-combat/releases/download/v1.1.0/real-time-combat-1.1.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T20:56:08Z",
+   "last_release": "2026-12-30T23:33:10Z",
    "repo": "https://github.com/imp-tea/real-time-combat",
    "github": "imp-tea/real-time-combat"
   },
@@ -13760,7 +13788,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.6",
+   "version": "1.0.7",
    "categories": [
     "BALANCE"
    ],
@@ -13769,18 +13797,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.6",
-    "tag": "v1.0.6",
-    "name": "v1.0.6",
+    "version": "1.0.7",
+    "tag": "v1.0.7",
+    "name": "v1.0.7",
     "prerelease": false,
-    "published_at": "2026-12-30T04:08:19Z",
+    "published_at": "2026-12-30T17:15:31Z",
     "zip": {
      "name": "tinycc-43c7708-source.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.6/tinycc-43c7708-source.zip"
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.7/tinycc-43c7708-source.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T04:08:19Z",
+   "last_release": "2026-12-30T17:15:31Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
