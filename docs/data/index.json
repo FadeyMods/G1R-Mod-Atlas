@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:19:07Z",
- "count": 500,
+ "generated_at": "2027-01-01T12:49:02Z",
+ "count": 501,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -446,7 +446,7 @@
    "id": "adv_challenge",
    "title": "adv challenge",
    "author": "gpicart",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "categories": [
     "TOOL"
    ],
@@ -455,18 +455,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "name": "v1.2.0",
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "name": "v1.3.0",
     "prerelease": false,
-    "published_at": "2026-12-28T19:45:37Z",
+    "published_at": "2027-01-01T10:40:56Z",
     "zip": {
-     "name": "adv_exp-1.2.0.zip",
-     "url": "https://github.com/gpicart/adv-challenge/releases/download/v1.2.0/adv_exp-1.2.0.zip"
+     "name": "adv_scaling-1.3.0.zip",
+     "url": "https://github.com/gpicart/adv-challenge/releases/download/v1.3.0/adv_scaling-1.3.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T19:45:37Z",
+   "last_release": "2027-01-01T10:40:56Z",
    "repo": "https://github.com/gpicart/adv-challenge",
    "github": "gpicart/adv-challenge"
   },
@@ -475,7 +475,7 @@
    "id": "adv_day",
    "title": "adv day",
    "author": "gpicart",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "categories": [
     "TOOL"
    ],
@@ -484,18 +484,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "name": "v1.1.0",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "name": "v1.2.0",
     "prerelease": false,
-    "published_at": "2026-12-28T19:45:44Z",
+    "published_at": "2027-01-01T10:41:09Z",
     "zip": {
-     "name": "adv_day-1.1.0.zip",
-     "url": "https://github.com/gpicart/adv-day/releases/download/v1.1.0/adv_day-1.1.0.zip"
+     "name": "adv_day-1.2.0.zip",
+     "url": "https://github.com/gpicart/adv-day/releases/download/v1.2.0/adv_day-1.2.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T19:45:44Z",
+   "last_release": "2027-01-01T10:41:09Z",
    "repo": "https://github.com/gpicart/adv-day",
    "github": "gpicart/adv-day"
   },
@@ -504,7 +504,7 @@
    "id": "adv_dex",
    "title": "adv dex",
    "author": "gpicart",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "categories": [
     "CONTENT"
    ],
@@ -513,18 +513,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "name": "v1.2.0",
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "name": "v1.3.0",
     "prerelease": false,
-    "published_at": "2026-12-28T19:45:32Z",
+    "published_at": "2027-01-01T10:40:39Z",
     "zip": {
-     "name": "adv_evos-1.2.0.zip",
-     "url": "https://github.com/gpicart/adv-dex/releases/download/v1.2.0/adv_evos-1.2.0.zip"
+     "name": "adv_shiny-1.3.0.zip",
+     "url": "https://github.com/gpicart/adv-dex/releases/download/v1.3.0/adv_shiny-1.3.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T19:45:32Z",
+   "last_release": "2027-01-01T10:40:39Z",
    "repo": "https://github.com/gpicart/adv-dex",
    "github": "gpicart/adv-dex"
   },
@@ -533,7 +533,7 @@
    "id": "adv_moves",
    "title": "adv moves",
    "author": "gpicart",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "categories": [
     "UI"
    ],
@@ -542,18 +542,18 @@
    ],
    "summary": "",
    "latest": {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "name": "v1.2.0",
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "name": "v1.3.0",
     "prerelease": false,
-    "published_at": "2026-12-28T19:45:41Z",
+    "published_at": "2027-01-01T10:41:02Z",
     "zip": {
-     "name": "adv_moves-1.2.0.zip",
-     "url": "https://github.com/gpicart/adv-moves/releases/download/v1.2.0/adv_moves-1.2.0.zip"
+     "name": "adv_fairy-1.3.0.zip",
+     "url": "https://github.com/gpicart/adv-moves/releases/download/v1.3.0/adv_fairy-1.3.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T19:45:41Z",
+   "last_release": "2027-01-01T10:41:02Z",
    "repo": "https://github.com/gpicart/adv-moves",
    "github": "gpicart/adv-moves"
   },
@@ -1160,6 +1160,35 @@
    ],
    "repo": "https://github.com/absol89/Gen2Recomped-DramaticShapes",
    "github": "absol89/Gen2Recomped-DramaticShapes"
+  },
+  {
+   "folder": "eggosalad@battle_autopilot",
+   "id": "battle_autopilot",
+   "title": "battle autopilot",
+   "author": "eggosalad",
+   "version": "0.13.0",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Battle Autopilot, a mod for gen1recomp",
+   "latest": {
+    "version": "0.13.0",
+    "tag": "v0.13.0",
+    "name": "v0.13.0",
+    "prerelease": false,
+    "published_at": "2026-12-31T19:16:48Z",
+    "zip": {
+     "name": "battle_autopilot-0.13.0.zip",
+     "url": "https://github.com/eggosalad/battle-autopilot/releases/download/v0.13.0/battle_autopilot-0.13.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-31T19:16:48Z",
+   "repo": "https://github.com/eggosalad/battle-autopilot",
+   "github": "eggosalad/battle-autopilot"
   },
   {
    "folder": "ddagent@battle_dex",
@@ -2476,7 +2505,7 @@
    "id": "crystal_voxel",
    "title": "Crystal Voxel",
    "author": "wollip-art",
-   "version": "1.19.0",
+   "version": "1.21.4",
    "categories": [
     "ART"
    ],
@@ -2486,18 +2515,18 @@
    ],
    "summary": "Crystal Voxel — a 3D voxel diorama mod for G1R with Gen 2 maps, 3D battles and dynamic lighting. Based on Dramatic Shape.",
    "latest": {
-    "version": "1.19.0",
-    "tag": "v1.19.0",
-    "name": "v1.19.0",
+    "version": "1.21.4",
+    "tag": "v1.21.4",
+    "name": "v1.21.4",
     "prerelease": false,
-    "published_at": "2026-12-30T02:59:34Z",
+    "published_at": "2027-01-01T11:31:09Z",
     "zip": {
-     "name": "Crystal-Voxel-Preview19.zip",
-     "url": "https://github.com/wollip-art/Crystal-Voxel/releases/download/v1.19.0/Crystal-Voxel-Preview19.zip"
+     "name": "Crystal-Voxel-1.21.4.zip",
+     "url": "https://github.com/wollip-art/Crystal-Voxel/releases/download/v1.21.4/Crystal-Voxel-1.21.4.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T02:59:34Z",
+   "last_release": "2027-01-01T11:31:09Z",
    "repo": "https://github.com/wollip-art/Crystal-Voxel",
    "github": "wollip-art/Crystal-Voxel"
   },
@@ -2902,7 +2931,7 @@
    "id": "DRAMATIC_SHAPE",
    "title": "Dramatic Shape Voxel Mod",
    "author": "scottcandy34",
-   "version": "1.9.2",
+   "version": "1.9.3",
    "categories": [
     "ART"
    ],
@@ -2912,18 +2941,18 @@
    ],
    "summary": "This is a faithful copy of the last update from DramaticShape's mod.",
    "latest": {
-    "version": "1.9.2",
-    "tag": "v1.9.2",
-    "name": "v1.9.2",
+    "version": "1.9.3",
+    "tag": "v1.9.3",
+    "name": "v1.9.3",
     "prerelease": false,
-    "published_at": "2026-10-09T14:45:34Z",
+    "published_at": "2026-12-31T19:48:49Z",
     "zip": {
-     "name": "DRAMATIC_SHAPE-1.9.2.zip",
-     "url": "https://github.com/scottcandy34/DramaticShapeVoxelMod-latest/releases/download/v1.9.2/DRAMATIC_SHAPE-1.9.2.zip"
+     "name": "DRAMATIC_SHAPE-1.9.3.zip",
+     "url": "https://github.com/scottcandy34/DramaticShapeVoxelMod-latest/releases/download/v1.9.3/DRAMATIC_SHAPE-1.9.3.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-10-09T14:45:34Z",
+   "last_release": "2026-12-31T19:48:49Z",
    "repo": "https://github.com/scottcandy34/DramaticShapeVoxelMod-latest",
    "github": "scottcandy34/DramaticShapeVoxelMod-latest"
   },
@@ -3135,7 +3164,7 @@
     "published_at": "2026-08-09T19:01:52Z",
     "zip": {
      "name": "effective-markers-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-effective-markers/releases/download/0.1.0/effective-markers-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-effective-markers/releases/download/0.1.0/effective-markers-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -3281,7 +3310,7 @@
     "published_at": "2026-08-12T07:28:15Z",
     "zip": {
      "name": "evolution_man_0.1.1.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-evolution-man/releases/download/0.1.1/evolution_man_0.1.1.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-evolution-man/releases/download/0.1.1/evolution_man_0.1.1.zip"
     }
    },
    "update_check": "ok",
@@ -3909,7 +3938,7 @@
    "id": "free_roam",
    "title": "Free Roam",
    "author": "Theeohn",
-   "version": "1.6.3",
+   "version": "1.9.9",
    "categories": [
     "CONTENT"
    ],
@@ -3918,18 +3947,18 @@
    ],
    "summary": "Gen1Recomp Deluxe mod that adds omni-directional movement on the ordinary 2D overhead map, across Gen 1, 2 and 3",
    "latest": {
-    "version": "1.6.3",
-    "tag": "1.6.3",
-    "name": "1.6.3",
+    "version": "1.9.9",
+    "tag": "1.9.9",
+    "name": "1.9.9",
     "prerelease": false,
-    "published_at": "2026-12-28T05:36:33Z",
+    "published_at": "2027-01-01T08:35:11Z",
     "zip": {
-     "name": "Free-Roam-1.6.3.zip",
-     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.6.3/Free-Roam-1.6.3.zip"
+     "name": "Free-Roam-1.9.9.zip",
+     "url": "https://github.com/Theeohn/Free-Roam/releases/download/1.9.9/Free-Roam-1.9.9.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T05:36:33Z",
+   "last_release": "2027-01-01T08:35:11Z",
    "repo": "https://github.com/Theeohn/Free-Roam",
    "github": "Theeohn/Free-Roam"
   },
@@ -4359,7 +4388,7 @@
    "id": "gen3-hd-sprites",
    "title": "Gen 3 HD Sprites",
    "author": "poooooby",
-   "version": "0.21.0",
+   "version": "1.0.1",
    "categories": [
     "LIBRARY"
    ],
@@ -4368,18 +4397,18 @@
    ],
    "summary": "Library mod for gen1recomp's Gen 3 games: draws tagged battle and overworld Pokemon at window resolution, at any size",
    "latest": {
-    "version": "0.21.0",
-    "tag": "v0.21.0",
-    "name": "v0.21.0",
+    "version": "1.0.1",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
     "prerelease": false,
-    "published_at": "2026-12-29T05:11:08Z",
+    "published_at": "2027-01-01T03:13:17Z",
     "zip": {
-     "name": "gen3-hd-sprites-0.21.0.zip",
-     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.21.0/gen3-hd-sprites-0.21.0.zip"
+     "name": "gen3-hd-sprites-1.0.1.zip",
+     "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v1.0.1/gen3-hd-sprites-1.0.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T05:11:08Z",
+   "last_release": "2027-01-01T03:13:17Z",
    "games": [
     "gen3"
    ],
@@ -4866,11 +4895,40 @@
    "github": "Rapi-shiny/gen1recomp-gen3-navi-dex"
   },
   {
+   "folder": "Rapi-shiny@gen1recomp_gen3_overworld_battles",
+   "id": "gen1recomp_gen3_overworld_battles",
+   "title": "gen1recomp gen3 overworld battles",
+   "author": "Rapi-shiny",
+   "version": "0.1.26",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Overworld battle presentation mod for Gen1Recomp Gen 3.",
+   "latest": {
+    "version": "0.1.26",
+    "tag": "v0.1.26",
+    "name": "v0.1.26",
+    "prerelease": false,
+    "published_at": "2026-12-31T18:09:16Z",
+    "zip": {
+     "name": "gen3_field_battles-0.1.26.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-gen3-overworld-battles/releases/download/v0.1.26/gen3_field_battles-0.1.26.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-12-31T18:09:16Z",
+   "repo": "https://github.com/Rapi-shiny/gen1recomp-gen3-overworld-battles",
+   "github": "Rapi-shiny/gen1recomp-gen3-overworld-battles"
+  },
+  {
    "folder": "Rapi-shiny@gen1recomp_gen3_wild_overworld",
    "id": "gen1recomp_gen3_wild_overworld",
    "title": "gen1recomp gen3 wild overworld",
    "author": "Rapi-shiny",
-   "version": "0.1.20",
+   "version": "0.1.21",
    "categories": [
     "ART"
    ],
@@ -4880,18 +4938,18 @@
    ],
    "summary": "Visible wild Pokémon for Ruby, Sapphire and Emerald in Gen1Recomp.",
    "latest": {
-    "version": "0.1.20",
-    "tag": "v0.1.20",
-    "name": "v0.1.20",
+    "version": "0.1.21",
+    "tag": "v0.1.21",
+    "name": "v0.1.21",
     "prerelease": false,
-    "published_at": "2026-12-27T21:24:41Z",
+    "published_at": "2026-12-31T16:30:25Z",
     "zip": {
-     "name": "hoenn_wild_overworld-0.1.20.zip",
-     "url": "https://github.com/Rapi-shiny/gen1recomp-gen3-wild-overworld/releases/download/v0.1.20/hoenn_wild_overworld-0.1.20.zip"
+     "name": "hoenn_wild_overworld-0.1.21.zip",
+     "url": "https://github.com/Rapi-shiny/gen1recomp-gen3-wild-overworld/releases/download/v0.1.21/hoenn_wild_overworld-0.1.21.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-27T21:24:41Z",
+   "last_release": "2026-12-31T16:30:25Z",
    "repo": "https://github.com/Rapi-shiny/gen1recomp-gen3-wild-overworld",
    "github": "Rapi-shiny/gen1recomp-gen3-wild-overworld"
   },
@@ -5601,7 +5659,7 @@
    "id": "gen1recomp_poke_rave",
    "title": "Gen1recomp-Poke-Rave",
    "author": "THCrazy420",
-   "version": "4.2.0-dev.5",
+   "version": "4.2.0-dev.7",
    "categories": [
     "AUDIO"
    ],
@@ -5610,18 +5668,18 @@
    ],
    "summary": "Ravers Unite",
    "latest": {
-    "version": "4.2.0-dev.5",
-    "tag": "4.2.0-dev.5",
-    "name": "4.2.0-dev.5",
+    "version": "4.2.0-dev.7",
+    "tag": "4.2.0-dev.7",
+    "name": "4.2.0-dev.7",
     "prerelease": false,
-    "published_at": "2026-12-30T06:05:32Z",
+    "published_at": "2027-01-01T03:31:09Z",
     "zip": {
-     "name": "rave_fx-4.2.0-dev.5.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave/releases/download/4.2.0-dev.5/rave_fx-4.2.0-dev.5.zip"
+     "name": "rave_fx-4.2.0-dev.7.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave/releases/download/4.2.0-dev.7/rave_fx-4.2.0-dev.7.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T06:05:32Z",
+   "last_release": "2027-01-01T03:31:09Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Poke-Rave",
    "github": "THCrazy420/Gen1recomp-Poke-Rave"
   },
@@ -5747,7 +5805,7 @@
    "id": "gen1recomp_weatherfx_simulator",
    "title": "Gen1recomp-WeatherFX-Simulator",
    "author": "THCrazy420",
-   "version": "8.5.9",
+   "version": "8.5.14",
    "categories": [
     "ART"
    ],
@@ -5756,18 +5814,18 @@
    ],
    "summary": "Mods",
    "latest": {
-    "version": "8.5.9",
-    "tag": "8.5.9",
-    "name": "8.5.9",
+    "version": "8.5.14",
+    "tag": "8.5.14",
+    "name": "8.5.14",
     "prerelease": false,
-    "published_at": "2026-12-30T06:40:07Z",
+    "published_at": "2027-01-01T04:21:26Z",
     "zip": {
-     "name": "weather_fx-8.5.9.zip",
-     "url": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator/releases/download/8.5.9/weather_fx-8.5.9.zip"
+     "name": "weather_fx-8.5.14.zip",
+     "url": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator/releases/download/8.5.14/weather_fx-8.5.14.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T06:40:07Z",
+   "last_release": "2027-01-01T04:21:26Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-WeatherFX-Simulator",
    "github": "THCrazy420/Gen1recomp-WeatherFX-Simulator"
   },
@@ -5957,7 +6015,7 @@
    "id": "gen2recomped",
    "title": "Gen2Recomped",
    "author": "UNDERdecoded",
-   "version": "0.9.1",
+   "version": "0.9.9",
    "categories": [
     "TRANSLATION"
    ],
@@ -5966,18 +6024,18 @@
    ],
    "summary": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "latest": {
-    "version": "0.9.1",
-    "tag": "v0.9.1",
-    "name": "v0.9.1",
+    "version": "0.9.9",
+    "tag": "v0.9.9",
+    "name": "v0.9.9",
     "prerelease": false,
-    "published_at": "2026-12-31T02:31:06Z",
+    "published_at": "2027-01-01T08:01:15Z",
     "zip": {
-     "name": "Gen2Recomped-0.9.1-linux.zip",
-     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.1/Gen2Recomped-0.9.1-linux.zip"
+     "name": "Gen2Recomped-0.9.9-macos.zip",
+     "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.9/Gen2Recomped-0.9.9-macos.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T02:31:06Z",
+   "last_release": "2027-01-01T08:01:15Z",
    "repo": "https://github.com/UNDERdecoded/Gen2Recomped",
    "github": "UNDERdecoded/Gen2Recomped"
   },
@@ -6380,7 +6438,7 @@
     "published_at": "2026-08-10T06:45:35Z",
     "zip": {
      "name": "happiness-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-happiness/releases/download/0.1.0/happiness-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-happiness/releases/download/0.1.0/happiness-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -6422,7 +6480,7 @@
    "id": "hazy_memory",
    "title": "Hazy Memory",
    "author": "Theeohn",
-   "version": "0.3.1",
+   "version": "1.0.0",
    "categories": [
     "TOOL"
    ],
@@ -6431,18 +6489,18 @@
    ],
    "summary": "Adds a \"fog of war\" discovery feature to the overworld in the Gen1Recomp Deluxe project, across all 11 games.",
    "latest": {
-    "version": "0.3.1",
-    "tag": "0.3.1",
-    "name": "0.3.1",
+    "version": "1.0.0",
+    "tag": "1.0.0",
+    "name": "1.0.0",
     "prerelease": false,
-    "published_at": "2026-12-28T03:27:17Z",
+    "published_at": "2027-01-01T02:23:59Z",
     "zip": {
-     "name": "Hazy-Memory-0.3.1.zip",
-     "url": "https://github.com/Theeohn/Hazy-Memory/releases/download/0.3.1/Hazy-Memory-0.3.1.zip"
+     "name": "Hazy-Memory-1.0.0.zip",
+     "url": "https://github.com/Theeohn/Hazy-Memory/releases/download/1.0.0/Hazy-Memory-1.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-28T03:27:17Z",
+   "last_release": "2027-01-01T02:23:59Z",
    "repo": "https://github.com/Theeohn/Hazy-Memory",
    "github": "Theeohn/Hazy-Memory"
   },
@@ -7085,7 +7143,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.30",
+   "version": "2.9.32",
    "categories": [
     "ART"
    ],
@@ -7095,18 +7153,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.30",
-    "tag": "v2.9.30",
-    "name": "v2.9.30",
+    "version": "2.9.32",
+    "tag": "v2.9.32",
+    "name": "v2.9.32",
     "prerelease": false,
-    "published_at": "2026-12-31T07:54:48Z",
+    "published_at": "2027-01-01T01:41:38Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.30.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.30/Kanto-Adventure-2.9.30.zip"
+     "name": "Kanto-Adventure-2.9.32.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.32/Kanto-Adventure-2.9.32.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T07:54:48Z",
+   "last_release": "2027-01-01T01:41:38Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -8573,7 +8631,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "0.27.0",
+   "version": "1.0.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8582,18 +8640,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "0.27.0",
-    "tag": "v0.27.0",
-    "name": "v0.27.0",
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
     "prerelease": false,
-    "published_at": "2026-12-30T06:09:02Z",
+    "published_at": "2027-01-01T00:57:37Z",
     "zip": {
-     "name": "modern_spawns-0.27.0.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.27.0/modern_spawns-0.27.0.zip"
+     "name": "modern_spawns-1.0.0.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v1.0.0/modern_spawns-1.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T06:09:02Z",
+   "last_release": "2027-01-01T00:57:37Z",
    "games": [
     "gen1",
     "gen2",
@@ -8838,7 +8896,7 @@
     "published_at": "2026-08-10T01:13:08Z",
     "zip": {
      "name": "move-deleter-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-move-deleter/releases/download/0.1.0/move-deleter-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-move-deleter/releases/download/0.1.0/move-deleter-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -9103,7 +9161,7 @@
     "published_at": "2026-08-08T06:52:10Z",
     "zip": {
      "name": "mystery-gift-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-mystery-gift/releases/download/0.1.0/mystery-gift-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-mystery-gift/releases/download/0.1.0/mystery-gift-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -9468,7 +9526,7 @@
    "id": "nx_apps",
    "title": "nx apps",
    "author": "duck-px",
-   "version": "apps-16",
+   "version": "apps-22",
    "categories": [
     "OTHER"
    ],
@@ -9477,18 +9535,18 @@
    ],
    "summary": "Утиная лавка — магазин приложений для NX Redux · Русское издание+",
    "latest": {
-    "version": "apps-16",
-    "tag": "apps-16",
-    "name": "apps-16",
+    "version": "apps-22",
+    "tag": "apps-22",
+    "name": "apps-22",
     "prerelease": false,
-    "published_at": "2026-12-31T09:01:07Z",
+    "published_at": "2027-01-01T09:33:10Z",
     "zip": {
-     "name": "artwork-1.0-08d75f47.zip",
-     "url": "https://github.com/duck-px/nx-apps/releases/download/apps-16/artwork-1.0-08d75f47.zip"
+     "name": "chiptune-1.0-d1814a1c.zip",
+     "url": "https://github.com/duck-px/nx-apps/releases/download/apps-22/chiptune-1.0-d1814a1c.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T09:01:07Z",
+   "last_release": "2027-01-01T09:33:10Z",
    "repo": "https://github.com/duck-px/nx-apps",
    "github": "duck-px/nx-apps"
   },
@@ -10252,35 +10310,6 @@
    "last_release": "2026-08-19T02:16:25Z",
    "repo": "https://github.com/shanehudson-gen1recomp-mods/pmd_sky_sprites",
    "github": "shanehudson-gen1recomp-mods/pmd_sky_sprites"
-  },
-  {
-   "folder": "treasurestudio@pocket_link",
-   "id": "pocket_link",
-   "title": "pocket link",
-   "author": "treasurestudio",
-   "version": "1.1.0",
-   "categories": [
-    "TOOL"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "",
-   "latest": {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "name": "v1.1.0",
-    "prerelease": false,
-    "published_at": "2026-12-30T18:50:00Z",
-    "zip": {
-     "name": "pocket_link.zip",
-     "url": "https://github.com/treasurestudio/pocket-link/releases/download/v1.1.0/pocket_link.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-12-30T18:50:00Z",
-   "repo": "https://github.com/treasurestudio/pocket-link",
-   "github": "treasurestudio/pocket-link"
   },
   {
    "folder": "theusrsilva@pocket_monster_saphire_decomp",
@@ -11316,7 +11345,7 @@
     "published_at": "2026-08-10T04:27:06Z",
     "zip": {
      "name": "pokerus-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-pokerus/releases/download/0.1.0/pokerus-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-pokerus/releases/download/0.1.0/pokerus-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -11391,7 +11420,7 @@
    "id": "praise_helix",
    "title": "Praise Helix",
    "author": "Theeohn",
-   "version": "1.12.0",
+   "version": "2.0.0",
    "categories": [
     "LIBRARY"
    ],
@@ -11400,18 +11429,18 @@
    ],
    "summary": "Twitch Plays Pokémon, on top of your own buttons. While you play, Praise Helix presses a random button for you on a timer.",
    "latest": {
-    "version": "1.12.0",
-    "tag": "1.12.0",
-    "name": "1.12.0",
+    "version": "2.0.0",
+    "tag": "2.0.0",
+    "name": "2.0.0",
     "prerelease": false,
-    "published_at": "2026-12-23T05:09:00Z",
+    "published_at": "2027-01-01T02:44:19Z",
     "zip": {
-     "name": "praise_helix-1.12.0.zip",
-     "url": "https://github.com/Theeohn/Praise-Helix/releases/download/1.12.0/praise_helix-1.12.0.zip"
+     "name": "praise_helix-2.0.0.zip",
+     "url": "https://github.com/Theeohn/Praise-Helix/releases/download/2.0.0/praise_helix-2.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-23T05:09:00Z",
+   "last_release": "2027-01-01T02:44:19Z",
    "repo": "https://github.com/Theeohn/Praise-Helix",
    "github": "Theeohn/Praise-Helix"
   },
@@ -11756,7 +11785,7 @@
    "id": "qol_comp",
    "title": "QoL Comp",
    "author": "Theeohn",
-   "version": "1.7.5",
+   "version": "2.0.0",
    "categories": [
     "QOL"
    ],
@@ -11765,18 +11794,18 @@
    ],
    "summary": "One quality-of-life compilation mod for all eleven games in Gen1Recomp Deluxe",
    "latest": {
-    "version": "1.7.5",
-    "tag": "1.7.5",
-    "name": "1.7.5",
+    "version": "2.0.0",
+    "tag": "2.0.0",
+    "name": "2.0.0",
     "prerelease": false,
-    "published_at": "2026-12-29T23:54:38Z",
+    "published_at": "2027-01-01T03:57:06Z",
     "zip": {
-     "name": "qol_comp-1.7.5.zip",
-     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/1.7.5/qol_comp-1.7.5.zip"
+     "name": "qol_comp-2.0.0.zip",
+     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.0/qol_comp-2.0.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T23:54:38Z",
+   "last_release": "2027-01-01T03:57:06Z",
    "repo": "https://github.com/Theeohn/QoL-Comp",
    "github": "Theeohn/QoL-Comp"
   },
@@ -11891,7 +11920,7 @@
     "published_at": "2026-08-09T21:16:13Z",
     "zip": {
      "name": "radio-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-radio/releases/download/0.1.0/radio-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-radio/releases/download/0.1.0/radio-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -12664,7 +12693,7 @@
     "published_at": "2026-08-09T22:59:55Z",
     "zip": {
      "name": "screen-effects-0.1.0.zip",
-     "url": "https://github.com/thorkdev/gen1recomp-screen-effects/releases/download/0.1.0/screen-effects-0.1.0.zip"
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-screen-effects/releases/download/0.1.0/screen-effects-0.1.0.zip"
     }
    },
    "update_check": "ok",
@@ -13788,7 +13817,7 @@
    "id": "supermonkeyballjr_recomp",
    "title": "supermonkeyballjr recomp",
    "author": "gusdslara",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "categories": [
     "BALANCE"
    ],
@@ -13797,18 +13826,18 @@
    ],
    "summary": "GBA Super Monkey Ball Jr. static recompilation",
    "latest": {
-    "version": "1.0.7",
-    "tag": "v1.0.7",
-    "name": "v1.0.7",
+    "version": "1.0.8",
+    "tag": "v1.0.8",
+    "name": "v1.0.8",
     "prerelease": false,
-    "published_at": "2026-12-30T17:15:31Z",
+    "published_at": "2026-12-31T19:51:48Z",
     "zip": {
      "name": "tinycc-43c7708-source.zip",
-     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.7/tinycc-43c7708-source.zip"
+     "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.8/tinycc-43c7708-source.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-30T17:15:31Z",
+   "last_release": "2026-12-31T19:51:48Z",
    "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
    "github": "gusdslara/supermonkeyballjr-recomp"
   },
@@ -14062,7 +14091,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.1.8",
+   "version": "1.1.9",
    "categories": [
     "TRANSLATION"
    ],
@@ -14071,18 +14100,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.1.8",
-    "tag": "v1.1.8",
-    "name": "v1.1.8",
+    "version": "1.1.9",
+    "tag": "v1.1.9",
+    "name": "v1.1.9",
     "prerelease": false,
-    "published_at": "2026-12-29T19:47:10Z",
+    "published_at": "2027-01-01T01:32:52Z",
     "zip": {
-     "name": "Arquivos-do-repositorio.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.8/Arquivos-do-repositorio.zip"
+     "name": "TheRainbowShell-Windows-x86_64.zip",
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.9/TheRainbowShell-Windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-29T19:47:10Z",
+   "last_release": "2027-01-01T01:32:52Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },
