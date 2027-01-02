@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T12:49:02Z",
- "count": 501,
+ "generated_at": "2027-01-02T11:29:17Z",
+ "count": 505,
  "mods": [
   {
    "folder": "Bentley734@1025dex",
@@ -1166,7 +1166,7 @@
    "id": "battle_autopilot",
    "title": "battle autopilot",
    "author": "eggosalad",
-   "version": "0.13.0",
+   "version": "0.13.1",
    "categories": [
     "GAMEPLAY"
    ],
@@ -1175,18 +1175,18 @@
    ],
    "summary": "Battle Autopilot, a mod for gen1recomp",
    "latest": {
-    "version": "0.13.0",
-    "tag": "v0.13.0",
-    "name": "v0.13.0",
+    "version": "0.13.1",
+    "tag": "v0.13.1",
+    "name": "v0.13.1",
     "prerelease": false,
-    "published_at": "2026-12-31T19:16:48Z",
+    "published_at": "2027-01-02T03:46:43Z",
     "zip": {
-     "name": "battle_autopilot-0.13.0.zip",
-     "url": "https://github.com/eggosalad/battle-autopilot/releases/download/v0.13.0/battle_autopilot-0.13.0.zip"
+     "name": "battle_autopilot-0.13.1.zip",
+     "url": "https://github.com/eggosalad/battle-autopilot/releases/download/v0.13.1/battle_autopilot-0.13.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T19:16:48Z",
+   "last_release": "2027-01-02T03:46:43Z",
    "repo": "https://github.com/eggosalad/battle-autopilot",
    "github": "eggosalad/battle-autopilot"
   },
@@ -3689,6 +3689,36 @@
    "github": "FelizNavidad-D/Gen-2-Recomp-Mods"
   },
   {
+   "folder": "thesavagebear555-bot@festivalofchampions",
+   "id": "festivalofchampions",
+   "title": "FestivalOfChampions",
+   "author": "thesavagebear555-bot",
+   "version": "1.0.0",
+   "categories": [
+    "ART"
+   ],
+   "tags": [
+    "voxel",
+    "unlisted"
+   ],
+   "summary": "Festival of Champions — a single Gen 1 Recomp Deluxe mod for Red, Blue, and Yellow with 3D Kanto exploration, companions, and the Festival tournament.",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2027-01-02T06:29:19Z",
+    "zip": {
+     "name": "Festival-of-Champions-1.0.0.zip",
+     "url": "https://github.com/thesavagebear555-bot/FestivalOfChampions/releases/download/v1.0.0/Festival-of-Champions-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2027-01-02T06:29:19Z",
+   "repo": "https://github.com/thesavagebear555-bot/FestivalOfChampions",
+   "github": "thesavagebear555-bot/FestivalOfChampions"
+  },
+  {
    "folder": "ElvieBlooms@field_notes",
    "id": "field_notes",
    "title": "field notes",
@@ -3932,6 +3962,35 @@
    },
    "update_check": "ok",
    "last_release": "2026-08-03T14:22:34Z"
+  },
+  {
+   "folder": "squanto00@four_by_three_gen1recomp_batle_ui_mod",
+   "id": "four_by_three_gen1recomp_batle_ui_mod",
+   "title": "four by three gen1recomp batle ui mod",
+   "author": "squanto00",
+   "version": "1.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
+    "prerelease": false,
+    "published_at": "2027-01-02T04:47:32Z",
+    "zip": {
+     "name": "battle-ui-4x3-1.1.0.zip",
+     "url": "https://github.com/squanto00/four-by-three-gen1recomp-batle-ui-mod/releases/download/v1.1.0/battle-ui-4x3-1.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2027-01-02T04:47:32Z",
+   "repo": "https://github.com/squanto00/four-by-three-gen1recomp-batle-ui-mod",
+   "github": "squanto00/four-by-three-gen1recomp-batle-ui-mod"
   },
   {
    "folder": "Theeohn@free_roam",
@@ -4954,6 +5013,35 @@
    "github": "Rapi-shiny/gen1recomp-gen3-wild-overworld"
   },
   {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_happiness",
+   "id": "gen1recomp_happiness",
+   "title": "gen1recomp happiness",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "CONTENT"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Every caught Pokémon — not just Pikachu — tracks a hidden 0-255 happiness value!",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-10T06:45:35Z",
+    "zip": {
+     "name": "happiness-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-happiness/releases/download/0.1.0/happiness-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-10T06:45:35Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-happiness",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-happiness"
+  },
+  {
    "folder": "inevitableworry@gen1recomp_mod_database",
    "id": "gen1recomp_mod_database",
    "title": "Gen1recomp Mod Database",
@@ -5041,6 +5129,122 @@
    "github": "cchrkk/gen1recomp-move-damage-info"
   },
   {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_move_deleter",
+   "id": "gen1recomp_move_deleter",
+   "title": "gen1recomp move deleter",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "ART"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "A free NPC on the Celadon Mart roof who deletes any one move from a party POKéMON — HM moves included.",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-10T01:13:08Z",
+    "zip": {
+     "name": "move-deleter-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-move-deleter/releases/download/0.1.0/move-deleter-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-10T01:13:08Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-move-deleter",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-move-deleter"
+  },
+  {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_mystery_gift",
+   "id": "gen1recomp_mystery_gift",
+   "title": "gen1recomp mystery gift",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Adds a MYSTERY GIFT row to the START menu.",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-08T06:52:10Z",
+    "zip": {
+     "name": "mystery-gift-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-mystery-gift/releases/download/0.1.0/mystery-gift-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-08T06:52:10Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-mystery-gift",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-mystery-gift"
+  },
+  {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_pokerus",
+   "id": "gen1recomp_pokerus",
+   "title": "gen1recomp pokerus",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "GAMEPLAY"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "A rare Gen 2-style infection: wild battles have a small chance to give your lead Pokémon Pokérus!",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-10T04:27:06Z",
+    "zip": {
+     "name": "pokerus-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-pokerus/releases/download/0.1.0/pokerus-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-10T04:27:06Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-pokerus",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-pokerus"
+  },
+  {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_radio",
+   "id": "gen1recomp_radio",
+   "title": "gen1recomp radio",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Adds a RADIO to the START menu!",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-09T21:16:13Z",
+    "zip": {
+     "name": "radio-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-radio/releases/download/0.1.0/radio-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-09T21:16:13Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-radio",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-radio"
+  },
+  {
    "folder": "THCrazy420@gen1recomp_route_guardians",
    "id": "gen1recomp_route_guardians",
    "title": "Gen1recomp Route Guardians",
@@ -5068,6 +5272,35 @@
    "last_release": "2026-12-26T06:30:06Z",
    "repo": "https://github.com/THCrazy420/Gen1recomp-Route-Guardians",
    "github": "THCrazy420/Gen1recomp-Route-Guardians"
+  },
+  {
+   "folder": "Pokemon-Recomp-Plugins@gen1recomp_screen_effects",
+   "id": "gen1recomp_screen_effects",
+   "title": "gen1recomp screen effects",
+   "author": "Pokemon-Recomp-Plugins",
+   "version": "0.1.0",
+   "categories": [
+    "UI"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Adds a CRT/film-grain look (scanlines, a corner vignette, mild edge chromatic aberration and animated grain).",
+   "latest": {
+    "version": "0.1.0",
+    "tag": "0.1.0",
+    "name": "0.1.0",
+    "prerelease": false,
+    "published_at": "2026-08-09T22:59:55Z",
+    "zip": {
+     "name": "screen-effects-0.1.0.zip",
+     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-screen-effects/releases/download/0.1.0/screen-effects-0.1.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-09T22:59:55Z",
+   "repo": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-screen-effects",
+   "github": "Pokemon-Recomp-Plugins/gen1recomp-screen-effects"
   },
   {
    "folder": "marghost@gen1recomp_slot_modded",
@@ -6418,35 +6651,6 @@
    "github": "inmento/Gym-Leader-Rush-Plus"
   },
   {
-   "folder": "thorkdev@happiness",
-   "id": "happiness",
-   "title": "Happiness",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "GAMEPLAY"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Every caught Pokémon — not just Pikachu — tracks a hidden 0-255 happiness value!",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-10T06:45:35Z",
-    "zip": {
-     "name": "happiness-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-happiness/releases/download/0.1.0/happiness-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-10T06:45:35Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-happiness",
-   "github": "thorkdev/gen1recomp-happiness"
-  },
-  {
    "folder": "weskestis@hardcore_nuzlocke",
    "id": "hardcore_nuzlocke",
    "title": "Hardcore-Nuzlocke",
@@ -7143,7 +7347,7 @@
    "id": "kanto_adventure_share",
    "title": "kanto adventure share",
    "author": "AdamQJSmith",
-   "version": "2.9.32",
+   "version": "2.9.34",
    "categories": [
     "ART"
    ],
@@ -7153,18 +7357,18 @@
    ],
    "summary": "Kanto Adventure, a Pokemon Yellow mod for Gen1Recomp. Bring your own ROM.",
    "latest": {
-    "version": "2.9.32",
-    "tag": "v2.9.32",
-    "name": "v2.9.32",
+    "version": "2.9.34",
+    "tag": "v2.9.34",
+    "name": "v2.9.34",
     "prerelease": false,
-    "published_at": "2027-01-01T01:41:38Z",
+    "published_at": "2027-01-01T23:07:08Z",
     "zip": {
-     "name": "Kanto-Adventure-2.9.32.zip",
-     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.32/Kanto-Adventure-2.9.32.zip"
+     "name": "Kanto-Adventure-2.9.34.zip",
+     "url": "https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.34/Kanto-Adventure-2.9.34.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2027-01-01T01:41:38Z",
+   "last_release": "2027-01-01T23:07:08Z",
    "repo": "https://github.com/AdamQJSmith/kanto-adventure-share",
    "github": "AdamQJSmith/kanto-adventure-share"
   },
@@ -7537,6 +7741,36 @@
    "github": "Helaas/Leaf-Gen1Recomp"
   },
   {
+   "folder": "squanto00@leafy_potato",
+   "id": "leafy_potato",
+   "title": "leafy potato",
+   "author": "squanto00",
+   "version": "1.0.0",
+   "categories": [
+    "ART"
+   ],
+   "tags": [
+    "voxel",
+    "unlisted"
+   ],
+   "summary": "",
+   "latest": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "prerelease": false,
+    "published_at": "2027-01-02T03:39:18Z",
+    "zip": {
+     "name": "leafy-potato-1.0.0.zip",
+     "url": "https://github.com/squanto00/leafy-potato/releases/download/v1.0.0/leafy-potato-1.0.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2027-01-02T03:39:18Z",
+   "repo": "https://github.com/squanto00/leafy-potato",
+   "github": "squanto00/leafy-potato"
+  },
+  {
    "folder": "tectorifter@learn-any-move",
    "id": "learn-any-move",
    "title": "Learn any move",
@@ -7880,7 +8114,7 @@
    "id": "the_world_weather_quest_lite_private",
    "title": "Lightweight Weather & Skies",
    "author": "HimioneGranger",
-   "version": "1.5.0",
+   "version": "1.5.2",
    "categories": [
     "ART"
    ],
@@ -7890,18 +8124,18 @@
    ],
    "summary": "Lightweight weather and sky effects for Battle Art on Gen1Recomp. Private release preparation.",
    "latest": {
-    "version": "1.5.0",
-    "tag": "v1.5.0",
-    "name": "v1.5.0",
+    "version": "1.5.2",
+    "tag": "v1.5.2",
+    "name": "v1.5.2",
     "prerelease": false,
-    "published_at": "2026-12-31T09:36:42Z",
+    "published_at": "2027-01-02T05:34:21Z",
     "zip": {
-     "name": "Lightweight-Weather-and-Skies-1.5.0.zip",
-     "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.0/Lightweight-Weather-and-Skies-1.5.0.zip"
+     "name": "LWS-HGSS-1.5.2.zip",
+     "url": "https://github.com/HimioneGranger/Lightweight-Weather-and-Skies/releases/download/v1.5.2/LWS-HGSS-1.5.2.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T09:36:42Z",
+   "last_release": "2027-01-02T05:34:21Z",
    "games": [
     "gen1",
     "gen2",
@@ -8631,7 +8865,7 @@
    "id": "modern_spawns",
    "title": "Modern Spawns",
    "author": "poooooby",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "categories": [
     "GAMEPLAY"
    ],
@@ -8640,18 +8874,18 @@
    ],
    "summary": "Dynamic Gen 1-9 wild encounter redistribution for Pokemon Red/Blue/Yellow/Gold/Silver/Crystal/FireRed/LeafGreen (gen1recomp)",
    "latest": {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "name": "v1.1.0",
     "prerelease": false,
-    "published_at": "2027-01-01T00:57:37Z",
+    "published_at": "2027-01-02T01:47:24Z",
     "zip": {
-     "name": "modern_spawns-1.0.0.zip",
-     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v1.0.0/modern_spawns-1.0.0.zip"
+     "name": "modern_spawns-1.1.0.zip",
+     "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v1.1.0/modern_spawns-1.1.0.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2027-01-01T00:57:37Z",
+   "last_release": "2027-01-02T01:47:24Z",
    "games": [
     "gen1",
     "gen2",
@@ -8874,35 +9108,6 @@
    "last_release": "2026-08-10T20:11:28Z",
    "repo": "https://github.com/leftshoe18/more_gymz",
    "github": "leftshoe18/more_gymz"
-  },
-  {
-   "folder": "thorkdev@move-deleter",
-   "id": "move-deleter",
-   "title": "Move Deleter",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "GAMEPLAY"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "A free NPC on the Celadon Mart roof who deletes any one move from a party POKéMON — HM moves included.",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-10T01:13:08Z",
-    "zip": {
-     "name": "move-deleter-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-move-deleter/releases/download/0.1.0/move-deleter-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-10T01:13:08Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-move-deleter",
-   "github": "thorkdev/gen1recomp-move-deleter"
   },
   {
    "folder": "Zetto22@move_learn_plus",
@@ -9141,35 +9346,6 @@
    "github": "andrepecosta/myQualityOfLife"
   },
   {
-   "folder": "thorkdev@mystery-gift",
-   "id": "mystery-gift",
-   "title": "Mystery Gift",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "CONTENT"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Adds a MYSTERY GIFT row to the START menu.",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-08T06:52:10Z",
-    "zip": {
-     "name": "mystery-gift-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-mystery-gift/releases/download/0.1.0/mystery-gift-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-08T06:52:10Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-mystery-gift",
-   "github": "thorkdev/gen1recomp-mystery-gift"
-  },
-  {
    "folder": "ArmstrongThomas@nacho_kanto",
    "id": "nacho_kanto",
    "title": "nacho-kanto",
@@ -9245,14 +9421,14 @@
     "tag": "stable",
     "name": "stable",
     "prerelease": false,
-    "published_at": "2026-12-31T03:14:25Z",
+    "published_at": "2027-01-01T23:26:48Z",
     "zip": {
      "name": "nativeMons-windows-x64.zip",
      "url": "https://github.com/Hailey-Ross/nativeMons/releases/download/stable/nativeMons-windows-x64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T03:14:25Z",
+   "last_release": "2027-01-01T23:26:48Z",
    "repo": "https://github.com/Hailey-Ross/nativeMons",
    "github": "Hailey-Ross/nativeMons"
   },
@@ -10524,7 +10700,7 @@
    "id": "pokeflower",
    "title": "Pokeflower",
    "author": "gamecorner-033",
-   "version": "1.1.2",
+   "version": "1.1.4",
    "categories": [
     "UI"
    ],
@@ -10533,18 +10709,18 @@
    ],
    "summary": "A custom fork of the Daisy app ",
    "latest": {
-    "version": "1.1.2",
-    "tag": "v1.1.2",
-    "name": "v1.1.2",
+    "version": "1.1.4",
+    "tag": "v1.1.4",
+    "name": "v1.1.4",
     "prerelease": false,
-    "published_at": "2026-12-31T04:28:53Z",
+    "published_at": "2027-01-02T08:43:08Z",
     "zip": {
-     "name": "PokeFlower-1.1.2-windows-x86_64.zip",
-     "url": "https://github.com/gamecorner-033/Pokeflower/releases/download/v1.1.2/PokeFlower-1.1.2-windows-x86_64.zip"
+     "name": "PokeFlower-1.1.4-windows-x86_64.zip",
+     "url": "https://github.com/gamecorner-033/Pokeflower/releases/download/v1.1.4/PokeFlower-1.1.4-windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2026-12-31T04:28:53Z",
+   "last_release": "2027-01-02T08:43:08Z",
    "repo": "https://github.com/gamecorner-033/Pokeflower",
    "github": "gamecorner-033/Pokeflower"
   },
@@ -11325,35 +11501,6 @@
    "github": "OtaconRevengeance/silver_sprites"
   },
   {
-   "folder": "thorkdev@pokerus",
-   "id": "pokerus",
-   "title": "Pokérus",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "GAMEPLAY"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "A rare Gen 2-style infection: wild battles have a small chance to give your lead Pokémon Pokérus!",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-10T04:27:06Z",
-    "zip": {
-     "name": "pokerus-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-pokerus/releases/download/0.1.0/pokerus-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-10T04:27:06Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-pokerus",
-   "github": "thorkdev/gen1recomp-pokerus"
-  },
-  {
    "folder": "portemon-nitro@portemon",
    "id": "portemon",
    "title": "portemon",
@@ -11785,7 +11932,7 @@
    "id": "qol_comp",
    "title": "QoL Comp",
    "author": "Theeohn",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "categories": [
     "QOL"
    ],
@@ -11794,18 +11941,18 @@
    ],
    "summary": "One quality-of-life compilation mod for all eleven games in Gen1Recomp Deluxe",
    "latest": {
-    "version": "2.0.0",
-    "tag": "2.0.0",
-    "name": "2.0.0",
+    "version": "2.0.1",
+    "tag": "2.0.1",
+    "name": "2.0.1",
     "prerelease": false,
-    "published_at": "2027-01-01T03:57:06Z",
+    "published_at": "2027-01-02T02:26:20Z",
     "zip": {
-     "name": "qol_comp-2.0.0.zip",
-     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.0/qol_comp-2.0.0.zip"
+     "name": "qol_comp-2.0.1.zip",
+     "url": "https://github.com/Theeohn/QoL-Comp/releases/download/2.0.1/qol_comp-2.0.1.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2027-01-01T03:57:06Z",
+   "last_release": "2027-01-02T02:26:20Z",
    "repo": "https://github.com/Theeohn/QoL-Comp",
    "github": "Theeohn/QoL-Comp"
   },
@@ -11898,35 +12045,6 @@
    ],
    "repo": "https://github.com/weskestis/Radical-Red-Recomp",
    "github": "weskestis/Radical-Red-Recomp"
-  },
-  {
-   "folder": "thorkdev@radio",
-   "id": "radio",
-   "title": "Radio",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "AUDIO"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Adds a RADIO to the START menu!",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-09T21:16:13Z",
-    "zip": {
-     "name": "radio-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-radio/releases/download/0.1.0/radio-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-09T21:16:13Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-radio",
-   "github": "thorkdev/gen1recomp-radio"
   },
   {
    "folder": "keberos@raichu-unlock",
@@ -12671,35 +12789,6 @@
    ],
    "repo": "https://github.com/ScottExplores/gen1recomp-voxel-run-bridge",
    "github": "ScottExplores/gen1recomp-voxel-run-bridge"
-  },
-  {
-   "folder": "thorkdev@screen-effects",
-   "id": "screen-effects",
-   "title": "Screen Effects",
-   "author": "thorkdev",
-   "version": "0.1.0",
-   "categories": [
-    "ART"
-   ],
-   "tags": [
-    "unlisted"
-   ],
-   "summary": "Adds a CRT/film-grain look (scanlines, a corner vignette, mild edge chromatic aberration and animated grain).",
-   "latest": {
-    "version": "0.1.0",
-    "tag": "0.1.0",
-    "name": "0.1.0",
-    "prerelease": false,
-    "published_at": "2026-08-09T22:59:55Z",
-    "zip": {
-     "name": "screen-effects-0.1.0.zip",
-     "url": "https://github.com/Pokemon-Recomp-Plugins/gen1recomp-screen-effects/releases/download/0.1.0/screen-effects-0.1.0.zip"
-    }
-   },
-   "update_check": "ok",
-   "last_release": "2026-08-09T22:59:55Z",
-   "repo": "https://github.com/thorkdev/gen1recomp-screen-effects",
-   "github": "thorkdev/gen1recomp-screen-effects"
   },
   {
    "folder": "Bentley734@screensaver",
@@ -14091,7 +14180,7 @@
    "id": "the_rainbow_shell",
    "title": "The Rainbow Shell",
    "author": "Primor-Labs-Admin",
-   "version": "1.1.9",
+   "version": "1.2.0",
    "categories": [
     "TRANSLATION"
    ],
@@ -14100,18 +14189,18 @@
    ],
    "summary": "A custom motor for the Classic SNES version of Chrono Triggger",
    "latest": {
-    "version": "1.1.9",
-    "tag": "v1.1.9",
-    "name": "v1.1.9",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "name": "v1.2.0",
     "prerelease": false,
-    "published_at": "2027-01-01T01:32:52Z",
+    "published_at": "2027-01-02T00:55:29Z",
     "zip": {
      "name": "TheRainbowShell-Windows-x86_64.zip",
-     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.1.9/TheRainbowShell-Windows-x86_64.zip"
+     "url": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell/releases/download/v1.2.0/TheRainbowShell-Windows-x86_64.zip"
     }
    },
    "update_check": "ok",
-   "last_release": "2027-01-01T01:32:52Z",
+   "last_release": "2027-01-02T00:55:29Z",
    "repo": "https://github.com/Primor-Labs-Admin/The_Rainbow_Shell",
    "github": "Primor-Labs-Admin/The_Rainbow_Shell"
   },
@@ -14855,6 +14944,36 @@
    ],
    "repo": "https://github.com/jramiresbrito/unown-caught-mark",
    "github": "jramiresbrito/unown-caught-mark"
+  },
+  {
+   "folder": "ShaneMcGovernIE@useful_dex",
+   "id": "useful_dex",
+   "title": "Useful Dex",
+   "author": "ShaneMcGovernIE",
+   "version": "1.3.0",
+   "categories": [
+    "UI",
+    "QOL"
+   ],
+   "tags": [
+    "unlisted"
+   ],
+   "summary": "Press A in the Pokédex to cycle the species page into base stats, BST, evolutions, and the full movelist.",
+   "latest": {
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "name": "v1.3.0",
+    "prerelease": false,
+    "published_at": "2026-08-07T02:58:34Z",
+    "zip": {
+     "name": "useful_dex-1.3.0.zip",
+     "url": "https://github.com/Nexhas28/useful_dex/releases/download/v1.3.0/useful_dex-1.3.0.zip"
+    }
+   },
+   "update_check": "ok",
+   "last_release": "2026-08-07T02:58:34Z",
+   "repo": "https://github.com/Nexhas28/useful_dex",
+   "github": "Nexhas28/useful_dex"
   },
   {
    "folder": "jramiresbrito@useful_marts_gen2",

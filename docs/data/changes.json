@@ -1,5 +1,264 @@
 [
  {
+  "date": "2027-01-02T11:29:17Z",
+  "new": [
+   {
+    "id": "gh:thesavagebear555-bot/festivalofchampions",
+    "name": "FestivalOfChampions"
+   },
+   {
+    "id": "gh:squanto00/four-by-three-gen1recomp-batle-ui-mod",
+    "name": "four by three gen1recomp batle ui mod"
+   },
+   {
+    "id": "gh:squanto00/leafy-potato",
+    "name": "leafy potato"
+   },
+   {
+    "id": "gh:kntynflz/fold7-flota",
+    "name": "Fold7 Flota"
+   }
+  ],
+  "updated": [
+   {
+    "id": "gh:adriangl100-ux/adriangl100-ux",
+    "name": "AdrianGL100 ux",
+    "from": "commit-3bb0b87",
+    "to": "commit-e1937fc"
+   },
+   {
+    "id": "gh:tolgakurtuluss/awesome-webos",
+    "name": "awesome webos",
+    "from": "tv-app-v1.2.4",
+    "to": "tv-app-v1.2.5"
+   },
+   {
+    "id": "gh:eggosalad/battle-autopilot",
+    "name": "battle autopilot",
+    "from": "v0.13.0",
+    "to": "v0.13.1"
+   },
+   {
+    "id": "gh:ohgrimm/classicplus_battle_edition",
+    "name": "ClassicPlus Battle Edition",
+    "from": "commit-e22488e",
+    "to": "commit-0213dcc"
+   },
+   {
+    "id": "gh:ohgrimm/classicplus_complete_edition",
+    "name": "ClassicPlus Complete Edition",
+    "from": "commit-c90c9fc",
+    "to": "commit-d99db34"
+   },
+   {
+    "id": "gh:ohgrimm/classicplus_items_edition",
+    "name": "ClassicPlus Items Edition",
+    "from": "commit-e26fcfd",
+    "to": "commit-58cabce"
+   },
+   {
+    "id": "gh:codm2000/dual-screen-games",
+    "name": "Dual Screen Games",
+    "from": "commit-f3cf8c1",
+    "to": "commit-8bc572c"
+   },
+   {
+    "id": "gh:shadowlink/freeport-catalog",
+    "name": "freeport catalog",
+    "from": "commit-569b492",
+    "to": "commit-1cddcfb"
+   },
+   {
+    "id": "gh:gawdmode/gawdmode.github.io",
+    "name": "gawdmode.github.io",
+    "from": "commit-4c1b525",
+    "to": "commit-cb1f221"
+   },
+   {
+    "id": "gh:nexhas28/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-8f03531",
+    "to": "commit-642e737"
+   },
+   {
+    "id": "gh:tcsenpai/gen1recomp-mod-browser",
+    "name": "gen1recomp-mod-browser",
+    "from": "commit-15af5ab",
+    "to": "commit-ece7b88"
+   },
+   {
+    "id": "gh:wild1walker/gen1wild",
+    "name": "Gen1Wild",
+    "from": "commit-7448964",
+    "to": "commit-40c8a19"
+   },
+   {
+    "id": "gh:duskpromised/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-0828689",
+    "to": "commit-efc1173"
+   },
+   {
+    "id": "gh:faff0x/gen2recomp-mod-index",
+    "name": "gen2recomp-mod-index",
+    "from": "commit-234481d",
+    "to": "commit-979fed2"
+   },
+   {
+    "id": "gh:himionegranger/gen3-horizons",
+    "name": "gen3 horizons",
+    "from": "commit-10befad",
+    "to": "v1.0.0"
+   },
+   {
+    "id": "gh:adamqjsmith/kanto-adventure-share",
+    "name": "kanto adventure share",
+    "from": "v2.9.32",
+    "to": "v2.9.34"
+   },
+   {
+    "id": "gh:averageconsumer/kanto-gear",
+    "name": "Kanto Gear",
+    "from": "v5.1.1",
+    "to": "v5.2.0"
+   },
+   {
+    "id": "gh:himionegranger/lightweight-weather-and-skies",
+    "name": "Lightweight Weather & Skies",
+    "from": "v1.5.0",
+    "to": "v1.5.2"
+   },
+   {
+    "id": "gh:mistermiracle3036/mod-index",
+    "name": "mod-index",
+    "from": "commit-14dc981",
+    "to": "commit-c1c5222"
+   },
+   {
+    "id": "gh:poooooby/g1r_modern_spawns",
+    "name": "Modern Spawns",
+    "from": "v1.0.0",
+    "to": "v1.1.0"
+   },
+   {
+    "id": "gh:isotopes99/news-feed",
+    "name": "NEWS FEED",
+    "from": "commit-3f7263f",
+    "to": "commit-d5cd8e6"
+   },
+   {
+    "id": "gh:panduino/panduino-s-g1rdeluxe-mod-index",
+    "name": "Panduino-s-G1RDeluxe-Mod-Index",
+    "from": "commit-58ad679",
+    "to": "commit-8934d1d"
+   },
+   {
+    "id": "gh:gamecorner-033/pokeflower",
+    "name": "Pokeflower",
+    "from": "v1.1.2",
+    "to": "v1.1.4"
+   },
+   {
+    "id": "gh:motaviaworks/psivrecomp",
+    "name": "PSIVRecomp",
+    "from": "commit-4ee68ed",
+    "to": "commit-6ee0d61"
+   },
+   {
+    "id": "gh:theeohn/qol-comp",
+    "name": "QoL Comp",
+    "from": "2.0.0",
+    "to": "2.0.1"
+   },
+   {
+    "id": "gh:primor-labs-admin/the_rainbow_shell",
+    "name": "The Rainbow Shell",
+    "from": "v1.1.9",
+    "to": "v1.2.0"
+   },
+   {
+    "id": "gh:kat-titter/vanitas-veritas",
+    "name": "vanitas veritas",
+    "from": "commit-b62fc67",
+    "to": "commit-1ae60d9"
+   },
+   {
+    "id": "gh:poooooby/wilds-of-hoenn",
+    "name": "Vivid Worlds",
+    "from": "v2.5.0",
+    "to": "v2.6.0"
+   },
+   {
+    "id": "gh:poooooby/vivid-worlds-og",
+    "name": "Vivid Worlds: OG",
+    "from": "v1.3.5",
+    "to": "v1.3.6"
+   },
+   {
+    "id": "gh:myfriendpkmn/whos-that-trainer",
+    "name": "Who's That Trainer?",
+    "from": "1.5.0",
+    "to": "v1.5.1"
+   },
+   {
+    "id": "gh:poooooby/wooble-carts",
+    "name": "wooble carts",
+    "from": "v1.0.11",
+    "to": "v1.0.12"
+   },
+   {
+    "id": "gh:poooooby/national_dex_gen3",
+    "name": "WoobleDex",
+    "from": "v2.0.1",
+    "to": "v2.1.2"
+   },
+   {
+    "id": "gh:poooooby/woob_os",
+    "name": "WoobOS",
+    "from": "v2.0.3",
+    "to": "v2.0.4"
+   }
+  ],
+  "status_changed": [
+   {
+    "id": "gh:gawdmode/gawdmode.github.io",
+    "name": "gawdmode.github.io",
+    "from": "inactive",
+    "to": "active"
+   },
+   {
+    "id": "gh:feliznavidad-d/gen1-recomp-mods",
+    "name": "Gen1-Recomp-Mods",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hellboundglory/gen1linux",
+    "name": "Gen1Linux",
+    "from": "inactive",
+    "to": "archived"
+   },
+   {
+    "id": "gh:dinokunslaad/gen1recomp",
+    "name": "gen1recomp",
+    "from": "inactive",
+    "to": "abandoned"
+   },
+   {
+    "id": "gh:hugh-oneill/open-red",
+    "name": "open red",
+    "from": "active",
+    "to": "inactive"
+   },
+   {
+    "id": "gh:myfriendpkmn/whos-that-trainer",
+    "name": "Who's That Trainer?",
+    "from": "abandoned",
+    "to": "active"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01T12:49:02Z",
   "new": [
    {
